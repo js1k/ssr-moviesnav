@@ -1,0 +1,142 @@
+{
+  "plex": {
+    "title": "Watch Movies and TV Shows Free Online - Plex",
+    "description": "Plex has free movies and TV shows available with no sign up required.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://watch.plex.tv/",
+    "fetchedAt": "2026-12-10T02:07:27.304Z"
+  },
+  "bili": {
+    "title": "哔哩哔哩 (゜-゜)つロ 干杯~-bilibili",
+    "description": "哔哩哔哩（bilibili.com)是国内知名的视频弹幕网站，这里有及时的动漫新番，活跃的ACG氛围，有创意的Up主。大家可以在这里找到许多欢乐。",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.bilibili.com/",
+    "fetchedAt": "2026-12-10T02:07:24.294Z"
+  },
+  "pluto": {
+    "title": "Pluto TV: Watch Free Movies, TV Shows & Live TV Online",
+    "description": "Watch your choice of free hit movies, free binge-worthy TV shows & live TV online, anytime. Stream Now. Pay Never.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://pluto.tv/",
+    "fetchedAt": "2026-12-10T02:09:12.495Z"
+  },
+  "blender": {
+    "title": "Blender Studio",
+    "description": "Blender Studio is a web service that provides access the training videos and all the data from the Blender open projects.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://studio.blender.org/welcome/",
+    "fetchedAt": "2026-12-10T02:06:25.495Z"
+  },
+  "redbull": {
+    "title": "Red Bull TV - Discover the latest films, shows & videos",
+    "description": "Sit back and catch the very best live events from around the world on Red Bull TV: from the Red Bull Cliff Diving to Red Bull Batalla, you can watch it all right here.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.redbull.tv/en",
+    "fetchedAt": "2026-12-10T02:08:59.823Z"
+  },
+  "viki": {
+    "title": "Watch K-Dramas, Korean Shows & Chinese Dramas | Rakuten Viki",
+    "description": "Stream FREE Asian Dramas & Movies with English subtitles: Korean, Chinese, Japanese Dramas & more. From romance to action, find it on Viki!",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.viki.com/",
+    "fetchedAt": "2026-12-10T02:07:28.506Z"
+  },
+  "cinejoy": {
+    "title": "Cinejoy",
+    "description": "Stream Thousands of Movies & TV Shows Free on Cinejoy.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://cinejoy.pk/",
+    "fetchedAt": "2026-12-10T02:09:07.850Z"
+  },
+  "nfb": {
+    "title": "National Film Board of Canada",
+    "description": "Watch quality Canadian documentary, animation and fiction films online",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.nfb.ca/",
+    "fetchedAt": "2026-12-10T02:07:34.249Z"
+  },
+  "justwatch": {
+    "title": "JustWatch - The Streaming Guide",
+    "description": "All your streaming services in one app.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.justwatch.com/",
+    "fetchedAt": "2026-12-10T02:07:35.583Z"
+  },
+  "cctv": {
+    "title": "CCTV节目官网_央视网",
+    "description": "CCTV节目官网是中央电视台电视节目官方呈现平台，提供央视24个频道的直播、点播、节目预告等服务，集纳央视所有栏目、电影、电视剧、纪录片、动画片、体育赛事、特别节目资源，提供节目搜索、检索、订阅、点赞、分享、收藏等多种功能，用户覆盖210多个国家和地区，是网民了解央视、收看央视、参与央视的最佳渠道。",
+    "descriptionSource": "description",
+    "sourceUrl": "https://tv.cctv.com/",
+    "fetchedAt": "2026-12-10T02:07:34.981Z"
+  },
+  "iqiyi": {
+    "title": "爱奇艺 iQIYI-热门独播剧集在线观看",
+    "description": "爱奇艺（iQIYI）是中国领先的在线视频平台，提供海量免费正版高清电视剧、短剧、电影、综艺、动漫等视频内容，成功打造了狂飙、新说唱、偶像练习生、我是刑警、迷雾剧场等现象级IP，热门大片、独播剧集实时更新，畅享流畅观影体验。",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.iqiyi.com/",
+    "fetchedAt": "2026-12-10T02:07:35.122Z"
+  },
+  "anichi": {
+    "title": "Anichi - Watch Anime Online, Subbed & Dubbed Anime",
+    "description": "Anichi offers free anime streaming with thousands of episodes, HD quality, fast servers, and both subbed and dubbed anime.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://anichi.cz/",
+    "fetchedAt": "2026-12-10T02:07:37.617Z"
+  },
+  "nasa": {
+    "title": "NASA",
+    "description": "NASA.gov brings you the latest news, images and videos from America's space agency, pioneering the future in space exploration, scientific discovery and aeronautics research.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://www.nasa.gov/",
+    "fetchedAt": "2026-12-10T02:07:35.941Z"
+  },
+  "movieorca": {
+    "title": "Watch Full Movies Online - MovieOrca.bz",
+    "description": "Watch full movies online and stream the latest Tv Series. Over 300000 titles, Fast Streaming, no Buffering",
+    "descriptionSource": "description",
+    "sourceUrl": "https://movieorca.bz/",
+    "fetchedAt": "2026-12-10T02:07:37.696Z"
+  },
+  "streamsports99": {
+    "title": "StreamSports99 - Official Mirror Links",
+    "description": "Access StreamSports99's verified mirror domains for free live sports streaming. Updated daily with working links. No registration required.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://streamsports99.com/",
+    "fetchedAt": "2026-12-10T02:07:36.694Z"
+  },
+  "gotaku": {
+    "title": "Gotaku — Watch Anime Online for FREE in SUB & DUB",
+    "description": "Gotaku is the best site to watch anime online for FREE in SUB & DUB. Fastest new episode updates, fast streaming and no sign-up required. NO ADS!",
+    "descriptionSource": "description",
+    "sourceUrl": "https://gotaku.to/",
+    "fetchedAt": "2026-12-10T02:07:37.811Z"
+  },
+  "everythingmoe": {
+    "title": "EverythingMoe - Index of the best Anime/Manga sites",
+    "description": "Curated index of everything Otaku culture. Up-to-date reviews of the best Anime/Manga websites, Apps, Light Novels, Music, Games, Asian Drama, VTuber, etc",
+    "descriptionSource": "description",
+    "sourceUrl": "https://everythingmoe.com/",
+    "fetchedAt": "2026-12-10T02:07:38.675Z"
+  },
+  "fmhy": {
+    "title": "Welcome • freemediaheckyeah",
+    "description": "The largest collection of free stuff on the internet!",
+    "descriptionSource": "description",
+    "sourceUrl": "https://fmhy.net/",
+    "fetchedAt": "2026-12-10T02:07:40.762Z"
+  },
+  "wotaku": {
+    "title": "Wotaku • Wotaku.wiki by Duck",
+    "description": "Wotaku, your hub for all otaku interests. We list websites for Anime, Manga, Light Novels, Music, Games and Hentai, also Aniyomi and Mihon extensions.",
+    "descriptionSource": "description",
+    "sourceUrl": "https://wotaku.wiki/",
+    "fetchedAt": "2026-12-10T02:07:40.212Z"
+  },
+  "eztv": {
+    "title": "EZTV - TV Torrents Online Series Download | Official",
+    "description": "EZTV, your one stop source for all your favorite TV shows. FREE downloads! Watch more TV Series than ever. EZTV is releasing daily new episodes. SAFE!",
+    "descriptionSource": "description",
+    "sourceUrl": "https://eztvx.to/",
+    "fetchedAt": "2026-12-10T02:07:40.275Z"
+  }
+}

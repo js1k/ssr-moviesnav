@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "plex",
+    "name": "Plex",
+    "url": "https://www.plex.tv/",
+    "logo": "/logos/plex.jpg",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "intro": "通过免费点播片库看电影、追剧，也可以切换到直播频道。"
+  },
+  {
+    "slug": "bili",
+    "name": "哔哩哔哩",
+    "url": "https://www.bilibili.com/",
+    "logo": "/logos/bili.png",
+    "categories": [
+      "anime",
+      "documentary"
+    ],
+    "intro": "追当季番剧、看原创动画，也能在纪录片分区发现新的兴趣。"
+  },
+  {
+    "slug": "pluto",
+    "name": "Pluto TV",
+    "url": "https://pluto.tv/",
+    "logo": "/logos/pluto.jpg",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "intro": "按频道收看免费直播，或从点播片库里挑选电影与经典剧集。"
+  },
+  {
+    "slug": "blender",
+    "name": "Blender Studio",
+    "url": "https://studio.blender.org/",
+    "logo": "/logos/blender.png",
+    "categories": [
+      "anime",
+      "movies"
+    ],
+    "intro": "观看 Blender 团队制作的开放电影，了解原画、分镜与动画制作。"
+  },
+  {
+    "slug": "redbull",
+    "name": "Red Bull TV",
+    "url": "https://www.redbull.tv/en",
+    "logo": "/logos/redbull.svg",
+    "categories": [
+      "sports",
+      "documentary"
+    ],
+    "intro": "跟随镜头走进山地骑行、冲浪和赛车现场，收看赛事与运动纪录片。"
+  },
+  {
+    "slug": "viki",
+    "name": "Rakuten Viki",
+    "url": "https://www.viki.com/",
+    "logo": "/logos/viki.png",
+    "categories": [
+      "series",
+      "movies"
+    ],
+    "intro": "聚合韩国、中国等地的亚洲影视作品，提供多语言社区字幕。"
+  },
+  {
+    "slug": "cinejoy",
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
+    "logo": "/logos/cinejoy.png",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "intro": "以电影和剧集为主的英语流媒体站点，适合按片名查找作品。"
+  },
+  {
+    "slug": "nfb",
+    "name": "National Film Board",
+    "url": "https://www.nfb.ca/",
+    "logo": "/logos/nfb.png",
+    "categories": [
+      "documentary",
+      "anime",
+      "movies"
+    ],
+    "intro": "加拿大国家电影局的在线片库，收藏纪录片、独立动画和剧情短片。"
+  },
+  {
+    "slug": "justwatch",
+    "name": "JustWatch",
+    "url": "https://www.justwatch.com/",
+    "logo": "/logos/justwatch.png",
+    "categories": [
+      "indexes"
+    ],
+    "intro": "查询一部电影或剧集在你所在地区有哪些点播、租借与购买渠道。"
+  },
+  {
+    "slug": "cctv",
+    "name": "CCTV 节目官网",
+    "url": "https://tv.cctv.com/",
+    "logo": "/logos/cctv.png",
+    "categories": [
+      "series",
+      "sports",
+      "documentary"
+    ],
+    "intro": "查看央视频道的节目单、直播与往期回放，按栏目寻找节目。"
+  },
+  {
+    "slug": "iqiyi",
+    "name": "爱奇艺",
+    "url": "https://www.iqiyi.com/",
+    "logo": "/logos/iqiyi.png",
+    "categories": [
+      "series",
+      "movies",
+      "anime"
+    ],
+    "intro": "从热播剧集、电影到综艺和动漫，按频道浏览中文视频内容。"
+  },
+  {
+    "slug": "anichi",
+    "name": "Anichi",
+    "url": "https://anichi.to/",
+    "logo": "/logos/anichi.png",
+    "categories": [
+      "anime"
+    ],
+    "intro": "按动画作品查找剧集，浏览英语字幕版和英语配音版。"
+  },
+  {
+    "slug": "nasa",
+    "name": "NASA",
+    "url": "https://www.nasa.gov/",
+    "logo": "/logos/nasa.svg",
+    "categories": [
+      "documentary"
+    ],
+    "intro": "浏览美国国家航空航天局的任务影像、太空视频与科学报道。"
+  },
+  {
+    "slug": "movieorca",
+    "name": "MovieOrca",
+    "url": "https://movieorca.bz/",
+    "logo": "/logos/movieorca.png",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "intro": "通过英文片名浏览电影和电视剧，查找感兴趣的影视作品。"
+  },
+  {
+    "slug": "streamsports99",
+    "name": "StreamSports99",
+    "url": "https://streamsports99.com/",
+    "logo": "/logos/streamsports99.png",
+    "categories": [
+      "sports"
+    ],
+    "intro": "体育直播入口索引，首页列出该站当前使用的访问地址。"
+  },
+  {
+    "slug": "gotaku",
+    "name": "Gotaku",
+    "url": "https://gotaku.to/",
+    "logo": "/logos/gotaku.png",
+    "categories": [
+      "anime"
+    ],
+    "intro": "提供日语原声字幕版与英语配音版动画，方便按语言偏好选片。"
+  },
+  {
+    "slug": "everythingmoe",
+    "name": "EverythingMoe",
+    "url": "https://everythingmoe.com/",
+    "logo": "/logos/everythingmoe.png",
+    "categories": [
+      "indexes",
+      "anime"
+    ],
+    "intro": "按用途整理动画、漫画及相关工具，附有站点说明和分类索引。"
+  },
+  {
+    "slug": "fmhy",
+    "name": "FMHY",
+    "url": "https://fmhy.net/",
+    "logo": "/logos/fmhy.png",
+    "categories": [
+      "indexes"
+    ],
+    "intro": "社区维护的免费资源目录，涵盖视频、音频以及常用工具。"
+  },
+  {
+    "slug": "wotaku",
+    "name": "Wotaku",
+    "url": "https://wotaku.wiki/",
+    "logo": "/logos/wotaku.png",
+    "categories": [
+      "indexes",
+      "anime"
+    ],
+    "intro": "从动画和漫画延伸到轻小说与音乐，按兴趣查找相关网站。"
+  },
+  {
+    "slug": "eztv",
+    "name": "EZTV",
+    "url": "https://eztvx.to/",
+    "logo": "/logos/eztv.png",
+    "categories": [
+      "indexes",
+      "series"
+    ],
+    "intro": "以电视节目为主的种子索引，可按剧名和集数查找条目。"
+  }
+]
