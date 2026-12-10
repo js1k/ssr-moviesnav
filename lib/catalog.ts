@@ -1,31 +1,56 @@
+import { cache } from "react";
 import entries from "@/data/sites.json";
 import snapshots from "@/data/metadata.json";
+import brandNames from "@/data/brand-names.json";
+import { categories, domain } from "./categories";
+import { interpolate, languages, type Language, type Locale } from "./i18n";
+import zh from "@/data/summaries/zh.json";
+import en from "@/data/summaries/en.json";
+import fr from "@/data/summaries/fr.json";
+import ar from "@/data/summaries/ar.json";
+import hi from "@/data/summaries/hi.json";
+import id from "@/data/summaries/id.json";
+import ru from "@/data/summaries/ru.json";
+import es from "@/data/summaries/es.json";
+import pt from "@/data/summaries/pt.json";
+import fil from "@/data/summaries/fil.json";
 
-export const categories = [
-  { slug: "movies", name: "电影", icon: "film", description: "浏览电影点播平台、经典片库与独立短片。" },
-  { slug: "series", name: "剧集", icon: "tv", description: "查找中外电视剧、亚洲剧集和直播频道。" },
-  { slug: "anime", name: "动漫", icon: "spark", description: "发现动画短片、当季番剧与动漫资源目录。" },
-  { slug: "sports", name: "体育", icon: "ball", description: "查找赛事直播、运动影像与比赛回放。" },
-  { slug: "documentary", name: "纪录片", icon: "camera", description: "从太空探索到人物故事，按站点浏览纪实影像。" },
-  { slug: "indexes", name: "资源索引", icon: "layers", description: "查找影片的播出平台、剧集资源及专题目录。" },
-] as const;
+export const referenceUrl = "https://www.bestfreestreaming.org/";
+type Snapshot = (typeof snapshots)[keyof typeof snapshots];
+export const metadataBySite: Partial<Record<string, Snapshot>> = snapshots;
+type BrandName = { name: string; sourceUrl: string };
+const brands: Record<string, Partial<Record<Locale, BrandName>>> = brandNames;
+const summaries: Record<Locale, Record<string, string>> = { zh, en, fr, ar, hi, id, ru, es, pt, fil };
 
-export type Category = (typeof categories)[number];
-export type Site = (typeof entries)[number];
-export type Snapshot = (typeof snapshots)[keyof typeof snapshots];
-export const sites: Site[] = entries;
-export const metadataBySite: Record<string, Snapshot> = snapshots;
+export const getSites = cache((locale: Locale) => entries.map((entry) => {
+  const official = brands[entry.slug]?.[locale];
+  const original = metadataBySite[entry.slug]?.description?.trim();
+  // A changed homepage needs a fresh translation. The detail page still quotes it in full.
+  const translated = original && original === summaries.en[entry.slug] ? summaries[locale][entry.slug] : "";
+  return {
+    ...entry, name: official?.name || entry.name, canonicalName: entry.name, brandSourceUrl: official?.sourceUrl,
+    categories: categories.filter((c) => entry.categories.includes(c.slug)).map((c) => c.slug),
+    description: translated || original || "", untranslated: Boolean(original && !translated),
+  };
+}));
+export type Site = ReturnType<typeof getSites>[number];
 
-export function domain(url: string) {
-  return new URL(url).hostname.replace(/^www\./, "");
+export function listingDescription(site: Site, { locale, t }: Language) {
+  const categoryList = new Intl.ListFormat(languages[locale].tag).format(site.categories.map((slug) => t.names[slug]));
+  return interpolate(site.archived ? t.archivedIntro : t.siteIntro, {
+    name: site.name, categories: categoryList, domain: domain(site.url), listing: site.listing?.name || "BestFreeStreaming",
+  });
 }
 
-export function findSites(query: string) {
-  const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  return sites.filter((site) => {
-    const { title, description } = metadataBySite[site.slug];
-    const terms = categories.filter((c) => site.categories.includes(c.slug)).map((c) => c.name);
-    const content = [site.name, site.url, site.intro, title, description, ...terms].join(" ").toLowerCase();
-    return words.every((word) => content.includes(word));
+export function findSites(query: string, language: Language) {
+  const { locale, t } = language;
+  const normalize = (text: string) => text.normalize("NFKC").toLocaleLowerCase(languages[locale].tag);
+  const words = normalize(query).trim().split(/\s+/).filter(Boolean);
+  return getSites(locale).filter((site) => {
+    const source = metadataBySite[site.slug];
+    const aliases = Object.values(brands[site.slug] || {}).map((brand) => brand.name);
+    const terms = normalize([site.name, site.canonicalName, site.slug, ...aliases, site.url, source?.title, source?.description,
+      site.description, site.listing?.name, ...site.categories, ...site.categories.map((slug) => t.names[slug])].join(" "));
+    return words.every((word) => terms.includes(word));
   });
 }

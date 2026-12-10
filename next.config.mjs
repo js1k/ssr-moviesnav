@@ -8,6 +8,17 @@ const config = {
   outputFileTracingRoot: projectRoot,
   poweredByHeader: false,
   devIndicators: false,
+  async redirects() {
+    return [
+      { source: "/zh", destination: "/", permanent: true },
+      { source: "/zh/:path+", destination: "/:path+", permanent: true },
+    ];
+  },
+  async rewrites() {
+    return ["/", "/search", "/saved", "/category/:slug", "/site/:slug", "/collection/fmhy"].map((source) => ({
+      source, destination: source === "/" ? "/zh" : "/zh" + source,
+    }));
+  },
   // Deliver page-specific metadata in the head for every crawler.
   htmlLimitedBots: /.*/,
 };

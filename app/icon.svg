@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect width="36" height="36" rx="9" fill="#C1F585"/><path d="m8 11 8 7-8 7V11Zm8.5-2.1 11.3 9.2-11.3 9.1v-6l4.1-3.1-4.1-3.1z" fill="#11180F"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#c1f585">
+  <title>FlickAtlas 观影地图</title>
+  <style>
+    @media (prefers-color-scheme: light) {
+      svg { fill: #284c38; }
+      .facet { fill: #54834b; }
+    }
+  </style>
+  <path d="M39.2 7.2a27.2 27.2 0 1 0 17.6 17.6l-5.7 9a19.5 19.5 0 1 1-20.9-20.9Z"/>
+  <path d="M59.6 3.2a.8.8 0 0 1 1.2 1.2L39.4 42.9l-18.6 3.8 3.8-18.6Z"/>
+  <path class="facet" fill="#79aa57" d="m60.6 3.4-39.8 43.3 18.6-3.8Z"/>
+</svg>

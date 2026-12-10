@@ -1,20 +1,29 @@
 import type { Metadata } from "next";
 import type { Site } from "./catalog";
+import { defaultLocale, languages, locales, localPath, type Language, type Locale } from "./i18n";
 
-export const origin = new URL(process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? "https://" + process.env.VERCEL_PROJECT_PRODUCTION_URL : "http://localhost:3000")).origin;
+export const siteName = "FlickAtlas";
+export const origin = new URL(process.env.SITE_URL || "https://freemoviewebsites.club").origin;
 export const absolute = (path: string) => new URL(path, origin).href;
-export const siteDescription = "FrameAtlas 幕集收录电影、剧集、动漫、体育与纪录片站点。按分类浏览中文介绍、首页原文及访问入口，找到想看的内容。";
+export const websiteId = (locale: Locale) => absolute(localPath(locale)) + "#website";
 
-export function pageMeta(title: string, description: string, path: string, index = true): Metadata {
+export function languageAlternates(path: string) {
+  return {
+    ...Object.fromEntries(locales.map((l) => [languages[l].tag, absolute(localPath(l, path))])),
+    "x-default": absolute(localPath(defaultLocale, path)),
+  };
+}
+
+export function pageMeta({ locale, t }: Language, name: string, description: string, path: string, index = true): Metadata {
+  const url = absolute(localPath(locale, path));
+  const title = path === "/" ? t.brand + " | " + name : name + " | " + siteName;
+  const image = { url: absolute("/images/share.jpg"), width: 1200, height: 630, type: "image/jpeg", alt: siteName + " · " + t.tagline };
   return {
     title, description,
-    alternates: { canonical: absolute(path) },
-    robots: { index, follow: true },
-    openGraph: {
-      type: "website", locale: "zh_CN", siteName: "FrameAtlas 幕集", title, description, url: absolute(path),
-      images: [{ url: absolute("/images/share.jpg"), width: 1200, height: 630, alt: "FrameAtlas 幕集 · 流媒体导航" }],
-    },
-    twitter: { card: "summary_large_image", title, description, images: [absolute("/images/share.jpg")] },
+    alternates: { canonical: url, languages: index ? languageAlternates(path) : undefined },
+    robots: { index, follow: true, "max-image-preview": index ? "large" : undefined },
+    openGraph: { type: "website", locale: languages[locale].og, siteName, title, description, url, images: [image] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 
@@ -22,11 +31,22 @@ export function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
 }
 
-export function DirectorySchema({ items, name, path }: { items: Site[]; name: string; path: string }) {
+export function pageSchema(locale: Locale, path: string, name: string, description: string) {
+  const url = absolute(localPath(locale, path));
+  return {
+    "@context": "https://schema.org", "@id": url + "#webpage",
+    url, name, description, inLanguage: languages[locale].tag, isPartOf: { "@id": websiteId(locale) },
+    breadcrumb: path === "/" ? undefined : { "@id": url + "#breadcrumb" },
+  };
+}
+
+export function DirectorySchema({ items, name, description, path, locale }: {
+  items: Site[]; name: string; description: string; path: string; locale: Locale;
+}) {
   return <JsonLd data={{
-    "@context": "https://schema.org", "@type": "CollectionPage", name, url: absolute(path), inLanguage: "zh-CN",
-    mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.map((s, i) => ({
-      "@type": "ListItem", position: i + 1, name: s.name, url: absolute("/site/" + s.slug),
+    ...pageSchema(locale, path, name, description), "@type": "CollectionPage",
+    mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.map((site, i) => ({
+      "@type": "ListItem", position: i + 1, name: site.name, url: absolute(localPath(locale, "/site/" + site.slug)),
     })) },
   }} />;
 }

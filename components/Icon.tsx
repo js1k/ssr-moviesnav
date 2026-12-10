@@ -22,12 +22,5 @@ const paths: Record<string, ReactNode> = {
   globe: <><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></>,
 };
 export function Icon({ name, size = 18, className = "" }: { name: string; size?: number; className?: string }) {
-  return <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" className={className}>{paths[name]}</svg>;
-}
-
-export function BrandMark() {
-  return <svg aria-hidden="true" className="brand-mark" width="32" height="32" viewBox="0 0 36 36" fill="none">
-    <rect width="36" height="36" rx="9" fill="#C1F585"/>
-    <path d="m8 11 8 7-8 7V11Zm8.5-2.1 11.3 9.2-11.3 9.1v-6l4.1-3.1-4.1-3.1z" fill="#11180F"/>
-  </svg>;
+  return <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" className={["right", "left", "arrow"].includes(name) ? "directional " + className : className}>{paths[name]}</svg>;
 }

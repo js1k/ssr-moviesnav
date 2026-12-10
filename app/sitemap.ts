@@ -1,10 +1,18 @@
 import type { MetadataRoute } from "next";
-import { absolute } from "@/lib/seo";
-import { categories, metadataBySite, sites } from "@/lib/catalog";
+import entries from "@/data/sites.json";
+import { absolute, languageAlternates } from "@/lib/seo";
+import { metadataBySite } from "@/lib/catalog";
+import { categories } from "@/lib/categories";
+import { locales, localPath } from "@/lib/i18n";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    { url: absolute("/") },
-    ...categories.map((c) => ({ url: absolute("/category/" + c.slug) })),
-    ...sites.map((s) => ({ url: absolute("/site/" + s.slug), lastModified: metadataBySite[s.slug].fetchedAt })),
+  const pages: { path: string; lastModified?: string }[] = [
+    { path: "/" }, { path: "/collection/fmhy" },
+    ...categories.map((c) => ({ path: "/category/" + c.slug })),
+    ...entries.map((s) => ({ path: "/site/" + s.slug, lastModified: metadataBySite[s.slug]?.fetchedAt || undefined })),
   ];
+  return pages.flatMap(({ path, lastModified }) => {
+    const alternates = { languages: languageAlternates(path) };
+    return locales.map((locale) => ({ url: absolute(localPath(locale, path)), lastModified, alternates }));
+  });
 }

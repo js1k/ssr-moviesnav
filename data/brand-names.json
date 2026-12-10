@@ -1,0 +1,46 @@
+{
+  "flixer": {
+    "en": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/en"
+    },
+    "zh": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/zh"
+    },
+    "fr": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/fr"
+    },
+    "ar": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/ar"
+    },
+    "hi": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/hi"
+    },
+    "ru": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/ru"
+    },
+    "es": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/es"
+    },
+    "pt": {
+      "name": "FLIXER",
+      "sourceUrl": "https://flixer.gd/pt"
+    }
+  },
+  "torrentclaw": {
+    "en": {
+      "name": "TorrentClaw",
+      "sourceUrl": "https://torrentclaw.com/"
+    },
+    "es": {
+      "name": "TorrentClaw",
+      "sourceUrl": "https://torrentclaw.com/es"
+    }
+  }
+}

@@ -1,219 +1,1972 @@
 [
   {
-    "slug": "plex",
-    "name": "Plex",
-    "url": "https://www.plex.tv/",
-    "logo": "/logos/plex.jpg",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "intro": "通过免费点播片库看电影、追剧，也可以切换到直播频道。"
-  },
-  {
-    "slug": "bili",
-    "name": "哔哩哔哩",
-    "url": "https://www.bilibili.com/",
-    "logo": "/logos/bili.png",
-    "categories": [
-      "anime",
-      "documentary"
-    ],
-    "intro": "追当季番剧、看原创动画，也能在纪录片分区发现新的兴趣。"
-  },
-  {
-    "slug": "pluto",
-    "name": "Pluto TV",
-    "url": "https://pluto.tv/",
-    "logo": "/logos/pluto.jpg",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "intro": "按频道收看免费直播，或从点播片库里挑选电影与经典剧集。"
-  },
-  {
-    "slug": "blender",
-    "name": "Blender Studio",
-    "url": "https://studio.blender.org/",
-    "logo": "/logos/blender.png",
-    "categories": [
-      "anime",
-      "movies"
-    ],
-    "intro": "观看 Blender 团队制作的开放电影，了解原画、分镜与动画制作。"
-  },
-  {
-    "slug": "redbull",
-    "name": "Red Bull TV",
-    "url": "https://www.redbull.tv/en",
-    "logo": "/logos/redbull.svg",
-    "categories": [
-      "sports",
-      "documentary"
-    ],
-    "intro": "跟随镜头走进山地骑行、冲浪和赛车现场，收看赛事与运动纪录片。"
-  },
-  {
-    "slug": "viki",
-    "name": "Rakuten Viki",
-    "url": "https://www.viki.com/",
-    "logo": "/logos/viki.png",
-    "categories": [
-      "series",
-      "movies"
-    ],
-    "intro": "聚合韩国、中国等地的亚洲影视作品，提供多语言社区字幕。"
-  },
-  {
     "slug": "cinejoy",
     "name": "Cinejoy",
-    "url": "https://cinejoy.pk/",
+    "url": "https://cinejoy.pk",
     "logo": "/logos/cinejoy.png",
+    "preview": "/previews/cinejoy.webp",
     "categories": [
       "movies",
       "series"
     ],
-    "intro": "以电影和剧集为主的英语流媒体站点，适合按片名查找作品。"
+    "rank": 1,
+    "adScore": "low",
+    "archived": false
   },
   {
-    "slug": "nfb",
-    "name": "National Film Board",
-    "url": "https://www.nfb.ca/",
-    "logo": "/logos/nfb.png",
+    "slug": "watched",
+    "name": "Watched",
+    "url": "https://watched.cx/home",
+    "logo": "/logos/watched.png",
+    "preview": "/previews/watched.webp",
     "categories": [
-      "documentary",
-      "anime",
-      "movies"
-    ],
-    "intro": "加拿大国家电影局的在线片库，收藏纪录片、独立动画和剧情短片。"
-  },
-  {
-    "slug": "justwatch",
-    "name": "JustWatch",
-    "url": "https://www.justwatch.com/",
-    "logo": "/logos/justwatch.png",
-    "categories": [
-      "indexes"
-    ],
-    "intro": "查询一部电影或剧集在你所在地区有哪些点播、租借与购买渠道。"
-  },
-  {
-    "slug": "cctv",
-    "name": "CCTV 节目官网",
-    "url": "https://tv.cctv.com/",
-    "logo": "/logos/cctv.png",
-    "categories": [
-      "series",
-      "sports",
-      "documentary"
-    ],
-    "intro": "查看央视频道的节目单、直播与往期回放，按栏目寻找节目。"
-  },
-  {
-    "slug": "iqiyi",
-    "name": "爱奇艺",
-    "url": "https://www.iqiyi.com/",
-    "logo": "/logos/iqiyi.png",
-    "categories": [
-      "series",
       "movies",
-      "anime"
+      "series"
     ],
-    "intro": "从热播剧集、电影到综艺和动漫，按频道浏览中文视频内容。"
-  },
-  {
-    "slug": "anichi",
-    "name": "Anichi",
-    "url": "https://anichi.to/",
-    "logo": "/logos/anichi.png",
-    "categories": [
-      "anime"
-    ],
-    "intro": "按动画作品查找剧集，浏览英语字幕版和英语配音版。"
-  },
-  {
-    "slug": "nasa",
-    "name": "NASA",
-    "url": "https://www.nasa.gov/",
-    "logo": "/logos/nasa.svg",
-    "categories": [
-      "documentary"
-    ],
-    "intro": "浏览美国国家航空航天局的任务影像、太空视频与科学报道。"
+    "rank": 2,
+    "adScore": "low",
+    "archived": false
   },
   {
     "slug": "movieorca",
     "name": "MovieOrca",
-    "url": "https://movieorca.bz/",
+    "url": "https://movieorca.bz",
     "logo": "/logos/movieorca.png",
+    "preview": "/previews/movieorca.webp",
     "categories": [
       "movies",
       "series"
     ],
-    "intro": "通过英文片名浏览电影和电视剧，查找感兴趣的影视作品。"
+    "rank": 3,
+    "adScore": "low",
+    "archived": false
   },
   {
-    "slug": "streamsports99",
-    "name": "StreamSports99",
-    "url": "https://streamsports99.com/",
-    "logo": "/logos/streamsports99.png",
+    "slug": "cyneva",
+    "name": "Cyneva",
+    "url": "https://cyneva.space",
+    "logo": "/logos/cyneva.png",
+    "preview": "/previews/cyneva.webp",
     "categories": [
-      "sports"
+      "movies",
+      "series"
     ],
-    "intro": "体育直播入口索引，首页列出该站当前使用的访问地址。"
+    "rank": 4,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "cineshine",
+    "name": "Cineshine",
+    "url": "https://cineshine.org",
+    "logo": "/logos/cineshine.png",
+    "preview": "/previews/cineshine.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 5,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "allflix",
+    "name": "AllFlix",
+    "url": "https://allflix.org",
+    "logo": "/logos/allflix.png",
+    "preview": "/previews/allflix.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 6,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "sinya",
+    "name": "Sinya",
+    "url": "https://sinya.st",
+    "logo": "/logos/sinya.png",
+    "preview": "/previews/sinya.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 7,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "cinebros",
+    "name": "CineBros",
+    "url": "https://cinebros.net",
+    "logo": "/logos/cinebros.png",
+    "preview": "/previews/cinebros.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 8,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "movisu",
+    "name": "Movisu",
+    "url": "https://movisu.app",
+    "logo": "/logos/movisu.png",
+    "preview": "/previews/movisu.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 9,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "daoban",
+    "name": "Daoban",
+    "url": "https://daoban.lol",
+    "logo": "/logos/daoban.png",
+    "preview": "/previews/daoban.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 10,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "nuuh",
+    "name": "Nuuh",
+    "url": "https://nuuh.lat",
+    "logo": "/logos/nuuh.png",
+    "preview": "/previews/nuuh.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 11,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "reelix",
+    "name": "Reelix",
+    "url": "https://reelix.ac",
+    "logo": "/logos/reelix.png",
+    "preview": "/previews/reelix.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 12,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "nexa",
+    "name": "Nexa",
+    "url": "https://nexa.mov",
+    "logo": "/logos/nexa.png",
+    "preview": "/previews/nexa.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 13,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "bingebang",
+    "name": "BingeBang",
+    "url": "https://bingebang.sx",
+    "logo": "/logos/bingebang.png",
+    "preview": "/previews/bingebang.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 14,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "atlantic",
+    "name": "Atlantic",
+    "url": "https://atlantic.bz",
+    "logo": "/logos/atlantic.png",
+    "preview": "/previews/atlantic.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 15,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "vivarium",
+    "name": "Vivarium",
+    "url": "https://vivarium.st",
+    "logo": "/logos/vivarium.png",
+    "preview": "/previews/vivarium.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 16,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "nova",
+    "name": "Nova",
+    "url": "https://novahd.cc",
+    "logo": "/logos/nova.png",
+    "preview": "/previews/nova.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 17,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "flystream",
+    "name": "FlyStream",
+    "url": "https://flystream.net",
+    "logo": "/logos/flystream.png",
+    "preview": "/previews/flystream.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 18,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "cinevu",
+    "name": "Cinevu",
+    "url": "https://cinevu.icu",
+    "logo": "/logos/cinevu.png",
+    "preview": "/previews/cinevu.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 19,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "rivo",
+    "name": "Rivo",
+    "url": "https://rivo.st",
+    "logo": "/logos/rivo.png",
+    "preview": "/previews/rivo.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 20,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "ghostflix",
+    "name": "Ghostflix",
+    "url": "https://ghostflix.st",
+    "logo": "/logos/ghostflix.png",
+    "preview": "/previews/ghostflix.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 21,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "framextv",
+    "name": "FrameXTV",
+    "url": "https://framextv.pro",
+    "logo": "/logos/framextv.png",
+    "preview": "/previews/framextv.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 22,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "zetmoon",
+    "name": "ZetMoon",
+    "url": "https://zetmoon.live",
+    "logo": "/logos/zetmoon.png",
+    "preview": "/previews/zetmoon.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 23,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "flickbuff",
+    "name": "Flickbuff",
+    "url": "https://flickbuff.cc",
+    "logo": "/logos/flickbuff.png",
+    "preview": "/previews/flickbuff.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 24,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "flaxfer",
+    "name": "Flaxfer",
+    "url": "https://flaxfer.lol",
+    "logo": "/logos/flaxfer.png",
+    "preview": "/previews/flaxfer.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 25,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "zxcstream",
+    "name": "ZXCStream",
+    "url": "https://zxcstream.com",
+    "logo": "/logos/zxcstream.png",
+    "preview": "/previews/zxcstream.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 26,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "cineruv",
+    "name": "Cineruv",
+    "url": "https://cineruv.website",
+    "logo": "/logos/cineruv.png",
+    "preview": "/previews/cineruv.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 27,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "filmex",
+    "name": "Filmex",
+    "url": "https://filmex.to",
+    "logo": "/logos/filmex.png",
+    "preview": "/previews/filmex.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 28,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "dulo",
+    "name": "Dulo",
+    "url": "https://dulo.mov",
+    "logo": "/logos/dulo.png",
+    "preview": "/previews/dulo.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 29,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "flixeo",
+    "name": "Flixeo",
+    "url": "https://flixeo.tv/home",
+    "logo": "/logos/flixeo.png",
+    "preview": "/previews/flixeo.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 30,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://flixeo.tv/"
+  },
+  {
+    "slug": "hydrahd",
+    "name": "HydraHD",
+    "url": "https://hydrahd.info",
+    "logo": "/logos/hydrahd.png",
+    "preview": "/previews/hydrahd.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 31,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "redflix",
+    "name": "Redflix",
+    "url": "https://redflix.ac",
+    "logo": "/logos/redflix.png",
+    "preview": "/previews/redflix.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 32,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "ridomovies",
+    "name": "RidoMovies",
+    "url": "https://ridomovie.to/home",
+    "logo": "/logos/ridomovies.png",
+    "preview": "/previews/ridomovies.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 33,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "flixbaba",
+    "name": "Flixbaba",
+    "url": "https://flixbaba.info",
+    "logo": "/logos/flixbaba.png",
+    "preview": "/previews/flixbaba.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 34,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "streamingunity",
+    "name": "StreamingUnity",
+    "url": "https://streamingunity.dog",
+    "logo": "/logos/streamingunity.png",
+    "preview": "/previews/streamingunity.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 35,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "vexo",
+    "name": "Vexo",
+    "url": "https://vexo.surf",
+    "logo": "/logos/vexo.png",
+    "preview": "/previews/vexo.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 36,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "movienerds",
+    "name": "MovieNerds",
+    "url": "https://movienerds.site",
+    "logo": "/logos/movienerds.png",
+    "preview": "/previews/movienerds.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 37,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "vidplay",
+    "name": "VidPlay",
+    "url": "https://vidplay.top",
+    "logo": "/logos/vidplay.png",
+    "preview": "/previews/vidplay.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 38,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "theflixbay",
+    "name": "TheFlixBay",
+    "url": "https://theflixbay.com",
+    "logo": "/logos/theflixbay.png",
+    "preview": "/previews/theflixbay.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 39,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "nepu",
+    "name": "NEPU",
+    "url": "https://nepu.io",
+    "logo": "/logos/nepu.png",
+    "preview": "/previews/nepu.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 40,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "netprime",
+    "name": "NetPrime",
+    "url": "https://netprime.me",
+    "logo": "/logos/netprime.png",
+    "preview": "/previews/netprime.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 41,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "freekz",
+    "name": "Freekz",
+    "url": "https://freekz.to",
+    "logo": "/logos/freekz.png",
+    "preview": "/previews/freekz.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 42,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "rive",
+    "name": "Rive",
+    "url": "https://rentry.co/rivestream",
+    "logo": "/logos/rive.png",
+    "preview": "/previews/rive.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 43,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "solarmovie",
+    "name": "SolarMovie",
+    "url": "https://solarmovie2.com",
+    "logo": "/logos/solarmovie.png",
+    "preview": "/previews/solarmovie.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 44,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "yesmovies",
+    "name": "YesMovies",
+    "url": "https://yesmovies.ag",
+    "logo": "/logos/yesmovies.png",
+    "preview": "/previews/yesmovies.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 45,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "2flix",
+    "name": "2Flix",
+    "url": "https://2flix.lol/home",
+    "logo": "/logos/2flix.png",
+    "preview": "/previews/2flix.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 46,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://2flix.lol/"
+  },
+  {
+    "slug": "cornclick",
+    "name": "CornClick",
+    "url": "https://cornclick.by",
+    "logo": "/logos/cornclick.png",
+    "preview": "/previews/cornclick.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 47,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "flixer",
+    "name": "FLIXER",
+    "url": "https://flixer.gd",
+    "logo": "/logos/flixer.png",
+    "preview": "/previews/flixer.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 48,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "moviesjoy",
+    "name": "MoviesJoy",
+    "url": "https://moviesjoy.bz/home",
+    "logo": "/logos/moviesjoy.png",
+    "preview": "/previews/moviesjoy.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 49,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://moviesjoy.bz/"
+  },
+  {
+    "slug": "movish",
+    "name": "Movish",
+    "url": "https://movish.to/home",
+    "logo": "/logos/movish.png",
+    "preview": "/previews/movish.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 50,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://movish.to/"
+  },
+  {
+    "slug": "mooplay",
+    "name": "MooPlay",
+    "url": "https://mooplay.cc",
+    "logo": "/logos/mooplay.png",
+    "preview": "/previews/mooplay.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 51,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "boredflix",
+    "name": "BoredFlix",
+    "url": "https://boredflix.to",
+    "logo": "/logos/boredflix.png",
+    "preview": "/previews/boredflix.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": 52,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "noxx",
+    "name": "NOXX",
+    "url": "https://noxx.gg",
+    "logo": "/logos/noxx.png",
+    "preview": "/previews/noxx.webp",
+    "categories": [
+      "series"
+    ],
+    "rank": 53,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "azmovies",
+    "name": "AZMovies",
+    "url": "https://azmovies.to",
+    "logo": "/logos/azmovies.png",
+    "preview": "/previews/azmovies.webp",
+    "categories": [
+      "movies"
+    ],
+    "rank": 54,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "anichi",
+    "name": "Anichi",
+    "url": "https://anichi.to/home",
+    "logo": "/logos/anichi.png",
+    "preview": "/previews/anichi.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": false,
+    "metadataUrl": "https://anichi.to/"
+  },
+  {
+    "slug": "anizone",
+    "name": "AniZone",
+    "url": "https://anizone.to",
+    "logo": "/logos/anizone.png",
+    "preview": "/previews/anizone.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "xanime",
+    "name": "Xanime",
+    "url": "https://xanime.me",
+    "logo": "/logos/xanime.png",
+    "preview": "/previews/xanime.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": false
   },
   {
     "slug": "gotaku",
     "name": "Gotaku",
-    "url": "https://gotaku.to/",
+    "url": "https://gotaku.to",
     "logo": "/logos/gotaku.png",
+    "preview": "/previews/gotaku.webp",
     "categories": [
       "anime"
     ],
-    "intro": "提供日语原声字幕版与英语配音版动画，方便按语言偏好选片。"
+    "rank": null,
+    "adScore": "low",
+    "archived": false
   },
   {
-    "slug": "everythingmoe",
-    "name": "EverythingMoe",
-    "url": "https://everythingmoe.com/",
-    "logo": "/logos/everythingmoe.png",
+    "slug": "mmani",
+    "name": "MMani",
+    "url": "https://mmani.com",
+    "logo": "/logos/mmani.png",
+    "preview": "/previews/mmani.webp",
     "categories": [
-      "indexes",
       "anime"
     ],
-    "intro": "按用途整理动画、漫画及相关工具，附有站点说明和分类索引。"
+    "rank": null,
+    "adScore": "low",
+    "archived": false
   },
   {
-    "slug": "fmhy",
-    "name": "FMHY",
-    "url": "https://fmhy.net/",
-    "logo": "/logos/fmhy.png",
+    "slug": "shonen",
+    "name": "Shonen",
+    "url": "https://shonen.to",
+    "logo": "/logos/shonen.png",
+    "preview": "/previews/shonen.webp",
     "categories": [
-      "indexes"
-    ],
-    "intro": "社区维护的免费资源目录，涵盖视频、音频以及常用工具。"
-  },
-  {
-    "slug": "wotaku",
-    "name": "Wotaku",
-    "url": "https://wotaku.wiki/",
-    "logo": "/logos/wotaku.png",
-    "categories": [
-      "indexes",
       "anime"
     ],
-    "intro": "从动画和漫画延伸到轻小说与音乐，按兴趣查找相关网站。"
+    "rank": null,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "9ime",
+    "name": "9ime",
+    "url": "https://9ime.live/home",
+    "logo": "/logos/9ime.png",
+    "preview": "/previews/9ime.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": false,
+    "metadataUrl": "https://9ime.live/"
+  },
+  {
+    "slug": "animeparadise",
+    "name": "AnimeParadise",
+    "url": "https://animeparadise.moe",
+    "logo": "/logos/animeparadise.png",
+    "preview": "/previews/animeparadise.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "kotoplay",
+    "name": "KotoPlay",
+    "url": "https://kotoplay.to",
+    "logo": "/logos/kotoplay.png",
+    "preview": "/previews/kotoplay.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "anv",
+    "name": "Anv",
+    "url": "https://anv.to",
+    "logo": "/logos/anv.png",
+    "preview": "/previews/anv.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "ani-pm",
+    "name": "Ani.pm",
+    "url": "https://ani.pm",
+    "logo": "/logos/ani-pm.png",
+    "preview": "/previews/ani-pm.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "reanime",
+    "name": "ReAnime",
+    "url": "https://reanime.cz/home",
+    "logo": "/logos/reanime.png",
+    "preview": "/previews/reanime.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://reanime.cz/"
+  },
+  {
+    "slug": "kickassanime",
+    "name": "KickAssAnime",
+    "url": "https://kaa.lt",
+    "logo": "/logos/kickassanime.png",
+    "preview": "/previews/kickassanime.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "anilight",
+    "name": "AniLight",
+    "url": "https://anilight.live",
+    "logo": "/logos/anilight.png",
+    "preview": "/previews/anilight.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "miruro",
+    "name": "Miruro",
+    "url": "https://miruro.com",
+    "logo": "/logos/miruro.png",
+    "preview": "/previews/miruro.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "mkissa",
+    "name": "MKissa",
+    "url": "https://mkissa.to/anime",
+    "logo": "/logos/mkissa.png",
+    "preview": "/previews/mkissa.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://mkissa.to/"
+  },
+  {
+    "slug": "dragonroll",
+    "name": "Dragonroll",
+    "url": "https://dragonroll.to/home",
+    "logo": "/logos/dragonroll.png",
+    "preview": "/previews/dragonroll.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://dragonroll.to/"
+  },
+  {
+    "slug": "otanox",
+    "name": "OtaNox",
+    "url": "https://otanox.online",
+    "logo": "/logos/otanox.png",
+    "preview": "/previews/otanox.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "anistream",
+    "name": "AniStream",
+    "url": "https://anistream.one/home",
+    "logo": "/logos/anistream.png",
+    "preview": "/previews/anistream.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://anistream.one/"
+  },
+  {
+    "slug": "anisnatch",
+    "name": "AniSnatch",
+    "url": "https://anisnatch.to/home",
+    "logo": "/logos/anisnatch.png",
+    "preview": "/previews/anisnatch.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://anisnatch.to/"
+  },
+  {
+    "slug": "zanix",
+    "name": "Zanix",
+    "url": "https://zanix.tr/home",
+    "logo": "/logos/zanix.png",
+    "preview": "/previews/zanix.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://zanix.tr/"
+  },
+  {
+    "slug": "anikage",
+    "name": "Anikage",
+    "url": "https://anikage.cc",
+    "logo": "/logos/anikage.png",
+    "preview": "/previews/anikage.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "anime-nexus",
+    "name": "Anime Nexus",
+    "url": "https://anime.nexus",
+    "logo": "/logos/anime-nexus.png",
+    "preview": "/previews/anime-nexus.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "enma",
+    "name": "Enma",
+    "url": "https://enma.lol/home",
+    "logo": "/logos/enma.png",
+    "preview": "/previews/enma.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://enma.lol/"
+  },
+  {
+    "slug": "koto",
+    "name": "Koto",
+    "url": "https://kototv.to",
+    "logo": "/logos/koto.png",
+    "preview": "/previews/koto.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "anigato",
+    "name": "AniGato",
+    "url": "https://anigato.lol",
+    "logo": "/logos/anigato.png",
+    "preview": "/previews/anigato.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": false
+  },
+  {
+    "slug": "animesogo",
+    "name": "AnimeSogo",
+    "url": "https://animesogo.to/home",
+    "logo": "/logos/animesogo.png",
+    "preview": "/previews/animesogo.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false,
+    "metadataUrl": "https://animesogo.to/"
+  },
+  {
+    "slug": "anify",
+    "name": "Anify",
+    "url": "https://anify.to",
+    "logo": "/logos/anify.png",
+    "preview": "/previews/anify.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "animesalt",
+    "name": "AnimeSalt",
+    "url": "https://animesalt.to",
+    "logo": "/logos/animesalt.png",
+    "preview": "/previews/animesalt.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "animeheaven",
+    "name": "AnimeHeaven",
+    "url": "https://animeheaven.me",
+    "logo": "/logos/animeheaven.png",
+    "preview": "/previews/animeheaven.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "animepahe",
+    "name": "Animepahe",
+    "url": "https://animepahe.com",
+    "logo": "/logos/animepahe.png",
+    "preview": "/previews/animepahe.webp",
+    "categories": [
+      "anime"
+    ],
+    "rank": null,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "ppv",
+    "name": "PPV",
+    "url": "https://mirrors.st",
+    "logo": "/logos/ppv.png",
+    "preview": "/previews/ppv.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "daddylive",
+    "name": "DaddyLive",
+    "url": "https://daddylive.pk",
+    "logo": "/logos/daddylive.png",
+    "preview": "/previews/daddylive.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "streameast",
+    "name": "Streameast",
+    "url": "https://gostreameast.link",
+    "logo": "/logos/streameast.png",
+    "preview": "/previews/streameast.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "streamsports99",
+    "name": "StreamSports99",
+    "url": "https://streamsports99.com",
+    "logo": "/logos/streamsports99.png",
+    "preview": "/previews/streamsports99.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "timstreams",
+    "name": "TimStreams",
+    "url": "https://tim-streams.com",
+    "logo": "/logos/timstreams.png",
+    "preview": "/previews/timstreams.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "ntv",
+    "name": "NTV",
+    "url": "https://ntvx.link",
+    "logo": "/logos/ntv.png",
+    "preview": "/previews/ntv.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "offside",
+    "name": "Offside",
+    "url": "https://offside.st",
+    "logo": "/logos/offside.png",
+    "preview": "/previews/offside.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "pitsport",
+    "name": "PitSport",
+    "url": "https://pitsport.st",
+    "logo": "/logos/pitsport.png",
+    "preview": "/previews/pitsport.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "thetvapp",
+    "name": "TheTVApp",
+    "url": "https://thetvapp.gd",
+    "logo": "/logos/thetvapp.png",
+    "preview": "/previews/thetvapp.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "matchora",
+    "name": "MatchOra",
+    "url": "https://matchora.link",
+    "logo": "/logos/matchora.png",
+    "preview": "/previews/matchora.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "streamit",
+    "name": "Streamit",
+    "url": "https://streamit.st",
+    "logo": "/logos/streamit.png",
+    "preview": "/previews/streamit.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "livextv",
+    "name": "LiveXTV",
+    "url": "https://livextv.pro",
+    "logo": "/logos/livextv.png",
+    "preview": "/previews/livextv.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "bintv",
+    "name": "BINTV",
+    "url": "https://bintv.app",
+    "logo": "/logos/bintv.png",
+    "preview": "/previews/bintv.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "sportontv",
+    "name": "SportOnTV",
+    "url": "https://sportontv.stream",
+    "logo": "/logos/sportontv.png",
+    "preview": "/previews/sportontv.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "sportsurge",
+    "name": "SportSurge",
+    "url": "https://sportsurge.net",
+    "logo": "/logos/sportsurge.png",
+    "preview": "/previews/sportsurge.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "streamfree",
+    "name": "StreamFree",
+    "url": "https://strmfree.link",
+    "logo": "/logos/streamfree.png",
+    "preview": "/previews/streamfree.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "damitv",
+    "name": "Damitv",
+    "url": "https://damitv.st",
+    "logo": "/logos/damitv.png",
+    "preview": "/previews/damitv.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "falconstreams",
+    "name": "FalconStreams",
+    "url": "https://falconsstreams.com",
+    "logo": "/logos/falconstreams.png",
+    "preview": "/previews/falconstreams.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "rushstreams",
+    "name": "RushStreams",
+    "url": "https://rushstreams.me",
+    "logo": "/logos/rushstreams.png",
+    "preview": "/previews/rushstreams.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "streamcorner",
+    "name": "StreamCorner",
+    "url": "https://beacons.ai/streamcorner",
+    "logo": "/logos/streamcorner.png",
+    "preview": "/previews/streamcorner.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "roxiestreams",
+    "name": "RoxieStreams",
+    "url": "https://roxiestreams.su",
+    "logo": "/logos/roxiestreams.png",
+    "preview": "/previews/roxiestreams.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": false
+  },
+  {
+    "slug": "sportsbite",
+    "name": "SportsBite",
+    "url": "https://sportsbite.org",
+    "logo": "/logos/sportsbite.png",
+    "preview": "/previews/sportsbite.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "aurasports",
+    "name": "AuraSports",
+    "url": "https://aurasports.xyz",
+    "logo": "/logos/aurasports.png",
+    "preview": "/previews/aurasports.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "rerace",
+    "name": "Rerace",
+    "url": "https://rerace.lol",
+    "logo": "/logos/rerace.png",
+    "preview": "/previews/rerace.webp",
+    "categories": [
+      "sports"
+    ],
+    "rank": null,
+    "adScore": "high",
+    "archived": false
+  },
+  {
+    "slug": "yts",
+    "name": "YTS",
+    "url": "https://yts.gg/home",
+    "logo": "/logos/yts.png",
+    "preview": "/previews/yts.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://yts.gg/"
+  },
+  {
+    "slug": "1337x",
+    "name": "1337x",
+    "url": "https://1337x.to",
+    "logo": "/logos/1337x.png",
+    "preview": "/previews/1337x.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "the-pirate-bay",
+    "name": "The Pirate Bay",
+    "url": "https://thepiratebay.org",
+    "logo": "/logos/the-pirate-bay.png",
+    "preview": "/previews/the-pirate-bay.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "ext",
+    "name": "EXT",
+    "url": "https://ext.to",
+    "logo": "/logos/ext.png",
+    "preview": "/previews/ext.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "torrentclaw",
+    "name": "TorrentClaw",
+    "url": "https://torrentclaw.com",
+    "logo": "/logos/torrentclaw.png",
+    "preview": "/previews/torrentclaw.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "limetorrents",
+    "name": "LimeTorrents",
+    "url": "https://limetorrents.lol",
+    "logo": "/logos/limetorrents.png",
+    "preview": "/previews/limetorrents.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
   },
   {
     "slug": "eztv",
     "name": "EZTV",
-    "url": "https://eztvx.to/",
+    "url": "https://eztvx.to/home",
     "logo": "/logos/eztv.png",
+    "preview": "/previews/eztv.webp",
     "categories": [
-      "indexes",
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://eztvx.to/"
+  },
+  {
+    "slug": "nyaa",
+    "name": "Nyaa",
+    "url": "https://nyaa.si",
+    "logo": "/logos/nyaa.png",
+    "preview": "/previews/nyaa.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "fitgirl-repacks",
+    "name": "FitGirl Repacks",
+    "url": "https://fitgirl-repacks.site",
+    "logo": "/logos/fitgirl-repacks.png",
+    "preview": "/previews/fitgirl-repacks.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "torrentdownloads",
+    "name": "TorrentDownloads",
+    "url": "https://torrentdownloads.pro",
+    "logo": "/logos/torrentdownloads.png",
+    "preview": "/previews/torrentdownloads.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "skidrow-reloaded",
+    "name": "Skidrow Reloaded",
+    "url": "https://skidrowreloaded.com",
+    "logo": "/logos/skidrow-reloaded.png",
+    "preview": "/previews/skidrow-reloaded.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "torrentgalaxy",
+    "name": "TorrentGalaxy",
+    "url": "https://torrentgalaxy.net",
+    "logo": "/logos/torrentgalaxy.png",
+    "preview": "/previews/torrentgalaxy.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "rarbg",
+    "name": "RARBG",
+    "url": "https://therarbg.com",
+    "logo": "/logos/rarbg.png",
+    "preview": "/previews/rarbg.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "extratorrent",
+    "name": "ExtraTorrent",
+    "url": "https://extratorrent.st",
+    "logo": "/logos/extratorrent.png",
+    "preview": "/previews/extratorrent.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "uindex",
+    "name": "uIndex",
+    "url": "https://uindex.org",
+    "logo": "/logos/uindex.png",
+    "preview": "/previews/uindex.webp",
+    "categories": [
+      "torrent"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "awesome-piracy",
+    "name": "Awesome Piracy",
+    "url": "https://shakil-shahadat.github.io/awesome-piracy",
+    "logo": "/logos/awesome-piracy.png",
+    "preview": "/previews/awesome-piracy.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "everythingmoe",
+    "name": "EverythingMoe",
+    "url": "https://everythingmoe.com",
+    "logo": "/logos/everythingmoe.png",
+    "preview": "/previews/everythingmoe.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "fmhy",
+    "name": "FMHY",
+    "url": "https://fmhy.net/video",
+    "logo": "/logos/fmhy.png",
+    "preview": "/previews/fmhy.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://fmhy.net/"
+  },
+  {
+    "slug": "champagne-wiki",
+    "name": "Champagne Wiki",
+    "url": "https://champagne.pages.dev/movies-shows-sports/general-entertainment",
+    "logo": "/logos/champagne-wiki.png",
+    "preview": "/previews/champagne-wiki.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://champagne.pages.dev/"
+  },
+  {
+    "slug": "r-piracy",
+    "name": "r/Piracy",
+    "url": "https://reddit.com/r/Piracy/wiki/megathread",
+    "logo": "/logos/r-piracy.png",
+    "preview": "/previews/r-piracy.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false
+  },
+  {
+    "slug": "the-index",
+    "name": "The Index",
+    "url": "https://theindex.moe/library/anime",
+    "logo": "/logos/the-index.png",
+    "preview": "/previews/the-index.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://theindex.moe/"
+  },
+  {
+    "slug": "wiki-index",
+    "name": "Wiki Index",
+    "url": "https://wiki-index.pages.dev/video",
+    "logo": "/logos/wiki-index.png",
+    "preview": "/previews/wiki-index.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://wiki-index.pages.dev/"
+  },
+  {
+    "slug": "wotaku",
+    "name": "Wotaku",
+    "url": "https://wotaku.wiki/websites",
+    "logo": "/logos/wotaku.png",
+    "preview": "/previews/wotaku.webp",
+    "categories": [
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "metadataUrl": "https://wotaku.wiki/"
+  },
+  {
+    "slug": "catflix",
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "logo": "/logos/catflix.png",
+    "preview": "/previews/catflix.webp",
+    "categories": [
+      "movies",
+      "series",
+      "anime"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#stream-aggregators"
+    },
+    "previewSourceUrl": "https://catflix.mov/"
+  },
+  {
+    "slug": "shuttletv",
+    "name": "ShuttleTV",
+    "url": "https://shuttletv.pk/",
+    "logo": "/logos/shuttletv.png",
+    "preview": "/previews/shuttletv.webp",
+    "categories": [
+      "movies",
       "series"
     ],
-    "intro": "以电视节目为主的种子索引，可按剧名和集数查找条目。"
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#stream-aggregators"
+    },
+    "previewSourceUrl": "https://shuttletv.pk/"
+  },
+  {
+    "slug": "cinelite",
+    "name": "CineLite",
+    "url": "https://cinelite.st/",
+    "logo": "/logos/cinelite.png",
+    "preview": "/previews/cinelite.webp",
+    "categories": [
+      "movies",
+      "series",
+      "anime"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#stream-aggregators"
+    },
+    "previewSourceUrl": "https://cinelite.st/"
+  },
+  {
+    "slug": "fawesome",
+    "name": "Fawesome",
+    "url": "https://fawesome.tv/",
+    "logo": "/logos/fawesome.png",
+    "preview": "/previews/fawesome.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#free-w-ads"
+    },
+    "previewSourceUrl": "https://fawesome.tv/"
+  },
+  {
+    "slug": "filmzie",
+    "name": "Filmzie",
+    "url": "https://filmzie.com/",
+    "logo": "/logos/filmzie.png",
+    "preview": "/previews/filmzie.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#free-w-ads"
+    },
+    "previewSourceUrl": "https://filmzie.com/home"
+  },
+  {
+    "slug": "arte",
+    "name": "ARTE",
+    "url": "https://www.arte.tv/en",
+    "logo": "/logos/arte.png",
+    "preview": "/previews/arte.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#free-w-ads"
+    },
+    "previewSourceUrl": "https://www.arte.tv/en"
+  },
+  {
+    "slug": "cinetimes",
+    "name": "Cinetimes",
+    "url": "https://cinetimes.org/en/",
+    "logo": "/logos/cinetimes.png",
+    "preview": "/previews/cinetimes.webp",
+    "categories": [
+      "movies",
+      "indexes"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#classics-public-domain"
+    },
+    "previewSourceUrl": "https://cinetimes.org/en/"
+  },
+  {
+    "slug": "theclassicmovies",
+    "name": "The Classic Movies",
+    "url": "https://www.the-classic-movies.com/",
+    "logo": "/logos/theclassicmovies.png",
+    "preview": "/previews/theclassicmovies.webp",
+    "categories": [
+      "movies"
+    ],
+    "rank": null,
+    "adScore": null,
+    "archived": false,
+    "listing": {
+      "name": "FMHY",
+      "url": "https://fmhy.net/video#classics-public-domain"
+    },
+    "previewSourceUrl": "https://www.the-classic-movies.com/"
+  },
+  {
+    "slug": "moviepal",
+    "name": "MoviePal",
+    "url": "https://moviepal.cc",
+    "logo": "/logos/moviepal.png",
+    "preview": "/previews/moviepal.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": null,
+    "adScore": "low",
+    "archived": true
+  },
+  {
+    "slug": "movi47",
+    "name": "Movi47",
+    "url": "https://movi47.site",
+    "logo": "/logos/movi47.png",
+    "preview": "/previews/movi47.webp",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "rank": null,
+    "adScore": "medium",
+    "archived": true
   }
 ]

@@ -1,16 +1,25 @@
 "use client";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useSelectedLayoutSegment } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BrandMark, Icon } from "./Icon";
+import { Icon } from "./Icon";
 import { useLibrary } from "./Library";
-import { categories } from "@/lib/catalog";
+import { isLocale, languages, locales, localPath } from "@/lib/i18n";
+import { useLanguage } from "./Language";
+import { categories } from "@/lib/categories";
 
 export function Brand() {
-  return <Link href="/" className="brand" aria-label="FrameAtlas 幕集首页"><BrandMark/><span>Frame<span className="brand-atlas">Atlas</span></span></Link>;
+  const { locale, t } = useLanguage();
+  return (
+    <Link href={localPath(locale)} className="brand" dir="ltr" aria-label={t.brand + " · " + t.home}>
+      <img className="brand-mark" src="/icon.svg" alt="" width={32} height={32}/>
+      <span>Flick<span className="brand-atlas">Atlas</span></span>
+    </Link>
+  );
 }
 export function Header() {
-  const path = usePathname();
+  const segment = useSelectedLayoutSegment();
+  const { locale, t } = useLanguage();
   const [open, setOpen] = useState(false);
   const [mobileSearch, setMobileSearch] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
@@ -39,20 +48,33 @@ export function Header() {
   }, []);
   return <header className="topbar"><div className="wrap header-row">
     <Brand/>
-    <nav className="nav" aria-label="主导航">
-      <Link href="/" className={path === "/" ? "nav-item current" : "nav-item"} aria-current={path === "/" ? "page" : undefined}><Icon name="compass" size={17}/>发现</Link>
+    <nav className="nav" aria-label={t.mainNav}>
+      <Link href={localPath(locale)} className={segment === null ? "nav-item current" : "nav-item"} aria-current={segment === null ? "page" : undefined}><Icon name="compass" size={17}/><span className="nav-label">{t.discover}</span></Link>
       <div ref={panel} className="nav-menu" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
-        <button className={"nav-item " + (path.startsWith("/category") ? "current" : "")} ref={trigger} onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="category-menu">分类<Icon name="down" size={13}/></button>
-        {open && <div id="category-menu" className="drop-panel">{categories.map((c) => <Link key={c.slug} onClick={() => setOpen(false)} href={"/category/" + c.slug}><Icon name={c.icon} size={16}/>{c.name}</Link>)}</div>}
+        <button className={"nav-item " + (segment === "category" || segment === "collection" ? "current" : "")} ref={trigger} onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="category-menu">{t.categoriesLabel}<Icon name="down" size={13}/></button>
+        {open && <div id="category-menu" className="drop-panel">{categories.map((c) => <Link key={c.slug} onClick={() => setOpen(false)} href={localPath(locale, "/category/" + c.slug)}><Icon name={c.icon} size={16}/>{t.names[c.slug]}</Link>)}</div>}
       </div>
-      <Link href="/saved" className={"nav-item " + (path === "/saved" ? "current" : "")} aria-current={path === "/saved" ? "page" : undefined}><Icon name="bookmark" size={16}/>收藏夹{ids.length > 0 && <span className="nav-count">{ids.length}</span>}</Link>
+      <Link href={localPath(locale, "/saved")} className={"nav-item " + (segment === "saved" ? "current" : "")} aria-current={segment === "saved" ? "page" : undefined}><Icon name="bookmark" size={16}/><span className="nav-label">{t.saved}</span>{ids.length > 0 && <span className="nav-count">{ids.length.toLocaleString(locale)}</span>}</Link>
     </nav>
-    <form className={"header-search " + (mobileSearch ? "search-open" : "")} role="search" action="/search" onSubmit={() => setMobileSearch(false)}>
-      <button aria-label="提交搜索" className="submit-search"><Icon name="search" size={16}/></button>
-      <input aria-label="搜索站点" ref={search} name="q" type="search" placeholder="搜索站点、分类…" autoComplete="off" maxLength={120}/>
+    <form className={"header-search " + (mobileSearch ? "search-open" : "")} role="search" action={localPath(locale, "/search")} onSubmit={() => setMobileSearch(false)}>
+      <button aria-label={t.search} className="submit-search"><Icon name="search" size={16}/></button>
+      <input aria-label={t.searchTitle} ref={search} name="q" type="search" placeholder={t.searchHint} autoComplete="off" maxLength={120}/>
       <kbd className="search-key">/</kbd>
-      <button type="button" className="close-search" aria-label="关闭搜索框" onClick={() => setMobileSearch(false)}><Icon name="close" size={16}/></button>
+      <button type="button" className="close-search" aria-label={t.closeSearch} onClick={() => setMobileSearch(false)}><Icon name="close" size={16}/></button>
     </form>
-    <button className="mobile-search" type="button" aria-label="打开搜索" onClick={() => { setMobileSearch(true); requestAnimationFrame(() => search.current?.focus()); }}><Icon name="search"/></button>
+    <button className="mobile-search" type="button" aria-label={t.searchTitle} onClick={() => { setMobileSearch(true); requestAnimationFrame(() => search.current?.focus()); }}><Icon name="search"/></button>
+    <label className="language-picker" title={t.language}>
+      <Icon name="globe" size={17}/><span className="language-name">{languages[locale].label}</span>
+      <span className="language-code">{locale.toUpperCase()}</span><Icon name="down" size={12}/>
+      <select value={locale} aria-label={t.language} onChange={(e) => {
+        const next = e.target.value;
+        if (!isLocale(next)) return;
+        const url = new URL(window.location.href);
+        const prefix = localPath(locale);
+        const path = prefix === "/" ? url.pathname : url.pathname.slice(prefix.length) || "/";
+        url.pathname = localPath(next, path);
+        window.location.assign(url.href);
+      }}>{locales.map((l) => <option key={l} value={l} lang={languages[l].tag} dir="auto">{languages[l].label}</option>)}</select>
+    </label>
   </div></header>;
 }
