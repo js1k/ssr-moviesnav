@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { assetUrl } from "./assets";
 import type { Site } from "./catalog";
 import { defaultLocale, languages, locales, localPath, type Language, type Locale } from "./i18n";
 
@@ -17,7 +18,7 @@ export function languageAlternates(path: string) {
 export function pageMeta({ locale, t }: Language, name: string, description: string, path: string, index = true): Metadata {
   const url = absolute(localPath(locale, path));
   const title = path === "/" ? t.brand + " | " + name : name + " | " + siteName;
-  const image = { url: absolute("/images/share.jpg"), width: 1200, height: 630, type: "image/jpeg", alt: siteName + " · " + t.tagline };
+  const image = { url: absolute(assetUrl("/images/share.jpg")), width: 1200, height: 630, type: "image/jpeg", alt: siteName + " · " + t.tagline };
   return {
     title, description,
     alternates: { canonical: url, languages: index ? languageAlternates(path) : undefined },

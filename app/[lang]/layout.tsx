@@ -5,12 +5,16 @@ import { Icon } from "@/components/Icon";
 import { LibraryProvider } from "@/components/Library";
 import { LanguageProvider } from "@/components/Language";
 import entries from "@/data/sites.json";
+import { assetUrl } from "@/lib/assets";
 import { getLanguage } from "@/lib/dictionaries";
 import { languages, localPath } from "@/lib/i18n";
 import { origin, siteName } from "@/lib/seo";
 import "../globals.css";
 
-export const metadata: Metadata = { metadataBase: new URL(origin), applicationName: siteName, title: siteName };
+export const metadata: Metadata = {
+  metadataBase: new URL(origin), applicationName: siteName, title: siteName,
+  icons: { icon: { url: assetUrl("/icon.svg"), type: "image/svg+xml", sizes: "any" } },
+};
 export const viewport: Viewport = { themeColor: "#0e1011", colorScheme: "dark" };
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const language = await getLanguage(true);

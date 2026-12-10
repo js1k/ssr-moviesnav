@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:vercel": "next build && node scripts/upload-assets.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "refresh:metadata": "node scripts/refresh-metadata.mjs"
@@ -22,7 +23,9 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
+    "aws4fetch": "^1.0.20",
     "cheerio": "^1.0.0",
+    "mime-types": "^3.0.2",
     "typescript": "^5.9.0"
   }
 }

@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { assetUrl } from "./assets";
 import entries from "@/data/sites.json";
 import snapshots from "@/data/metadata.json";
 import brandNames from "@/data/brand-names.json";
@@ -29,6 +30,7 @@ export const getSites = cache((locale: Locale) => entries.map((entry) => {
   const translated = original && original === summaries.en[entry.slug] ? summaries[locale][entry.slug] : "";
   return {
     ...entry, name: official?.name || entry.name, canonicalName: entry.name, brandSourceUrl: official?.sourceUrl,
+    logo: assetUrl(entry.logo), preview: assetUrl(entry.preview),
     categories: categories.filter((c) => entry.categories.includes(c.slug)).map((c) => c.slug),
     description: translated || original || "", untranslated: Boolean(original && !translated),
   };

@@ -24,6 +24,12 @@ npm start
 
 使用支持 Next.js SSR 的 Node 服务或 Vercel 部署。首页、分类页、站点页都提供独立 URL。搜索与私人收藏页使用 noindex。
 
+Vercel 的 Production 和 Preview 使用 `npm run build:vercel`。在项目环境变量中配置 `.env.example` 中的四个 `R2_*` 变量，两项密钥使用仅限 `selffree` 桶的对象读写凭据。Vercel 提供的 `VERCEL_URL` 用于区分每一次部署。
+
+构建将 `public/` 和 `.next/static/` 上传到独立桶 `selffree` 的 `ssr-moviesnav/<VERCEL_URL>/`，上传失败会中止发布。页面使用 `https://r2static.cc/selffree/ssr-moviesnav/<VERCEL_URL>/` 加载图片、字体、CSS 和 JavaScript。旧部署继续使用各自的目录，可直接回滚。
+
+Cloudflare Worker 的源码和路由在 `cloudflare/`。需要更新 Worker 时，在已授权的 Cloudflare 环境执行 `npx wrangler deploy --config cloudflare/wrangler.jsonc`。本地开发和普通 `npm run build` 可直接使用本地资源。
+
 ## 更新站点介绍
 
 `data/sites.json` 维护站点通用名称、入口网址、分类、本地 Logo、预览图、影视榜排名与历史状态。品牌名优先采用官网在对应语言页面明确使用的写法。将核实的名称和页面地址按站点 slug 和语言记入 `data/brand-names.json`，搜索支持通用名和已核实的别名。缺少本地品牌名时沿用通用名。例如 FLIXER 的法语和阿拉伯语页面使用同一拼写。[法语官网](https://flixer.gd/fr) · [阿拉伯语官网](https://flixer.gd/ar)

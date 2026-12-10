@@ -4,6 +4,7 @@ import { useSelectedLayoutSegment } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./Icon";
 import { useLibrary } from "./Library";
+import { assetUrl } from "@/lib/assets";
 import { isLocale, languages, locales, localPath } from "@/lib/i18n";
 import { useLanguage } from "./Language";
 import { categories } from "@/lib/categories";
@@ -12,7 +13,7 @@ export function Brand() {
   const { locale, t } = useLanguage();
   return (
     <Link href={localPath(locale)} className="brand" dir="ltr" aria-label={t.brand + " · " + t.home}>
-      <img className="brand-mark" src="/icon.svg" alt="" width={32} height={32}/>
+      <img className="brand-mark" src={assetUrl("/icon.svg")} alt="" width={32} height={32}/>
       <span>Flick<span className="brand-atlas">Atlas</span></span>
     </Link>
   );

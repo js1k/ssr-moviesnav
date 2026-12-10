@@ -1,0 +1,9 @@
+{
+  "name": "ssr-moviesnav-static",
+  "main": "static-worker.mjs",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "r2static.cc/selffree/ssr-moviesnav/*", "zone_name": "r2static.cc" }],
+  "r2_buckets": [{ "binding": "ASSETS", "bucket_name": "selffree" }]
+}
