@@ -10,7 +10,11 @@ export const websiteId = (locale: Locale) => absolute(localPath(locale)) + "#web
 
 export function languageAlternates(path: string) {
   return {
-    ...Object.fromEntries(locales.map((l) => [languages[l].tag, absolute(localPath(l, path))])),
+    ...Object.fromEntries(locales.map((locale) => {
+      // Use the two-letter Tagalog code for the /fil translation in search alternates.
+      const hreflang = locale === "fil" ? "tl" : languages[locale].tag;
+      return [hreflang, absolute(localPath(locale, path))];
+    })),
     "x-default": absolute(localPath(defaultLocale, path)),
   };
 }

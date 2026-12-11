@@ -7,9 +7,11 @@ import { LanguageProvider } from "@/components/Language";
 import entries from "@/data/sites.json";
 import { assetUrl } from "@/lib/assets";
 import { getLanguage } from "@/lib/dictionaries";
-import { languages, localPath } from "@/lib/i18n";
+import { interpolate, languages, localPath } from "@/lib/i18n";
 import { origin, siteName } from "@/lib/seo";
 import "../globals.css";
+
+const telegramGroupUrl = "https://t.me/+DdNXdaaLzW84MDA1";
 
 export const metadata: Metadata = {
   metadataBase: new URL(origin), applicationName: siteName, title: siteName,
@@ -20,15 +22,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const language = await getLanguage(true);
   const { locale, t } = language;
   return <html lang={languages[locale].tag} dir={locale === "ar" ? "rtl" : "ltr"}><body>
-    <a href="#main" className="skip">{t.skip}</a>
+    <a href="#main" className="skip" title={t.skip}>{t.skip}</a>
     <LanguageProvider value={language}>
       <LibraryProvider validIds={entries.map((site) => site.slug)}>
-        <Header/><main id="main" className="wrap main">{children}</main>
+        <Header telegramGroupUrl={telegramGroupUrl}/><main id="main" className="wrap main">{children}</main>
       </LibraryProvider>
       <footer className="footer"><div className="wrap footer-row"><Brand/><span>{t.tagline}</span>
-        <nav aria-label={t.footerNav}><Link href={localPath(locale, "/#directory")}>{t.all}</Link>
-          <Link href={localPath(locale, "/saved")}>{t.saved}</Link><a href="/sitemap.xml">{t.sitemap}</a>
-          <a href="https://t.me/+DdNXdaaLzW84MDA1" target="_blank" rel="noopener noreferrer">{t.telegramContact} <Icon name="external" size={12}/></a>
+        <nav aria-label={t.footerNav}><Link href={localPath(locale, "/#directory")} title={t.browseAll}>{t.all}</Link>
+          <Link href={localPath(locale, "/saved")} title={t.savedTitle}>{t.saved}</Link>
+          <a href="/sitemap.xml" title={t.sitemap + " (XML)"}>{t.sitemap}</a>
+          <a href={telegramGroupUrl} target="_blank" rel="noopener noreferrer" title={interpolate(t.newWindow, { name: "Telegram" })}>{t.telegramContact} <Icon name="external" size={12}/></a>
         </nav>
       </div></footer>
     </LanguageProvider>

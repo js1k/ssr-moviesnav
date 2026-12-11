@@ -3,6 +3,13 @@
   "homeTitle": "Annuaire de sites de films et de streaming gratuits",
   "homeDescription": "Parcourez les sites de cinéma, séries, anime, sport et ressources recensés par BestFreeStreaming et FMHY. Recherchez par nom ou catégorie et consultez les aperçus et les descriptions d’origine.",
   "homeGuide": {
+    "overview": "Parcourez {count} sites classés par thème, du cinéma au sport en direct en passant par les séries et les anime. Ouvrez une fiche pour vérifier le nom de domaine et reconnaître la page d’accueil grâce à sa capture d’écran.",
+    "rankingsChecked": "Classement vérifié le",
+    "aboutListings": "Sources et publicités surgissantes",
+    "sourcesTitle": "D’où viennent les sites et leur classement ?",
+    "sourcesText": "Le numéro précédé de # indique la place du site dans le classement films et séries de {source}. L’annuaire vidéo de FMHY apporte notamment des sites de cinéma classique et de documentaires. Un site présent dans plusieurs rubriques compte une seule fois dans le total.",
+    "adsTitle": "Comment lire les notes sur les fenêtres publicitaires ?",
+    "adsText": "Les fiches de {count} sites reprennent les observations de BestFreeStreaming. Lors des tests, certains sites n’ont affiché aucune fenêtre publicitaire. Sur d’autres, la plupart pouvaient être bloquées. Certaines publicités pouvaient rediriger la page. En l’absence de note, ce comportement reste inconnu. Vérifiez sur le site la qualité vidéo, les conditions d’inscription et la disponibilité dans votre région.",
     "title": "Où regarder des films et des séries gratuitement ?",
     "intro": "Sur FlickAtlas, vous pouvez parcourir les sites de films, de séries, d’anime ou de sport en direct. Pour retrouver un site déjà visité, saisissez son nom ou une partie de son adresse dans la recherche en haut de page.",
     "collectionTitle": "Classiques du cinéma, documentaires et concerts",
@@ -21,6 +28,7 @@
   "tagline": "Annuaire de sites de cinéma et de streaming",
   "sitemap": "Plan du site",
   "telegramContact": "Contactez-nous sur Telegram pour proposer un lien",
+  "telegramGroup": "Rejoindre le groupe Telegram",
   "breadcrumb": "Fil d’Ariane",
   "all": "Tous les sites",
   "search": "Rechercher",
@@ -53,7 +61,7 @@
     "indexes": "Index de ressources"
   },
   "descriptions": {
-    "movies": "Parcourez les sites de films en ligne de l’annuaire.",
+    "movies": "Comparez les sites de films gratuits, des archives de cinéma classique aux plateformes qui proposent aussi des séries. Chaque fiche indique le domaine et présente une capture de la page d’accueil.",
     "series": "Trouvez où regarder des émissions et des séries télévisées.",
     "anime": "Trouvez des sites d’anime en version sous-titrée ou doublée.",
     "sports": "Retrouvez les sites de retransmissions en direct et d’émissions sportives.",
@@ -74,6 +82,7 @@
   "previous": "Site précédent",
   "next": "Site suivant",
   "preview": "Aperçu du site",
+  "logoAlt": "Logo de {name}",
   "original": "Texte original de la page d’accueil",
   "missingBoth": "Le titre et la description de la page d’accueil sont indisponibles.",
   "missingTitle": "Le titre de la page d’accueil est indisponible.",
@@ -97,5 +106,7 @@
   "categoryHeading": "Annuaire · {category}",
   "listedIn": "Annuaire source",
   "fmhy": "Sites recensés par FMHY",
-  "fmhyDescription": "Des sites gratuits issus de l’annuaire vidéo FMHY pour les films, les séries, les anime, les documentaires et les débuts du cinéma muet."
+  "fmhyDescription": "Des sites gratuits issus de l’annuaire vidéo FMHY pour les films, les séries, les anime, les documentaires et les débuts du cinéma muet.",
+  "moviesTitle": "Trouver un site de films gratuits",
+  "fmhyTitle": "Les sites de films gratuits du répertoire FMHY"
 }

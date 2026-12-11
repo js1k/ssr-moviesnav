@@ -3,6 +3,13 @@
   "homeTitle": "Directorio de sitios gratuitos de cine y streaming",
   "homeDescription": "Explora los sitios de cine, series, anime, deportes y recursos que recoge BestFreeStreaming y FMHY. Busca por nombre o categoría y consulta capturas y descripciones originales.",
   "homeGuide": {
+    "overview": "Explora {count} sitios por categoría, desde cine y series hasta anime y deportes en directo. Abre una ficha para comprobar el dominio y reconocer la portada en la captura de pantalla.",
+    "rankingsChecked": "Fecha de revisión del ranking",
+    "aboutListings": "Fuentes y anuncios emergentes",
+    "sourcesTitle": "¿De dónde salen los sitios y sus posiciones?",
+    "sourcesText": "El número precedido de # indica el puesto del sitio en el ranking de cine y series de {source}. El directorio de vídeo de FMHY aporta, entre otros, sitios de cine clásico y documentales. Un sitio que aparece en varias categorías cuenta una sola vez en el total.",
+    "adsTitle": "¿Qué indican las notas sobre anuncios emergentes?",
+    "adsText": "Las fichas de {count} sitios recogen lo que observó BestFreeStreaming en sus pruebas. En algunos sitios no aparecieron anuncios emergentes, en otros se podía bloquear la mayoría y en algunos podían redirigirte a otra página. Si la ficha carece de nota, se desconoce cómo se comportan los anuncios. Consulta en cada sitio la calidad de vídeo, los requisitos de registro y la disponibilidad en tu región.",
     "title": "¿Dónde ver películas y series gratis?",
     "intro": "FlickAtlas agrupa los sitios según lo que te apetezca ver, desde películas y series hasta anime y deportes en directo. Para volver al sitio donde viste el último capítulo, busca su nombre o la parte del dominio que recuerdes.",
     "collectionTitle": "Cine clásico, documentales y conciertos",
@@ -21,6 +28,7 @@
   "tagline": "Directorio de sitios de cine y streaming",
   "sitemap": "Mapa del sitio",
   "telegramContact": "Contáctanos por Telegram para proponer un enlace",
+  "telegramGroup": "Unirse al grupo de Telegram",
   "breadcrumb": "Ruta de navegación",
   "all": "Todos los sitios",
   "search": "Buscar",
@@ -53,7 +61,7 @@
     "indexes": "Índices de recursos"
   },
   "descriptions": {
-    "movies": "Explora los sitios del directorio para ver películas en línea.",
+    "movies": "Compara sitios para ver películas gratis, desde archivos de cine clásico hasta plataformas que también ofrecen series. En cada ficha puedes consultar el dominio y una captura de la portada.",
     "series": "Encuentra sitios para ver programas y series de televisión.",
     "anime": "Encuentra sitios de anime con series subtituladas y dobladas.",
     "sports": "Explora sitios de retransmisiones en directo y programas deportivos.",
@@ -74,6 +82,7 @@
   "previous": "Sitio anterior",
   "next": "Sitio siguiente",
   "preview": "Vista previa del sitio",
+  "logoAlt": "Logotipo de {name}",
   "original": "Texto original de la página principal",
   "missingBoth": "El título y la descripción de la página principal no están disponibles.",
   "missingTitle": "El título de la página principal no está disponible.",
@@ -97,5 +106,7 @@
   "categoryHeading": "Directorio de sitios · {category}",
   "listedIn": "Directorio de origen",
   "fmhy": "Sitios de FMHY",
-  "fmhyDescription": "Sitios gratuitos del directorio de vídeo FMHY para ver películas, series, anime, documentales y clásicos del cine mudo."
+  "fmhyDescription": "Sitios gratuitos del directorio de vídeo FMHY para ver películas, series, anime, documentales y clásicos del cine mudo.",
+  "moviesTitle": "Sitios para ver películas gratis",
+  "fmhyTitle": "Sitios de cine gratis del directorio FMHY"
 }

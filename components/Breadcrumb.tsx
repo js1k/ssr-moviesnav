@@ -5,15 +5,15 @@ import { localPath } from "@/lib/i18n";
 import { absolute, JsonLd } from "@/lib/seo";
 import { Icon } from "./Icon";
 
-type Crumb = { name: string; href: string };
+type Crumb = { name: string; href: string; title: string };
 export async function Breadcrumb({ here, parent, path }: { here: string; parent?: Crumb; path?: string }) {
   const { locale, t } = await getLanguage();
-  const ancestors: Crumb[] = [{ name: t.discover, href: "/" }];
+  const ancestors: Crumb[] = [{ name: t.discover, href: "/", title: t.homeTitle }];
   if (parent) ancestors.push(parent);
   return <>
     <nav aria-label={t.breadcrumb} className="crumb">
-      {ancestors.map(({ name, href }) => <Fragment key={href}>
-        <Link href={localPath(locale, href)}>{name}</Link><Icon name="right" size={12}/>
+      {ancestors.map(({ name, href, title }) => <Fragment key={href}>
+        <Link href={localPath(locale, href)} title={title}>{name}</Link><Icon name="right" size={12}/>
       </Fragment>)}
       <bdi aria-current="page">{here}</bdi>
     </nav>

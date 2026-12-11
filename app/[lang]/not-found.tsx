@@ -10,5 +10,5 @@ export async function generateMetadata() {
 export default async function NotFound() {
   const { locale, t } = await getLanguage(true);
   return <div className="empty error-page"><span className="domain">404</span><h1>{t.notFound}</h1>
-    <Link className="primary" href={localPath(locale, "/#directory")}>{t.browseAll}</Link></div>;
+    <Link className="primary" href={localPath(locale, "/#directory")} title={t.browseAll}>{t.browseAll}</Link></div>;
 }

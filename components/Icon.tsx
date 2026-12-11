@@ -6,6 +6,7 @@ const paths: Record<string, ReactNode> = {
   bookmark: <path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16l-6-4-6 4Z"/>,
   search: <><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></>,
   external: <><path d="M7 17 18 6M7 6h11v11"/></>,
+  telegram: <g stroke="none"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#fff" d="M5.5 11.6 17.7 6.9c.6-.2 1.1.2.9.9l-2 9.6c-.1.7-.6.9-1.2.5l-3.7-2.8c-.4-.3-.4-.5 0-.9l4.1-3.9c.2-.2.1-.4-.2-.2l-5.4 3.4c-.4.3-.8.3-1.2.2l-3.5-1.1c-.7-.2-.7-.7 0-1Z"/></g>,
   right: <path d="m9 5 7 7-7 7"/>, left: <path d="m15 5-7 7 7 7"/>,
   down: <path d="m6 9 6 6 6-6"/>, arrow: <><path d="M4 12h15m-6-6 6 6-6 6"/></>,
   film: <><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18M7 5l-2 5m8-5-3 5m9-5-3 5"/></>,

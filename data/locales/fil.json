@@ -3,6 +3,13 @@
   "homeTitle": "Direktoryo ng mga libreng site para sa pelikula at streaming",
   "homeDescription": "Tuklasin ang mga site para sa pelikula, serye, anime, sports at iba pang sanggunian sa BestFreeStreaming at FMHY. Maghanap ayon sa pangalan o kategorya at tingnan ang mga preview at orihinal na paglalarawan.",
   "homeGuide": {
+    "overview": "May {count} site sa direktoryo. Pumili ng kategorya gaya ng pelikula, serye, anime o live sports. Buksan ang detalye ng site para tingnan ang domain at makilala ang homepage sa screenshot.",
+    "rankingsChecked": "Petsa ng pagsusuri sa ranggo",
+    "aboutListings": "Mga sanggunian at tala sa pop-up",
+    "sourcesTitle": "Saan galing ang mga site at ang kanilang ranggo?",
+    "sourcesText": "Ang numerong may # ay ang puwesto ng site sa listahan ng pelikula at TV ng {source}. Mula naman sa direktoryo ng video ng FMHY ang ilan pang site, kabilang ang mga may klasikong pelikula at dokumentaryo. Isang beses lang binibilang ang isang site kahit kasama ito sa higit sa isang kategorya.",
+    "adsTitle": "Ano ang ibig sabihin ng mga tala sa pop-up?",
+    "adsText": "May tala tungkol sa pop-up ang {count} site batay sa pagsusuri ng BestFreeStreaming. May mga site na walang lumabas na pop-up, may mga site na naharang ang karamihan ng pop-up, at may mga ad na maaaring maglipat sa iyo sa ibang pahina. Kung walang tala, hindi pa alam kung ano ang aasahan sa mga pop-up. Tingnan sa mismong site ang kalidad ng video, kung kailangan ng account, at kung available ito sa rehiyon mo.",
     "title": "Saan puwedeng manood ng libreng pelikula at serye?",
     "intro": "Sa FlickAtlas, nakapangkat ang mga site ayon sa gusto mong panoorin, mula sa pelikula at serye hanggang sa anime at live sports. Para balikan ang site kung saan ka huling nanood, ilagay sa search box ang pangalan nito o ang naaalala mong bahagi ng domain.",
     "collectionTitle": "Mga klasikong pelikula, dokumentaryo at konsiyerto",
@@ -21,6 +28,7 @@
   "tagline": "Direktoryo ng mga site para sa pelikula at streaming",
   "sitemap": "Mapa ng site",
   "telegramContact": "Makipag-ugnayan sa amin sa Telegram para magdagdag ng link",
+  "telegramGroup": "Sumali sa grupo sa Telegram",
   "breadcrumb": "Lokasyon sa site",
   "all": "Lahat ng site",
   "search": "Maghanap",
@@ -53,7 +61,7 @@
     "indexes": "Mga talaan ng sanggunian"
   },
   "descriptions": {
-    "movies": "Tuklasin ang mga site sa direktoryo para sa panonood ng pelikula online.",
+    "movies": "Paghambingin ang mga site para sa libreng pelikula, mula sa mga koleksiyon ng klasikong pelikula hanggang sa mga site na may mga serye rin. Makikita sa bawat entry ang domain at screenshot ng homepage.",
     "series": "Maghanap ng mga site para sa mga palabas at serye sa TV.",
     "anime": "Maghanap ng mga site ng anime na may mga seryeng may subtitle o dubbing.",
     "sports": "Tuklasin ang mga site para sa live na laban at mga programang pampalakasan.",
@@ -74,6 +82,7 @@
   "previous": "Nakaraang site",
   "next": "Susunod na site",
   "preview": "Preview ng site",
+  "logoAlt": "Logo ng {name}",
   "original": "Orihinal na teksto ng homepage",
   "missingBoth": "Walang makuhang pamagat at paglalarawan ng homepage.",
   "missingTitle": "Walang makuhang pamagat ng homepage.",
@@ -97,5 +106,7 @@
   "categoryHeading": "Direktoryo ng mga site · {category}",
   "listedIn": "Pinagmulang direktoryo",
   "fmhy": "Mga site mula sa FMHY",
-  "fmhyDescription": "Mga libreng site mula sa direktoryo ng video ng FMHY para sa pelikula, serye, anime, dokumentaryo at mga unang pelikulang walang tunog."
+  "fmhyDescription": "Mga libreng site mula sa direktoryo ng video ng FMHY para sa pelikula, serye, anime, dokumentaryo at mga unang pelikulang walang tunog.",
+  "moviesTitle": "Mga site para manood ng libreng pelikula",
+  "fmhyTitle": "Mga libreng site ng pelikula mula sa FMHY"
 }

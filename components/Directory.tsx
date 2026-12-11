@@ -2,40 +2,42 @@
 import { useState } from "react";
 import Link from "next/link";
 import type { Site } from "@/lib/catalog";
-import { categories, domain } from "@/lib/categories";
+import { categories, categoryTitle, domain } from "@/lib/categories";
 import { interpolate, languages, localPath } from "@/lib/i18n";
 import { useLanguage } from "./Language";
 import { SaveButton, useLibrary } from "./Library";
 import { Icon } from "./Icon";
 
-export function Logo({ site, size = 48 }: { site: Site; size?: number }) {
+export function Logo({ site, size = 48, title = domain(site.url) }: { site: Site; size?: number; title?: string }) {
+  const { t } = useLanguage();
   return <span className={"site-logo logo-" + site.slug} style={{ width: size, height: size }}>
-    <img src={site.logo} width={size} height={size} alt="" loading="lazy"/>
+    <img src={site.logo} width={size} height={size} alt={interpolate(t.logoAlt, { name: site.name })} title={title} aria-hidden="true" loading="lazy"/>
   </span>;
 }
 export function SiteCard({ site }: { site: Site }) {
   const { locale, t } = useLanguage();
   const visit = interpolate(t.newWindow, { name: site.name });
+  const details = t.details + " · " + site.name;
   return <article className="site-card">
-    <div className="card-top"><Link href={localPath(locale, "/site/" + site.slug)} className="card-id">
-      <Logo site={site}/><div><h3><bdi>{site.name}</bdi></h3><span className="domain" dir="ltr">{domain(site.url)}</span></div>
+    <div className="card-top"><Link href={localPath(locale, "/site/" + site.slug)} className="card-id" title={details}>
+      <Logo site={site} title={details}/><div><h3><bdi>{site.name}</bdi></h3><span className="domain" dir="ltr">{domain(site.url)}</span></div>
     </Link><SaveButton id={site.slug} name={site.name}/></div>
     {site.description && <p className="card-copy" lang={site.untranslated ? "" : undefined} dir={site.untranslated ? "auto" : undefined}>{site.description}</p>}
     <div className="card-foot"><div className="tags">
       {site.rank && <span className="rank-tag" title={t.rank}><bdi>#{site.rank.toLocaleString(locale)}</bdi></span>}
       {site.archived && <span className="archive-tag">{t.archived}</span>}
-      {site.categories.slice(0, 2).map((slug) => <Link key={slug} href={localPath(locale, "/category/" + slug)}>{t.names[slug]}</Link>)}
-      {site.listing?.name === "FMHY" && <Link href={localPath(locale, "/collection/fmhy")} aria-label={t.fmhy}>FMHY</Link>}
+      {site.categories.slice(0, 2).map((slug) => <Link key={slug} href={localPath(locale, "/category/" + slug)} title={categoryTitle(t, slug)}>{t.names[slug]}</Link>)}
+      {site.listing?.name === "FMHY" && <Link href={localPath(locale, "/collection/fmhy")} aria-label={t.fmhy} title={t.fmhy}>FMHY</Link>}
     </div><a href={site.url} className="visit" target="_blank" rel="noopener noreferrer" aria-label={visit} title={visit}><Icon name="external" size={16}/></a></div>
   </article>;
 }
 function CategoryLinks({ active }: { active: string }) {
   const { locale, t } = useLanguage();
-  const filters = [{ slug: "all", name: t.all, icon: "grid", path: "/#directory" },
-    { slug: "fmhy", name: t.fmhy, icon: "layers", path: "/collection/fmhy" },
-    ...categories.map((c) => ({ ...c, name: t.names[c.slug], path: "/category/" + c.slug }))];
+  const filters = [{ slug: "all", name: t.all, title: t.browseAll, icon: "grid", path: "/#directory" },
+    { slug: "fmhy", name: t.fmhy, title: t.fmhy, icon: "layers", path: "/collection/fmhy" },
+    ...categories.map((c) => ({ ...c, name: t.names[c.slug], title: categoryTitle(t, c.slug), path: "/category/" + c.slug }))];
   return <nav className="filters" aria-label={t.categoriesLabel}>{filters.map((c) =>
-    <Link key={c.slug} href={localPath(locale, c.path)}
+    <Link key={c.slug} href={localPath(locale, c.path)} title={c.title}
       className={"filter " + (c.slug === active ? "selected" : "")} aria-current={c.slug === active ? "page" : undefined}>
       <Icon name={c.icon} size={15}/>{c.name}</Link>)}</nav>;
 }
@@ -63,7 +65,7 @@ export function Directory({ items, active = "all", heading, showFilters = true, 
       <div className="empty"><Icon name={saved ? "bookmark" : "search"} size={34}/>
         <h3>{saved && !ready ? t.loading : saved ? t.emptySaved : t.noResults}</h3>
         <p>{saved ? t.emptySavedHint : t.noResultsHint}</p>
-        <Link href={localPath(locale, "/#directory")} className="primary">{t.browseAll}<Icon name="arrow" size={15}/></Link>
+        <Link href={localPath(locale, "/#directory")} className="primary" title={t.browseAll}>{t.browseAll}<Icon name="arrow" size={15}/></Link>
       </div>}
   </section>;
 }

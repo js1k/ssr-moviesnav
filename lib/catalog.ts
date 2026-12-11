@@ -17,6 +17,8 @@ import pt from "@/data/summaries/pt.json";
 import fil from "@/data/summaries/fil.json";
 
 export const referenceUrl = "https://www.bestfreestreaming.org/";
+// Update after checking the source ranking, independently of homepage metadata refreshes.
+export const rankingsCheckedOn = "2026-12-11";
 type Snapshot = (typeof snapshots)[keyof typeof snapshots];
 export const metadataBySite: Partial<Record<string, Snapshot>> = snapshots;
 type BrandName = { name: string; sourceUrl: string };

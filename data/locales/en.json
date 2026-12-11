@@ -1,14 +1,21 @@
 {
   "brand": "FlickAtlas",
-  "homeTitle": "Free movie and streaming site directory",
-  "homeDescription": "Browse movie, TV, anime, sports and resource sites listed by BestFreeStreaming and FMHY. Search by name or category and see previews and original homepage descriptions.",
+  "homeTitle": "Free Movies Website Directory",
+  "homeDescription": "Find a free movies website for tonight’s film. Compare domains, homepage screenshots and pop-up notes, or browse directories for TV, anime and live sports.",
   "homeGuide": {
-    "title": "Where can you watch free movies and TV shows?",
-    "intro": "FlickAtlas groups streaming sites by what you want to watch, from movies and TV shows to anime and live sports. Looking for the site you used last time? Search for its name or the part of its domain you remember.",
+    "overview": "Browse {count} listings, from free movie streaming sites to TV, anime and live sports. Open a listing to check the domain and see what the homepage looks like.",
+    "rankingsChecked": "Rankings checked",
+    "aboutListings": "Sources and pop-up notes",
+    "sourcesTitle": "Where do the listings and rankings come from?",
+    "sourcesText": "A number marked with # is the site's position in the {source} movie and TV rankings. The FMHY video directory adds sources for classic films and documentaries. A site listed in several categories counts once toward the total.",
+    "adsTitle": "What do the pop-up notes mean?",
+    "adsText": "For {count} sites, the directory includes pop-up observations from BestFreeStreaming. Tests found sites with no pop-ups, sites where most could be blocked, and sites with ads that could redirect the page. Listings without notes have no recorded result. Check each site for video quality, sign-in requirements and availability in your region.",
+    "title": "How to choose a free movies website",
+    "intro": "For a movie night, start with the Movies listings. If you also follow a weekly show, look for the TV series tag on the same card. To find a familiar site, search for its name or the part of its domain you remember.",
     "collectionTitle": "Classic films, documentaries and concerts",
     "collectionText": "If you’re in the mood for an old movie, try the film archive at The Classic Movies. For a different evening, ARTE pairs documentaries about European culture with concert recordings.",
     "bookmarkTitle": "Choosing a site to bookmark",
-    "bookmarkText": "Open a listing to check the domain and recognize the homepage from its screenshot. Some listings also include notes on pop-ups that BestFreeStreaming saw during testing. Select the bookmark on a site card to find it again in the same browser."
+    "bookmarkText": "Once you find a free movies website you want to revisit, select the bookmark on its card. Open My bookmarks in the same browser to find the listing again, along with its domain and homepage screenshot."
   },
   "skip": "Skip to content",
   "home": "Home",
@@ -21,6 +28,7 @@
   "tagline": "Movie and streaming site directory",
   "sitemap": "Sitemap",
   "telegramContact": "Contact us on Telegram to submit a link",
+  "telegramGroup": "Join the Telegram group",
   "breadcrumb": "Breadcrumb",
   "all": "All sites",
   "search": "Search",
@@ -53,7 +61,7 @@
     "indexes": "Resource indexes"
   },
   "descriptions": {
-    "movies": "Browse the online movie sites in the directory.",
+    "movies": "Compare movie streaming sites for full-length films. Browse classic film archives or sites that also carry TV series, and check each domain and homepage preview.",
     "series": "Find sites for watching TV shows and series.",
     "anime": "Find anime sites with subtitled and dubbed series.",
     "sports": "Browse live sports and sports programming sites.",
@@ -74,6 +82,7 @@
   "previous": "Previous site",
   "next": "Next site",
   "preview": "Site preview",
+  "logoAlt": "{name} logo",
   "original": "Original homepage text",
   "missingBoth": "The homepage title and description are unavailable.",
   "missingTitle": "The homepage title is unavailable.",
@@ -97,5 +106,7 @@
   "categoryHeading": "Site directory · {category}",
   "listedIn": "Directory source",
   "fmhy": "Sites from FMHY",
-  "fmhyDescription": "Free sites from the FMHY video directory for movies, TV series, anime, documentaries and early silent films."
+  "fmhyDescription": "The Classic Movies is a free movies website for vintage cinema. FMHY also lists ARTE for documentaries and concerts, and Fawesome for films and TV series.",
+  "moviesTitle": "Find a free movies website",
+  "fmhyTitle": "Free movie websites from FMHY"
 }

@@ -1,9 +1,16 @@
 {
   "brand": "FlickAtlas 观影地图",
-  "homeTitle": "免费电影网站与流媒体导航",
-  "homeDescription": "在 FlickAtlas 观影地图按分类查找免费电影网站、剧集、动漫和体育直播网站。查看各站的访问入口、首页介绍与截图，也可浏览种子搜索和资源索引目录。",
+  "homeTitle": "免费电影网站导航 · Free Movies Website Directory",
+  "homeDescription": "在 FlickAtlas 观影地图查找免费电影网站，比较站点域名、首页截图和弹窗记录，挑选今晚看片的入口。还可以按分类浏览剧集、动漫、体育直播和影视资源索引。",
   "homeGuide": {
-    "title": "去哪里看免费电影和剧集？",
+    "overview": "目录共收录 {count} 个站点，涵盖免费电影网站、剧集、动漫和体育直播。点开站名，可以核对域名和首页截图。",
+    "rankingsChecked": "榜单核对日期",
+    "aboutListings": "收录来源与弹窗说明",
+    "sourcesTitle": "站点从哪里来？榜单如何排序？",
+    "sourcesText": "站名旁带 # 的数字是该站在 {source} 影视榜上的名次。FMHY 影视目录补充了经典电影、纪录片等站点。跨分类收录的网站在总数中只计一次。",
+    "adsTitle": "怎么看站点的弹窗记录？",
+    "adsText": "当前有 {count} 个站点附有 BestFreeStreaming 的弹窗记录。记录分为三档，从测试时未见弹窗，到多数弹窗可拦截，再到弹窗可能使页面跳转。缺少记录的站点，弹窗情况未知。画质、注册要求和可播放地区请在各站确认。",
+    "title": "如何挑选适合自己的免费电影网站？",
     "intro": "FlickAtlas 观影地图按电影、剧集、动漫和体育直播整理网站。想找回上次追剧用的站点，可以在页首搜站名，只记得一部分域名也能搜。",
     "collectionTitle": "经典电影、纪录片和音乐会",
     "collectionText": "想补一部老片，可以从 The Classic Movies 的片库逛起。喜欢欧洲文化的话，ARTE 的节目里既有纪录片，也有音乐会实况。",
@@ -21,6 +28,7 @@
   "tagline": "电影与流媒体站点导航",
   "sitemap": "站点地图",
   "telegramContact": "添加外链请联系电报",
+  "telegramGroup": "加入 Telegram 群",
   "breadcrumb": "面包屑导航",
   "all": "全部站点",
   "search": "搜索",
@@ -53,7 +61,7 @@
     "indexes": "资源索引"
   },
   "descriptions": {
-    "movies": "浏览免费电影网站，查看各站的访问网址和首页截图，找到今晚看电影的入口。",
+    "movies": "浏览免费电影网站，从经典电影片库到兼收剧集的流媒体平台。点开站点可以查看域名、首页截图以及已有的弹窗记录，再决定去哪里看片。",
     "series": "查找电视剧和连续剧的观看网站。站点详情提供首页介绍、预览和访问入口，方便收藏常用的追剧网站。",
     "anime": "浏览动画和番剧网站，从各站的首页介绍了解字幕、配音等内容，再选择观看入口。",
     "sports": "查找赛事直播和体育节目网站，浏览足球、篮球、赛车等赛事相关站点的介绍与访问入口。",
@@ -74,6 +82,7 @@
   "previous": "上一个站点",
   "next": "下一个站点",
   "preview": "站点预览",
+  "logoAlt": "{name} 网站标志",
   "original": "首页原文",
   "missingBoth": "暂未取得首页标题和描述。",
   "missingTitle": "暂未取得首页标题。",
@@ -97,5 +106,7 @@
   "categoryHeading": "{category}站点导航",
   "listedIn": "目录来源",
   "fmhy": "FMHY 补充收录",
-  "fmhyDescription": "从 FMHY 影视目录补充收录的免费站点，涵盖电影、剧集、动漫、纪录片和早期默片。"
+  "fmhyDescription": "从 FMHY 影视目录中挑选免费电影网站。想看老片可以逛 The Classic Movies，纪录片和音乐会可以去 ARTE，电影和剧集则可在 Fawesome 一起找。",
+  "moviesTitle": "查找免费电影网站",
+  "fmhyTitle": "FMHY 收录的免费电影网站"
 }

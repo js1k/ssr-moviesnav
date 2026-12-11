@@ -39,6 +39,8 @@ a,button,input,select { -webkit-tap-highlight-color: transparent; }
 .nav { height: 100%; gap: 28px; }
 .nav-item { position: relative; gap: 7px; white-space: nowrap; color: #afb5b0; font-size: 14px; font-weight: 550; padding: 8px 0; }
 .nav-item.current { color: var(--lime); }
+.nav-telegram { display: grid; place-items: center; min-width: 28px; min-height: 36px; color: #229ed9; border-radius: 5px; }
+.nav-telegram:hover { color: #38afe8; }
 .nav-item:hover, .more:hover, .footer-row a:hover, .crumb a:hover { color: var(--lime); }
 .nav-count { border-radius: 4px; background: #2c3529; color: var(--lime); font: 10px/1.6 monospace; padding: 0 4px; }
 .nav-menu { position: relative; }
@@ -107,6 +109,10 @@ kbd { font: 10px/16px var(--font); background: #232728; border: 1px solid #3c424
 .page-intro { background: linear-gradient(115deg,#202a26,#161b1b); border: 1px solid #333d38; padding: 30px 33px; border-radius: 13px; }
 .page-intro h1, .detail h1 { font-size: clamp(27px,3.6vw,42px); line-height: 1.2; margin: 0; letter-spacing: -.05em; }
 .page-intro p { margin: 10px 0 0; color: #b8c2ba; }
+.directory-link { display: inline-flex; align-items: center; gap: 6px; color: var(--lime); font-size: 14px; }
+.page-intro .directory-link { margin-top: 12px; }
+.directory + .directory-link { margin-top: 24px; }
+.directory-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .detail { border: 1px solid var(--line); background: var(--panel); border-radius: 15px; padding: clamp(22px,3.5vw,46px); }
 .detail-top { gap: 17px; margin-bottom: 20px; }
 .detail-top .domain { display: block; margin-bottom: 4px; }
@@ -120,12 +126,18 @@ kbd { font: 10px/16px var(--font); background: #232728; border: 1px solid #3c424
 .source, .source a { gap: 6px; font-size: 12px; color: #a2aea5; }
 .source { gap: 16px; flex-wrap: wrap; }.source a:hover { color: var(--lime); }
 .related { margin-top: 32px; }
+.home-intro { margin-top: clamp(20px, 3vw, 36px); }
+.home-intro h1 { margin: 0; font-size: clamp(26px, 3.2vw, 40px); line-height: 1.2; letter-spacing: -.035em; }
+.home-intro p { max-width: 78ch; margin: 8px 0; color: var(--sub); }
+.guide-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; color: var(--muted); font-size: 13px; }
+.guide-meta a, .guide-columns p a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
+#listing-guide { scroll-margin-top: 16px; }
 .home-guide { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 28px; }
 .home-guide h2 { margin: 0; font-size: clamp(23px, 2.4vw, 30px); line-height: 1.35; }
 .home-guide h3 { margin: 0; font-size: 18px; line-height: 1.5; }
 .home-guide p { max-width: 72ch; margin: 8px 0 0; color: var(--sub); line-height: 1.8; }
-.guide-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 48px; margin-top: 24px; }
-.guide-columns a { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; color: var(--lime); font-size: 14px; }
+.guide-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 48px; margin-top: 24px; }
+.guide-columns > div > a { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; color: var(--lime); font-size: 14px; }
 .guide-columns a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .empty { padding: 48px 20px; margin-top: 20px; border: 1px dashed #3a423b; border-radius: 12px; text-align: center; }
 .empty > svg { color: var(--lime); }.empty h3 { margin: 12px 0 5px; }.empty p { color: var(--sub); margin: 0 0 18px; font-size: 14px; }
@@ -139,6 +151,7 @@ kbd { font: 10px/16px var(--font); background: #232728; border: 1px solid #3c424
 }
 @media (max-width: 850px) { .card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }.header-search { width: 188px; }.header-row { gap: 26px; } }
 @media (max-width: 680px) {
+  .guide-columns { grid-template-columns: 1fr; }
   .wrap { width: calc(100% - 32px); }.topbar { height: 62px; }.header-row { gap: 15px; }
   .brand { gap: 7px; font-size: 22px; }.brand-mark { width: 29px; height: 29px; }
   .nav { margin-inline-start: auto; gap: 16px; }.nav-item { font-size: 12px; gap: 4px; }.nav-item svg { width: 15px; }
