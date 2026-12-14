@@ -65,7 +65,7 @@ export default async function SiteDetail({ params }: Props) {
         </p>}
         <div className="source">
           {site.listing && <a href={site.listing.url} target="_blank" rel="noopener noreferrer" title={interpolate(t.newWindow, { name: site.listing.name })}>{t.listedIn} · {site.listing.name}<Icon name="external" size={12}/></a>}
-          <a href={meta?.sourceUrl || site.url} target="_blank" rel="noopener noreferrer" title={t.source + " · " + site.name}><Icon name="link" size={14}/>{t.source}<Icon name="external" size={12}/></a>
+          <a href={meta?.descriptionSourceUrl || meta?.sourceUrl || site.url} target="_blank" rel="noopener noreferrer" title={t.source + " · " + site.name}><Icon name="link" size={14}/>{t.source}<Icon name="external" size={12}/></a>
           {site.brandSourceUrl && <a href={site.brandSourceUrl} target="_blank" rel="noopener noreferrer" title={t.brandSource + " · " + site.name}>{t.brandSource}<Icon name="external" size={12}/></a>}
           {stamp && <span>{meta?.fetchedAt ? t.captured : t.attempted} <time dateTime={stamp}>{dateFormat.format(new Date(stamp))}</time></span>}
         </div>

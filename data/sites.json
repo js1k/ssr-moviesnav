@@ -395,6 +395,7 @@
     "slug": "dulo",
     "name": "Dulo",
     "url": "https://dulo.mov",
+    "metadataUrl": "https://dulo.foo/",
     "logo": "/logos/dulo.png",
     "preview": "/previews/dulo.webp",
     "categories": [
@@ -707,6 +708,7 @@
     "slug": "mooplay",
     "name": "MooPlay",
     "url": "https://mooplay.cc",
+    "descriptionSelector": ".i-article > p:first-of-type",
     "logo": "/logos/mooplay.png",
     "preview": "/previews/mooplay.webp",
     "categories": [
@@ -893,6 +895,7 @@
     "slug": "ani-pm",
     "name": "Ani.pm",
     "url": "https://ani.pm",
+    "metadataUrl": "https://anipm.pk/",
     "logo": "/logos/ani-pm.png",
     "preview": "/previews/ani-pm.webp",
     "categories": [
@@ -1670,6 +1673,7 @@
     "slug": "uindex",
     "name": "uIndex",
     "url": "https://uindex.org",
+    "descriptionSelector": "footer .uf-brand > p",
     "logo": "/logos/uindex.png",
     "preview": "/previews/uindex.webp",
     "categories": [

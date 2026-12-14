@@ -2,6 +2,7 @@ import { cache } from "react";
 import { assetUrl } from "./assets";
 import entries from "@/data/sites.json";
 import snapshots from "@/data/metadata.json";
+import summarySources from "@/data/summary-sources.json";
 import brandNames from "@/data/brand-names.json";
 import { categories, domain } from "./categories";
 import { interpolate, languages, type Language, type Locale } from "./i18n";
@@ -19,22 +20,23 @@ import fil from "@/data/summaries/fil.json";
 export const referenceUrl = "https://www.bestfreestreaming.org/";
 // Update after checking the source ranking, independently of homepage metadata refreshes.
 export const rankingsCheckedOn = "2026-12-11";
-type Snapshot = (typeof snapshots)[keyof typeof snapshots];
+type Snapshot = (typeof snapshots)[keyof typeof snapshots] & { descriptionSourceUrl?: string };
 export const metadataBySite: Partial<Record<string, Snapshot>> = snapshots;
 type BrandName = { name: string; sourceUrl: string };
 const brands: Record<string, Partial<Record<Locale, BrandName>>> = brandNames;
 const summaries: Record<Locale, Record<string, string>> = { zh, en, fr, ar, hi, id, ru, es, pt, fil };
+const reviewedDescriptions: Record<string, string> = summarySources;
 
 export const getSites = cache((locale: Locale) => entries.map((entry) => {
   const official = brands[entry.slug]?.[locale];
-  const original = metadataBySite[entry.slug]?.description?.trim();
-  // A changed homepage needs a fresh translation. The detail page still quotes it in full.
-  const translated = original && original === summaries.en[entry.slug] ? summaries[locale][entry.slug] : "";
+  const original = metadataBySite[entry.slug]?.description?.trim() || "";
+  // Entries without a source description can have a summary based on the homepage or its saved preview.
+  const summary = original === (reviewedDescriptions[entry.slug] || "") ? summaries[locale][entry.slug] : "";
   return {
     ...entry, name: official?.name || entry.name, canonicalName: entry.name, brandSourceUrl: official?.sourceUrl,
     logo: assetUrl(entry.logo), preview: assetUrl(entry.preview),
     categories: categories.filter((c) => entry.categories.includes(c.slug)).map((c) => c.slug),
-    description: translated || original || "", untranslated: Boolean(original && !translated),
+    description: summary || original, untranslated: Boolean(original && !summary),
   };
 }));
 export type Site = ReturnType<typeof getSites>[number];

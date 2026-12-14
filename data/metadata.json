@@ -5,8 +5,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cinejoy.pk/",
-    "fetchedAt": "2026-12-10T15:38:37.651629+00:00",
-    "checkedAt": "2026-12-10T15:38:37.651629+00:00",
+    "fetchedAt": "2026-12-11T13:52:12.552Z",
+    "checkedAt": "2026-12-11T13:52:12.552Z",
     "issue": ""
   },
   "watched": {
@@ -15,9 +15,9 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://watched.cx/home",
-    "fetchedAt": "2026-12-10T15:38:32.894457+00:00",
-    "checkedAt": "2026-12-10T15:43:17.728683+00:00",
-    "issue": "连接超时或访问失败"
+    "fetchedAt": "2026-12-11T13:52:12.572Z",
+    "checkedAt": "2026-12-11T13:52:12.572Z",
+    "issue": ""
   },
   "movieorca": {
     "title": "Watch Full Movies Online - MovieOrca.bz",
@@ -25,8 +25,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://movieorca.bz/",
-    "fetchedAt": "2026-12-10T15:38:30.572629+00:00",
-    "checkedAt": "2026-12-10T15:38:30.572629+00:00",
+    "fetchedAt": "2026-12-11T13:52:12.572Z",
+    "checkedAt": "2026-12-11T13:52:12.572Z",
     "issue": ""
   },
   "cyneva": {
@@ -35,8 +35,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://cyneva.space/",
-    "fetchedAt": "2026-12-10T15:49:26.509722+00:00",
-    "checkedAt": "2026-12-10T15:49:26.509722+00:00",
+    "fetchedAt": "2026-12-11T13:52:12.573Z",
+    "checkedAt": "2026-12-11T13:52:12.573Z",
     "issue": ""
   },
   "cineshine": {
@@ -45,8 +45,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cineshine.org/",
-    "fetchedAt": "2026-12-10T15:38:32.459113+00:00",
-    "checkedAt": "2026-12-10T15:38:32.459113+00:00",
+    "fetchedAt": "2026-12-11T13:52:12.573Z",
+    "checkedAt": "2026-12-11T13:52:12.573Z",
     "issue": ""
   },
   "allflix": {
@@ -56,7 +56,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T16:29:07.313Z",
+    "checkedAt": "2026-12-11T13:52:13.698Z",
     "issue": "HTTP 403"
   },
   "sinya": {
@@ -65,8 +65,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://sinya.st/",
-    "fetchedAt": "2026-12-10T16:29:07.314Z",
-    "checkedAt": "2026-12-10T16:29:07.314Z",
+    "fetchedAt": "2026-12-11T13:52:13.948Z",
+    "checkedAt": "2026-12-11T13:52:13.948Z",
     "issue": ""
   },
   "cinebros": {
@@ -75,8 +75,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cinebros.net/",
-    "fetchedAt": "2026-12-10T15:38:33.291035+00:00",
-    "checkedAt": "2026-12-10T15:38:33.291035+00:00",
+    "fetchedAt": "2026-12-11T13:52:14.317Z",
+    "checkedAt": "2026-12-11T13:52:14.317Z",
     "issue": ""
   },
   "movisu": {
@@ -85,8 +85,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://movisu.app/",
-    "fetchedAt": "2026-12-10T15:38:31.703295+00:00",
-    "checkedAt": "2026-12-10T15:38:31.703295+00:00",
+    "fetchedAt": "2026-12-11T13:52:14.630Z",
+    "checkedAt": "2026-12-11T13:52:14.630Z",
     "issue": ""
   },
   "daoban": {
@@ -95,8 +95,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://daoban.lol/",
-    "fetchedAt": "2026-12-10T16:29:07.314Z",
-    "checkedAt": "2026-12-10T16:29:07.314Z",
+    "fetchedAt": "2026-12-11T13:52:14.659Z",
+    "checkedAt": "2026-12-11T13:52:14.659Z",
     "issue": ""
   },
   "nuuh": {
@@ -105,8 +105,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://nuuh.lat/",
-    "fetchedAt": "2026-12-10T15:38:33.626287+00:00",
-    "checkedAt": "2026-12-10T15:38:33.626287+00:00",
+    "fetchedAt": "2026-12-11T13:52:15.075Z",
+    "checkedAt": "2026-12-11T13:52:15.075Z",
     "issue": ""
   },
   "reelix": {
@@ -115,8 +115,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://reelix.ac/",
-    "fetchedAt": "2026-12-10T15:38:34.572387+00:00",
-    "checkedAt": "2026-12-10T15:38:34.572387+00:00",
+    "fetchedAt": "2026-12-11T13:52:16.050Z",
+    "checkedAt": "2026-12-11T13:52:16.050Z",
     "issue": ""
   },
   "nexa": {
@@ -125,8 +125,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://nexa.mov/",
-    "fetchedAt": "2026-12-10T15:38:35.313225+00:00",
-    "checkedAt": "2026-12-10T15:38:35.313225+00:00",
+    "fetchedAt": "2026-12-11T13:52:17.385Z",
+    "checkedAt": "2026-12-11T13:52:17.385Z",
     "issue": ""
   },
   "bingebang": {
@@ -136,7 +136,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:27.579764+00:00",
+    "checkedAt": "2026-12-11T13:52:17.509Z",
     "issue": "HTTP 403"
   },
   "atlantic": {
@@ -145,8 +145,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://atlantic.bz/",
-    "fetchedAt": "2026-12-10T15:38:33.824974+00:00",
-    "checkedAt": "2026-12-10T15:38:33.824974+00:00",
+    "fetchedAt": "2026-12-11T13:52:18.129Z",
+    "checkedAt": "2026-12-11T13:52:18.129Z",
     "issue": ""
   },
   "vivarium": {
@@ -155,8 +155,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://vivarium.st/",
-    "fetchedAt": "2026-12-10T15:38:38.186839+00:00",
-    "checkedAt": "2026-12-10T15:38:38.186839+00:00",
+    "fetchedAt": "2026-12-11T13:52:18.936Z",
+    "checkedAt": "2026-12-11T13:52:18.936Z",
     "issue": ""
   },
   "nova": {
@@ -165,8 +165,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://novahd.cc/",
-    "fetchedAt": "2026-12-10T15:38:34.506850+00:00",
-    "checkedAt": "2026-12-10T15:38:34.506850+00:00",
+    "fetchedAt": "2026-12-11T13:52:18.962Z",
+    "checkedAt": "2026-12-11T13:52:18.962Z",
     "issue": ""
   },
   "flystream": {
@@ -175,8 +175,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://flystream.net/",
-    "fetchedAt": "2026-12-10T15:38:34.714026+00:00",
-    "checkedAt": "2026-12-10T15:38:34.714026+00:00",
+    "fetchedAt": "2026-12-11T13:52:19.906Z",
+    "checkedAt": "2026-12-11T13:52:19.906Z",
     "issue": ""
   },
   "cinevu": {
@@ -185,8 +185,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cinevu.icu/",
-    "fetchedAt": "2026-12-10T15:38:35.722771+00:00",
-    "checkedAt": "2026-12-10T15:38:35.722771+00:00",
+    "fetchedAt": "2026-12-11T13:52:20.460Z",
+    "checkedAt": "2026-12-11T13:52:20.460Z",
     "issue": ""
   },
   "rivo": {
@@ -195,8 +195,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://rivo.st/",
-    "fetchedAt": "2026-12-10T15:38:35.489038+00:00",
-    "checkedAt": "2026-12-10T15:38:35.489038+00:00",
+    "fetchedAt": "2026-12-11T13:52:20.775Z",
+    "checkedAt": "2026-12-11T13:52:20.775Z",
     "issue": ""
   },
   "ghostflix": {
@@ -205,18 +205,19 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://ghostflix.st/",
-    "fetchedAt": "2026-12-10T15:49:27.383585+00:00",
-    "checkedAt": "2026-12-10T15:49:27.383585+00:00",
+    "fetchedAt": "2026-12-11T13:52:20.799Z",
+    "checkedAt": "2026-12-11T13:52:20.799Z",
     "issue": ""
   },
   "framextv": {
     "title": "frameXTV",
-    "description": "",
+    "description": "Next-generation streaming discovery platform",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "manifest",
+    "descriptionSourceUrl": "https://framextv.pro/manifest.webmanifest",
     "sourceUrl": "https://framextv.pro/",
-    "fetchedAt": "2026-12-10T15:49:28.244110+00:00",
-    "checkedAt": "2026-12-10T15:49:28.244110+00:00",
+    "fetchedAt": "2026-12-11T13:52:21.285Z",
+    "checkedAt": "2026-12-11T13:52:21.285Z",
     "issue": ""
   },
   "zetmoon": {
@@ -226,8 +227,8 @@
     "descriptionSource": "description",
     "sourceUrl": "https://zetmoon.live/",
     "fetchedAt": "2026-12-10T15:49:29.600935+00:00",
-    "checkedAt": "2026-12-10T15:49:29.600935+00:00",
-    "issue": ""
+    "checkedAt": "2026-12-11T13:52:21.985Z",
+    "issue": "HTTP 403"
   },
   "flickbuff": {
     "title": "Flickbuff - Stream Movies, TV Shows & Anime",
@@ -235,8 +236,8 @@
     "titleSource": "og:title",
     "descriptionSource": "description",
     "sourceUrl": "https://flickbuff.co/",
-    "fetchedAt": "2026-12-10T15:38:42.507763+00:00",
-    "checkedAt": "2026-12-10T15:38:42.507763+00:00",
+    "fetchedAt": "2026-12-11T13:52:22.801Z",
+    "checkedAt": "2026-12-11T13:52:22.801Z",
     "issue": ""
   },
   "flaxfer": {
@@ -245,8 +246,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://flaxfer.lol/",
-    "fetchedAt": "2026-12-10T15:38:46.499678+00:00",
-    "checkedAt": "2026-12-10T15:38:46.499678+00:00",
+    "fetchedAt": "2026-12-11T13:52:23.377Z",
+    "checkedAt": "2026-12-11T13:52:23.377Z",
     "issue": ""
   },
   "zxcstream": {
@@ -255,8 +256,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://zxcstream.com/",
-    "fetchedAt": "2026-12-10T15:38:37.007350+00:00",
-    "checkedAt": "2026-12-10T15:38:37.007350+00:00",
+    "fetchedAt": "2026-12-11T13:52:23.614Z",
+    "checkedAt": "2026-12-11T13:52:23.614Z",
     "issue": ""
   },
   "cineruv": {
@@ -265,8 +266,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cineruv.website/",
-    "fetchedAt": "2026-12-10T15:38:39.362503+00:00",
-    "checkedAt": "2026-12-10T15:38:39.362503+00:00",
+    "fetchedAt": "2026-12-11T13:52:25.725Z",
+    "checkedAt": "2026-12-11T13:52:25.725Z",
     "issue": ""
   },
   "filmex": {
@@ -275,18 +276,18 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://filmex.to/",
-    "fetchedAt": "2026-12-10T15:38:38.872713+00:00",
-    "checkedAt": "2026-12-10T15:38:38.872713+00:00",
+    "fetchedAt": "2026-12-11T13:52:26.409Z",
+    "checkedAt": "2026-12-11T13:52:26.409Z",
     "issue": ""
   },
   "dulo": {
-    "title": "Dulo has a new address",
-    "description": "",
+    "title": "dulo (formerly Dulo TV) — Watch Free Movies & TV Shows | dulo.foo",
+    "description": "dulo (dulo.foo) is a free streaming site for movies, TV shows, anime and live TV. Browse thousands of titles in HD — no signup needed to explore. Formerly Dulo TV.",
     "titleSource": "title",
-    "descriptionSource": "",
-    "sourceUrl": "https://dulo.mov/",
-    "fetchedAt": "2026-12-10T15:49:27.359568+00:00",
-    "checkedAt": "2026-12-10T15:49:27.359568+00:00",
+    "descriptionSource": "description",
+    "sourceUrl": "https://dulo.foo/",
+    "fetchedAt": "2026-12-11T13:52:26.601Z",
+    "checkedAt": "2026-12-11T13:52:26.601Z",
     "issue": ""
   },
   "flixeo": {
@@ -295,8 +296,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://flixeo.tv/",
-    "fetchedAt": "2026-12-10T15:43:11.096781+00:00",
-    "checkedAt": "2026-12-10T15:43:11.096781+00:00",
+    "fetchedAt": "2026-12-11T13:52:27.568Z",
+    "checkedAt": "2026-12-11T13:52:27.568Z",
     "issue": ""
   },
   "hydrahd": {
@@ -305,8 +306,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://hydrahd.info/",
-    "fetchedAt": "2026-12-10T15:38:41.222125+00:00",
-    "checkedAt": "2026-12-10T15:38:41.222125+00:00",
+    "fetchedAt": "2026-12-11T13:52:28.131Z",
+    "checkedAt": "2026-12-11T13:52:28.131Z",
     "issue": ""
   },
   "redflix": {
@@ -315,8 +316,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://redflix.ac/",
-    "fetchedAt": "2026-12-10T15:49:27.673265+00:00",
-    "checkedAt": "2026-12-10T15:49:27.673265+00:00",
+    "fetchedAt": "2026-12-11T13:52:28.137Z",
+    "checkedAt": "2026-12-11T13:52:28.137Z",
     "issue": ""
   },
   "ridomovies": {
@@ -326,7 +327,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:28.288676+00:00",
+    "checkedAt": "2026-12-11T13:52:28.485Z",
     "issue": "HTTP 403"
   },
   "flixbaba": {
@@ -336,7 +337,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:30.311324+00:00",
+    "checkedAt": "2026-12-11T13:52:29.157Z",
     "issue": "HTTP 403"
   },
   "streamingunity": {
@@ -345,8 +346,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://streamingunity.day/",
-    "fetchedAt": "2026-12-10T15:38:44.438435+00:00",
-    "checkedAt": "2026-12-10T15:38:44.438435+00:00",
+    "fetchedAt": "2026-12-11T13:52:29.226Z",
+    "checkedAt": "2026-12-11T13:52:29.226Z",
     "issue": ""
   },
   "vexo": {
@@ -355,8 +356,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://vexo.surf/",
-    "fetchedAt": "2026-12-10T15:38:41.583543+00:00",
-    "checkedAt": "2026-12-10T15:38:41.583543+00:00",
+    "fetchedAt": "2026-12-11T13:52:29.915Z",
+    "checkedAt": "2026-12-11T13:52:29.915Z",
     "issue": ""
   },
   "movienerds": {
@@ -365,8 +366,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://movienerds.site/",
-    "fetchedAt": "2026-12-10T15:38:42.878153+00:00",
-    "checkedAt": "2026-12-10T15:38:42.878153+00:00",
+    "fetchedAt": "2026-12-11T13:52:30.522Z",
+    "checkedAt": "2026-12-11T13:52:30.522Z",
     "issue": ""
   },
   "vidplay": {
@@ -376,8 +377,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:28.675862+00:00",
-    "issue": "HTTP 403"
+    "checkedAt": "2026-12-11T13:52:30.760Z",
+    "issue": "The operation was aborted due to timeout"
   },
   "theflixbay": {
     "title": "",
@@ -386,7 +387,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:28.614422+00:00",
+    "checkedAt": "2026-12-11T13:52:31.091Z",
     "issue": "HTTP 403"
   },
   "nepu": {
@@ -396,7 +397,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:29.398226+00:00",
+    "checkedAt": "2026-12-11T13:52:32.489Z",
     "issue": "HTTP 403"
   },
   "netprime": {
@@ -405,8 +406,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://netprime.me/",
-    "fetchedAt": "2026-12-10T15:38:44.730294+00:00",
-    "checkedAt": "2026-12-10T15:38:44.730294+00:00",
+    "fetchedAt": "2026-12-11T13:52:32.817Z",
+    "checkedAt": "2026-12-11T13:52:32.817Z",
     "issue": ""
   },
   "freekz": {
@@ -415,8 +416,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://freekz.to/",
-    "fetchedAt": "2026-12-10T15:38:43.638587+00:00",
-    "checkedAt": "2026-12-10T15:38:43.638587+00:00",
+    "fetchedAt": "2026-12-11T13:52:32.888Z",
+    "checkedAt": "2026-12-11T13:52:32.888Z",
     "issue": ""
   },
   "rive": {
@@ -426,8 +427,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:35.280687+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:52:33.628Z",
+    "issue": "fetch failed"
   },
   "solarmovie": {
     "title": "Watch FREE Movies Online & TV shows - SolarMovies",
@@ -435,8 +436,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://ww1.solarmovie2.com/",
-    "fetchedAt": "2026-12-10T15:38:47.558229+00:00",
-    "checkedAt": "2026-12-10T15:38:47.558229+00:00",
+    "fetchedAt": "2026-12-11T13:52:33.638Z",
+    "checkedAt": "2026-12-11T13:52:33.638Z",
     "issue": ""
   },
   "yesmovies": {
@@ -445,8 +446,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://ww2.yesmovies.ag/",
-    "fetchedAt": "2026-12-10T15:38:46.862079+00:00",
-    "checkedAt": "2026-12-10T15:38:46.862079+00:00",
+    "fetchedAt": "2026-12-11T13:52:34.086Z",
+    "checkedAt": "2026-12-11T13:52:34.086Z",
     "issue": ""
   },
   "2flix": {
@@ -455,8 +456,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://2flix.lol/",
-    "fetchedAt": "2026-12-10T15:43:10.991313+00:00",
-    "checkedAt": "2026-12-10T15:43:10.991313+00:00",
+    "fetchedAt": "2026-12-11T13:52:34.521Z",
+    "checkedAt": "2026-12-11T13:52:34.521Z",
     "issue": ""
   },
   "cornclick": {
@@ -466,7 +467,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:29.615897+00:00",
+    "checkedAt": "2026-12-11T13:52:35.782Z",
     "issue": "HTTP 403"
   },
   "flixer": {
@@ -475,8 +476,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://flixer.gd/",
-    "fetchedAt": "2026-12-10T15:38:48.613311+00:00",
-    "checkedAt": "2026-12-10T15:38:48.613311+00:00",
+    "fetchedAt": "2026-12-11T13:52:36.318Z",
+    "checkedAt": "2026-12-11T13:52:36.318Z",
     "issue": ""
   },
   "moviesjoy": {
@@ -485,8 +486,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://moviesjoy.bz/",
-    "fetchedAt": "2026-12-10T15:43:11.504493+00:00",
-    "checkedAt": "2026-12-10T15:43:11.504493+00:00",
+    "fetchedAt": "2026-12-11T13:52:36.732Z",
+    "checkedAt": "2026-12-11T13:52:36.732Z",
     "issue": ""
   },
   "movish": {
@@ -495,18 +496,18 @@
     "titleSource": "title",
     "descriptionSource": "og:description",
     "sourceUrl": "https://movish.to/",
-    "fetchedAt": "2026-12-10T15:43:12.171029+00:00",
-    "checkedAt": "2026-12-10T15:43:12.171029+00:00",
+    "fetchedAt": "2026-12-11T13:52:37.887Z",
+    "checkedAt": "2026-12-11T13:52:37.887Z",
     "issue": ""
   },
   "mooplay": {
     "title": "MooPlay – Watch Movies Online in HD for Free!",
-    "description": "",
+    "description": "Ww1.mooplay.cc - the ultimate online movie streaming website that brings the magic of cinema to your fingertips. With a vast and diverse database, as well as a multitude of exciting features, Ww1.mooplay.cc offers an unparalleled movie-watching experience for film enthusiasts worldwide.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": ".i-article > p:first-of-type",
     "sourceUrl": "https://ww1.mooplay.cc/",
-    "fetchedAt": "2026-12-10T15:53:03.249Z",
-    "checkedAt": "2026-12-10T15:49:31.298171+00:00",
+    "fetchedAt": "2026-12-11T13:52:38.132Z",
+    "checkedAt": "2026-12-11T13:52:38.132Z",
     "issue": ""
   },
   "boredflix": {
@@ -515,8 +516,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://boredflix.to/",
-    "fetchedAt": "2026-12-10T15:38:49.208950+00:00",
-    "checkedAt": "2026-12-10T15:38:49.208950+00:00",
+    "fetchedAt": "2026-12-11T13:52:38.221Z",
+    "checkedAt": "2026-12-11T13:52:38.221Z",
     "issue": ""
   },
   "noxx": {
@@ -526,7 +527,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:33.683272+00:00",
+    "checkedAt": "2026-12-11T13:52:39.672Z",
     "issue": "站点返回了访问验证或域名停放页面"
   },
   "azmovies": {
@@ -536,7 +537,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:31.497531+00:00",
+    "checkedAt": "2026-12-11T13:52:40.178Z",
     "issue": "站点返回了访问验证或域名停放页面"
   },
   "anichi": {
@@ -545,8 +546,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anichi.cz/",
-    "fetchedAt": "2026-12-10T15:43:14.642814+00:00",
-    "checkedAt": "2026-12-10T15:43:14.642814+00:00",
+    "fetchedAt": "2026-12-11T13:52:42.082Z",
+    "checkedAt": "2026-12-11T13:52:42.082Z",
     "issue": ""
   },
   "anizone": {
@@ -555,8 +556,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://anizone.to/",
-    "fetchedAt": "2026-12-10T15:53:09.848Z",
-    "checkedAt": "2026-12-10T15:49:31.358706+00:00",
+    "fetchedAt": "2026-12-11T13:52:42.445Z",
+    "checkedAt": "2026-12-11T13:52:42.445Z",
     "issue": ""
   },
   "xanime": {
@@ -565,8 +566,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://xanime.me/",
-    "fetchedAt": "2026-12-10T15:40:27.151585+00:00",
-    "checkedAt": "2026-12-10T15:40:27.151585+00:00",
+    "fetchedAt": "2026-12-11T13:52:42.514Z",
+    "checkedAt": "2026-12-11T13:52:42.514Z",
     "issue": ""
   },
   "gotaku": {
@@ -575,8 +576,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://gotaku.to/",
-    "fetchedAt": "2026-12-10T15:40:25.483075+00:00",
-    "checkedAt": "2026-12-10T15:40:25.483075+00:00",
+    "fetchedAt": "2026-12-11T13:52:44.135Z",
+    "checkedAt": "2026-12-11T13:52:44.135Z",
     "issue": ""
   },
   "mmani": {
@@ -586,7 +587,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:31.491098+00:00",
+    "checkedAt": "2026-12-11T13:52:44.223Z",
     "issue": "HTTP 403"
   },
   "shonen": {
@@ -595,8 +596,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://shonen.to/",
-    "fetchedAt": "2026-12-10T15:40:28.163476+00:00",
-    "checkedAt": "2026-12-10T15:40:28.163476+00:00",
+    "fetchedAt": "2026-12-11T13:52:44.643Z",
+    "checkedAt": "2026-12-11T13:52:44.643Z",
     "issue": ""
   },
   "9ime": {
@@ -605,8 +606,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://9ime.live/",
-    "fetchedAt": "2026-12-10T15:43:12.436884+00:00",
-    "checkedAt": "2026-12-10T15:43:12.436884+00:00",
+    "fetchedAt": "2026-12-11T13:52:45.021Z",
+    "checkedAt": "2026-12-11T13:52:45.021Z",
     "issue": ""
   },
   "animeparadise": {
@@ -615,8 +616,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://www.animeparadise.moe/",
-    "fetchedAt": "2026-12-10T15:40:26.874984+00:00",
-    "checkedAt": "2026-12-10T15:40:26.874984+00:00",
+    "fetchedAt": "2026-12-11T13:52:45.736Z",
+    "checkedAt": "2026-12-11T13:52:45.736Z",
     "issue": ""
   },
   "kotoplay": {
@@ -625,8 +626,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://kotoplay.to/",
-    "fetchedAt": "2026-12-10T15:40:26.875486+00:00",
-    "checkedAt": "2026-12-10T15:40:26.875486+00:00",
+    "fetchedAt": "2026-12-11T13:52:46.442Z",
+    "checkedAt": "2026-12-11T13:52:46.442Z",
     "issue": ""
   },
   "anv": {
@@ -635,18 +636,18 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anv.to/",
-    "fetchedAt": "2026-12-10T15:40:29.247797+00:00",
-    "checkedAt": "2026-12-10T15:40:29.247797+00:00",
+    "fetchedAt": "2026-12-11T13:52:46.466Z",
+    "checkedAt": "2026-12-11T13:52:46.466Z",
     "issue": ""
   },
   "ani-pm": {
-    "title": "ani.pm is now anipm.pk",
-    "description": "",
+    "title": "ani.pm — watch anime free, subbed & dubbed, in HD",
+    "description": "Stream thousands of anime series and movies in HD — subbed & dubbed, always free. Resume anywhere and keep a list that follows you.",
     "titleSource": "title",
-    "descriptionSource": "",
-    "sourceUrl": "https://ani.pm/",
-    "fetchedAt": "2026-12-10T15:49:31.336154+00:00",
-    "checkedAt": "2026-12-10T15:49:31.336154+00:00",
+    "descriptionSource": "description",
+    "sourceUrl": "https://anipm.pk/",
+    "fetchedAt": "2026-12-11T13:52:47.848Z",
+    "checkedAt": "2026-12-11T13:52:47.848Z",
     "issue": ""
   },
   "reanime": {
@@ -655,8 +656,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://reanime.cz/",
-    "fetchedAt": "2026-12-10T15:43:12.754988+00:00",
-    "checkedAt": "2026-12-10T15:43:12.754988+00:00",
+    "fetchedAt": "2026-12-11T13:52:48.151Z",
+    "checkedAt": "2026-12-11T13:52:48.151Z",
     "issue": ""
   },
   "kickassanime": {
@@ -665,8 +666,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://kaa.lt/",
-    "fetchedAt": "2026-12-10T15:40:28.796629+00:00",
-    "checkedAt": "2026-12-10T15:40:28.796629+00:00",
+    "fetchedAt": "2026-12-11T13:52:48.843Z",
+    "checkedAt": "2026-12-11T13:52:48.843Z",
     "issue": ""
   },
   "anilight": {
@@ -675,8 +676,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anilight.live/",
-    "fetchedAt": "2026-12-10T15:40:28.819273+00:00",
-    "checkedAt": "2026-12-10T15:40:28.819273+00:00",
+    "fetchedAt": "2026-12-11T13:52:49.115Z",
+    "checkedAt": "2026-12-11T13:52:49.115Z",
     "issue": ""
   },
   "miruro": {
@@ -685,18 +686,18 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://www.miruro.com/",
-    "fetchedAt": "2026-12-10T15:40:30.631099+00:00",
-    "checkedAt": "2026-12-10T15:40:30.631099+00:00",
+    "fetchedAt": "2026-12-11T13:52:49.155Z",
+    "checkedAt": "2026-12-11T13:52:49.155Z",
     "issue": ""
   },
   "mkissa": {
-    "title": "MKissa â€” M.Kissa",
+    "title": "MKissa — M.Kissa",
     "description": "A discovery hub for anime and manga fans. Browse titles, tags, characters, and community.",
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://mkissa.to/",
-    "fetchedAt": "2026-12-10T15:43:14.078593+00:00",
-    "checkedAt": "2026-12-10T15:43:14.078593+00:00",
+    "fetchedAt": "2026-12-11T13:52:50.099Z",
+    "checkedAt": "2026-12-11T13:52:50.099Z",
     "issue": ""
   },
   "dragonroll": {
@@ -705,8 +706,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://www.dragonroll.to/",
-    "fetchedAt": "2026-12-10T15:43:15.287996+00:00",
-    "checkedAt": "2026-12-10T15:43:15.287996+00:00",
+    "fetchedAt": "2026-12-11T13:52:50.209Z",
+    "checkedAt": "2026-12-11T13:52:50.209Z",
     "issue": ""
   },
   "otanox": {
@@ -715,8 +716,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://otanox.online/",
-    "fetchedAt": "2026-12-10T15:40:31.556842+00:00",
-    "checkedAt": "2026-12-10T15:40:31.556842+00:00",
+    "fetchedAt": "2026-12-11T13:52:50.662Z",
+    "checkedAt": "2026-12-11T13:52:50.662Z",
     "issue": ""
   },
   "anistream": {
@@ -725,8 +726,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anistream.one/",
-    "fetchedAt": "2026-12-10T15:43:15.164691+00:00",
-    "checkedAt": "2026-12-10T15:43:15.164691+00:00",
+    "fetchedAt": "2026-12-11T13:52:51.183Z",
+    "checkedAt": "2026-12-11T13:52:51.183Z",
     "issue": ""
   },
   "anisnatch": {
@@ -735,8 +736,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anisnatch.to/",
-    "fetchedAt": "2026-12-10T15:43:16.225311+00:00",
-    "checkedAt": "2026-12-10T15:43:16.225311+00:00",
+    "fetchedAt": "2026-12-11T13:52:51.521Z",
+    "checkedAt": "2026-12-11T13:52:51.521Z",
     "issue": ""
   },
   "zanix": {
@@ -745,8 +746,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://zanix.tr/",
-    "fetchedAt": "2026-12-10T15:43:16.121596+00:00",
-    "checkedAt": "2026-12-10T15:43:16.121596+00:00",
+    "fetchedAt": "2026-12-11T13:52:52.237Z",
+    "checkedAt": "2026-12-11T13:52:52.237Z",
     "issue": ""
   },
   "anikage": {
@@ -755,8 +756,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anikage.cc/",
-    "fetchedAt": "2026-12-10T15:40:30.651797+00:00",
-    "checkedAt": "2026-12-10T15:40:30.651797+00:00",
+    "fetchedAt": "2026-12-11T13:52:52.543Z",
+    "checkedAt": "2026-12-11T13:52:52.543Z",
     "issue": ""
   },
   "anime-nexus": {
@@ -765,8 +766,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anime.nexus/",
-    "fetchedAt": "2026-12-10T15:49:32.558980+00:00",
-    "checkedAt": "2026-12-10T15:49:32.558980+00:00",
+    "fetchedAt": "2026-12-11T13:52:53.282Z",
+    "checkedAt": "2026-12-11T13:52:53.282Z",
     "issue": ""
   },
   "enma": {
@@ -775,8 +776,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://www.enma.lol/",
-    "fetchedAt": "2026-12-10T15:43:18.546076+00:00",
-    "checkedAt": "2026-12-10T15:43:18.546076+00:00",
+    "fetchedAt": "2026-12-11T13:52:53.349Z",
+    "checkedAt": "2026-12-11T13:52:53.349Z",
     "issue": ""
   },
   "koto": {
@@ -785,8 +786,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://kototv.to/",
-    "fetchedAt": "2026-12-10T15:40:31.937898+00:00",
-    "checkedAt": "2026-12-10T15:40:31.937898+00:00",
+    "fetchedAt": "2026-12-11T13:52:54.830Z",
+    "checkedAt": "2026-12-11T13:52:54.830Z",
     "issue": ""
   },
   "anigato": {
@@ -795,8 +796,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anigato.lol/",
-    "fetchedAt": "2026-12-10T15:40:31.687432+00:00",
-    "checkedAt": "2026-12-10T15:40:31.687432+00:00",
+    "fetchedAt": "2026-12-11T13:52:55.767Z",
+    "checkedAt": "2026-12-11T13:52:55.767Z",
     "issue": ""
   },
   "animesogo": {
@@ -805,8 +806,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://animesogo.to/",
-    "fetchedAt": "2026-12-10T15:43:18.006617+00:00",
-    "checkedAt": "2026-12-10T15:43:18.006617+00:00",
+    "fetchedAt": "2026-12-11T13:52:55.995Z",
+    "checkedAt": "2026-12-11T13:52:55.995Z",
     "issue": ""
   },
   "anify": {
@@ -815,8 +816,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://anify.to/",
-    "fetchedAt": "2026-12-10T15:40:34.375183+00:00",
-    "checkedAt": "2026-12-10T15:40:34.375183+00:00",
+    "fetchedAt": "2026-12-11T13:52:56.078Z",
+    "checkedAt": "2026-12-11T13:52:56.078Z",
     "issue": ""
   },
   "animesalt": {
@@ -825,8 +826,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://animesalt.to/",
-    "fetchedAt": "2026-12-10T15:40:34.052519+00:00",
-    "checkedAt": "2026-12-10T15:40:34.052519+00:00",
+    "fetchedAt": "2026-12-11T13:52:56.421Z",
+    "checkedAt": "2026-12-11T13:52:56.421Z",
     "issue": ""
   },
   "animeheaven": {
@@ -835,8 +836,8 @@
     "titleSource": "title",
     "descriptionSource": "og:description",
     "sourceUrl": "https://animeheaven.me/",
-    "fetchedAt": "2026-12-10T15:40:36.402745+00:00",
-    "checkedAt": "2026-12-10T15:40:36.402745+00:00",
+    "fetchedAt": "2026-12-11T13:52:56.436Z",
+    "checkedAt": "2026-12-11T13:52:56.436Z",
     "issue": ""
   },
   "animepahe": {
@@ -846,7 +847,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:35.498255+00:00",
+    "checkedAt": "2026-12-11T13:52:56.818Z",
     "issue": "HTTP 403"
   },
   "ppv": {
@@ -856,8 +857,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:31.897837+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:52:58.081Z",
+    "issue": "首页未提供可读取的标题和描述"
   },
   "daddylive": {
     "title": "DaddyLive - Mirror Domains Directory | Find Working Streaming Links",
@@ -865,8 +866,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://daddylive.pk/",
-    "fetchedAt": "2026-12-10T15:40:34.246485+00:00",
-    "checkedAt": "2026-12-10T15:40:34.246485+00:00",
+    "fetchedAt": "2026-12-11T13:52:58.168Z",
+    "checkedAt": "2026-12-11T13:52:58.168Z",
     "issue": ""
   },
   "streameast": {
@@ -875,8 +876,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://v5.gostreameast.link/",
-    "fetchedAt": "2026-12-10T15:40:36.999427+00:00",
-    "checkedAt": "2026-12-10T15:40:36.999427+00:00",
+    "fetchedAt": "2026-12-11T13:52:58.209Z",
+    "checkedAt": "2026-12-11T13:52:58.209Z",
     "issue": ""
   },
   "streamsports99": {
@@ -885,8 +886,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://streamsports99.com/",
-    "fetchedAt": "2026-12-10T15:40:36.863538+00:00",
-    "checkedAt": "2026-12-10T15:40:36.863538+00:00",
+    "fetchedAt": "2026-12-11T13:52:58.871Z",
+    "checkedAt": "2026-12-11T13:52:58.871Z",
     "issue": ""
   },
   "timstreams": {
@@ -895,8 +896,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://tim-streams.com/",
-    "fetchedAt": "2026-12-10T15:53:16.085Z",
-    "checkedAt": "2026-12-10T15:49:33.281030+00:00",
+    "fetchedAt": "2026-12-11T13:52:59.093Z",
+    "checkedAt": "2026-12-11T13:52:59.093Z",
     "issue": ""
   },
   "ntv": {
@@ -905,8 +906,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://ntvx.link/",
-    "fetchedAt": "2026-12-10T15:40:35.272206+00:00",
-    "checkedAt": "2026-12-10T15:40:35.272206+00:00",
+    "fetchedAt": "2026-12-11T13:52:59.704Z",
+    "checkedAt": "2026-12-11T13:52:59.704Z",
     "issue": ""
   },
   "offside": {
@@ -916,8 +917,8 @@
     "descriptionSource": "description",
     "sourceUrl": "https://offside.st/",
     "fetchedAt": "2026-12-10T15:53:24.711Z",
-    "checkedAt": "2026-12-10T15:49:34.655419+00:00",
-    "issue": ""
+    "checkedAt": "2026-12-11T13:52:59.934Z",
+    "issue": "本次返回的首页字段少于已保存的快照"
   },
   "pitsport": {
     "title": "PitSport",
@@ -926,7 +927,7 @@
     "descriptionSource": "",
     "sourceUrl": "https://pitsport.st/",
     "fetchedAt": "2026-12-10T15:53:25.576Z",
-    "checkedAt": "2026-12-10T15:49:33.008739+00:00",
+    "checkedAt": "2026-12-11T13:53:00.532Z",
     "issue": "首页未提供可读取的标题和描述"
   },
   "thetvapp": {
@@ -935,8 +936,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://thetvapp.gd/",
-    "fetchedAt": "2026-12-10T15:40:36.812442+00:00",
-    "checkedAt": "2026-12-10T15:40:36.812442+00:00",
+    "fetchedAt": "2026-12-11T13:53:01.539Z",
+    "checkedAt": "2026-12-11T13:53:01.539Z",
     "issue": ""
   },
   "matchora": {
@@ -945,8 +946,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://matchora.link/",
-    "fetchedAt": "2026-12-10T15:40:37.003796+00:00",
-    "checkedAt": "2026-12-10T15:40:37.003796+00:00",
+    "fetchedAt": "2026-12-11T13:53:02.197Z",
+    "checkedAt": "2026-12-11T13:53:02.197Z",
     "issue": ""
   },
   "streamit": {
@@ -955,8 +956,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://streamit.st/",
-    "fetchedAt": "2026-12-10T15:40:38.216456+00:00",
-    "checkedAt": "2026-12-10T15:40:38.216456+00:00",
+    "fetchedAt": "2026-12-11T13:53:02.452Z",
+    "checkedAt": "2026-12-11T13:53:02.452Z",
     "issue": ""
   },
   "livextv": {
@@ -965,19 +966,19 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://livextv.pro/",
-    "fetchedAt": "2026-12-10T15:40:38.286142+00:00",
-    "checkedAt": "2026-12-10T15:40:38.286142+00:00",
+    "fetchedAt": "2026-12-11T13:53:02.510Z",
+    "checkedAt": "2026-12-11T13:53:02.510Z",
     "issue": ""
   },
   "bintv": {
-    "title": "",
+    "title": "BINTV — Live Sports Streaming",
     "description": "",
-    "titleSource": "",
+    "titleSource": "title",
     "descriptionSource": "",
-    "sourceUrl": "",
-    "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:39.600827+00:00",
-    "issue": "连接超时或访问失败"
+    "sourceUrl": "https://www.bintv.app/",
+    "fetchedAt": "2026-12-11T13:53:03.387Z",
+    "checkedAt": "2026-12-11T13:53:03.387Z",
+    "issue": ""
   },
   "sportontv": {
     "title": "SportOnTV",
@@ -985,8 +986,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://sportontv.stream/",
-    "fetchedAt": "2026-12-10T15:53:27.819Z",
-    "checkedAt": "2026-12-10T15:49:35.499268+00:00",
+    "fetchedAt": "2026-12-11T13:53:03.495Z",
+    "checkedAt": "2026-12-11T13:53:03.495Z",
     "issue": ""
   },
   "sportsurge": {
@@ -996,7 +997,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:36.337482+00:00",
+    "checkedAt": "2026-12-11T13:53:03.914Z",
     "issue": "HTTP 403"
   },
   "streamfree": {
@@ -1005,8 +1006,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://strmfree.link/",
-    "fetchedAt": "2026-12-10T15:40:39.592255+00:00",
-    "checkedAt": "2026-12-10T15:40:39.592255+00:00",
+    "fetchedAt": "2026-12-11T13:53:04.321Z",
+    "checkedAt": "2026-12-11T13:53:04.321Z",
     "issue": ""
   },
   "damitv": {
@@ -1015,8 +1016,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://ondemand.st/",
-    "fetchedAt": "2026-12-10T15:49:37.449511+00:00",
-    "checkedAt": "2026-12-10T15:49:37.449511+00:00",
+    "fetchedAt": "2026-12-11T13:53:05.831Z",
+    "checkedAt": "2026-12-11T13:53:05.831Z",
     "issue": ""
   },
   "falconstreams": {
@@ -1025,8 +1026,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://falconsstreams.com/",
-    "fetchedAt": "2026-12-10T15:40:39.358942+00:00",
-    "checkedAt": "2026-12-10T15:40:39.358942+00:00",
+    "fetchedAt": "2026-12-11T13:53:05.852Z",
+    "checkedAt": "2026-12-11T13:53:05.852Z",
     "issue": ""
   },
   "rushstreams": {
@@ -1035,8 +1036,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://rushstreams.me/",
-    "fetchedAt": "2026-12-10T15:40:41.298600+00:00",
-    "checkedAt": "2026-12-10T15:40:41.298600+00:00",
+    "fetchedAt": "2026-12-11T13:53:05.957Z",
+    "checkedAt": "2026-12-11T13:53:05.957Z",
     "issue": ""
   },
   "streamcorner": {
@@ -1046,7 +1047,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:35.293174+00:00",
+    "checkedAt": "2026-12-11T13:53:06.637Z",
     "issue": "HTTP 403"
   },
   "roxiestreams": {
@@ -1055,8 +1056,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://roxiestreams.su/",
-    "fetchedAt": "2026-12-10T15:40:40.990466+00:00",
-    "checkedAt": "2026-12-10T15:40:40.990466+00:00",
+    "fetchedAt": "2026-12-11T13:53:06.935Z",
+    "checkedAt": "2026-12-11T13:53:06.935Z",
     "issue": ""
   },
   "sportsbite": {
@@ -1065,8 +1066,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://sportsbite.org/",
-    "fetchedAt": "2026-12-10T15:49:36.558780+00:00",
-    "checkedAt": "2026-12-10T15:49:36.558780+00:00",
+    "fetchedAt": "2026-12-11T13:53:07.255Z",
+    "checkedAt": "2026-12-11T13:53:07.255Z",
     "issue": ""
   },
   "aurasports": {
@@ -1075,8 +1076,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://aurasports.xyz/",
-    "fetchedAt": "2026-12-10T15:40:43.023568+00:00",
-    "checkedAt": "2026-12-10T15:40:43.023568+00:00",
+    "fetchedAt": "2026-12-11T13:53:07.666Z",
+    "checkedAt": "2026-12-11T13:53:07.666Z",
     "issue": ""
   },
   "rerace": {
@@ -1085,8 +1086,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://www.rerace.lol/",
-    "fetchedAt": "2026-12-10T15:40:44.358670+00:00",
-    "checkedAt": "2026-12-10T15:40:44.358670+00:00",
+    "fetchedAt": "2026-12-11T13:53:07.897Z",
+    "checkedAt": "2026-12-11T13:53:07.897Z",
     "issue": ""
   },
   "yts": {
@@ -1095,8 +1096,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://yts.pw/",
-    "fetchedAt": "2026-12-10T15:43:22.483426+00:00",
-    "checkedAt": "2026-12-10T15:43:22.483426+00:00",
+    "fetchedAt": "2026-12-11T13:53:08.556Z",
+    "checkedAt": "2026-12-11T13:53:08.556Z",
     "issue": ""
   },
   "1337x": {
@@ -1106,8 +1107,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:42.322540+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:10.292Z",
+    "issue": "HTTP 403"
   },
   "the-pirate-bay": {
     "title": "",
@@ -1116,8 +1117,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:42.537408+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:10.400Z",
+    "issue": "fetch failed"
   },
   "ext": {
     "title": "",
@@ -1126,7 +1127,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:36.414182+00:00",
+    "checkedAt": "2026-12-11T13:53:10.981Z",
     "issue": "HTTP 403"
   },
   "torrentclaw": {
@@ -1135,8 +1136,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://torrentclaw.com/",
-    "fetchedAt": "2026-12-10T15:40:43.926510+00:00",
-    "checkedAt": "2026-12-10T15:40:43.926510+00:00",
+    "fetchedAt": "2026-12-11T13:53:11.880Z",
+    "checkedAt": "2026-12-11T13:53:11.880Z",
     "issue": ""
   },
   "limetorrents": {
@@ -1146,8 +1147,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:43.377758+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:12.464Z",
+    "issue": "fetch failed"
   },
   "eztv": {
     "title": "EZTV - TV Torrents Online Series Download | Official",
@@ -1155,8 +1156,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://eztvx.to/",
-    "fetchedAt": "2026-12-10T15:43:19.939692+00:00",
-    "checkedAt": "2026-12-10T15:43:19.939692+00:00",
+    "fetchedAt": "2026-12-11T13:53:12.719Z",
+    "checkedAt": "2026-12-11T13:53:12.719Z",
     "issue": ""
   },
   "nyaa": {
@@ -1166,8 +1167,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:43.445189+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:12.975Z",
+    "issue": "fetch failed"
   },
   "fitgirl-repacks": {
     "title": "FitGirl Repacks - The ONLY official site for FitGirl Repacks. Every single FG repack installer has a link inside, which leads here. Do not fall for fake and scam sites, which are using my name.",
@@ -1176,8 +1177,8 @@
     "descriptionSource": "description",
     "sourceUrl": "https://fitgirl-repacks.site/",
     "fetchedAt": "2026-12-10T15:40:51.907880+00:00",
-    "checkedAt": "2026-12-10T15:40:51.907880+00:00",
-    "issue": ""
+    "checkedAt": "2026-12-11T13:53:14.298Z",
+    "issue": "fetch failed"
   },
   "torrentdownloads": {
     "title": "",
@@ -1186,8 +1187,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:36.614148+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:15.530Z",
+    "issue": "fetch failed"
   },
   "skidrow-reloaded": {
     "title": "Skidrow & Reloaded Games – Download PC Games, Repacks, DLCs, Cracks, Updates, Cracked Games",
@@ -1195,8 +1196,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://www.skidrowreloaded.com/",
-    "fetchedAt": "2026-12-10T15:49:40.609833+00:00",
-    "checkedAt": "2026-12-10T15:49:40.609833+00:00",
+    "fetchedAt": "2026-12-11T13:53:20.737Z",
+    "checkedAt": "2026-12-11T13:53:20.737Z",
     "issue": ""
   },
   "torrentgalaxy": {
@@ -1205,8 +1206,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://torrentgalaxy.net/",
-    "fetchedAt": "2026-12-10T15:40:46.376354+00:00",
-    "checkedAt": "2026-12-10T15:40:46.376354+00:00",
+    "fetchedAt": "2026-12-11T13:53:22.740Z",
+    "checkedAt": "2026-12-11T13:53:22.740Z",
     "issue": ""
   },
   "rarbg": {
@@ -1215,8 +1216,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://therarbg.com/",
-    "fetchedAt": "2026-12-10T15:40:47.021309+00:00",
-    "checkedAt": "2026-12-10T15:40:47.021309+00:00",
+    "fetchedAt": "2026-12-11T13:53:23.211Z",
+    "checkedAt": "2026-12-11T13:53:23.211Z",
     "issue": ""
   },
   "extratorrent": {
@@ -1226,17 +1227,17 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:44.484957+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:23.238Z",
+    "issue": "fetch failed"
   },
   "uindex": {
     "title": "UIndex – The Index of Everything You Need!",
-    "description": "",
+    "description": "Find torrents in every category, and get new releases delivered with personal RSS feeds and Torznab for your apps.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "footer .uf-brand > p",
     "sourceUrl": "https://uindex.org/",
-    "fetchedAt": "2026-12-10T15:53:36.418Z",
-    "checkedAt": "2026-12-10T15:49:41.785187+00:00",
+    "fetchedAt": "2026-12-11T13:53:24.700Z",
+    "checkedAt": "2026-12-11T13:53:24.700Z",
     "issue": ""
   },
   "awesome-piracy": {
@@ -1246,8 +1247,8 @@
     "descriptionSource": "",
     "sourceUrl": "https://shakil-shahadat.github.io/awesome-piracy/",
     "fetchedAt": "2026-12-10T15:53:36.607Z",
-    "checkedAt": "2026-12-10T15:49:49.715334+00:00",
-    "issue": ""
+    "checkedAt": "2026-12-11T13:53:24.739Z",
+    "issue": "fetch failed"
   },
   "everythingmoe": {
     "title": "EverythingMoe - Index of the best Anime/Manga sites",
@@ -1255,8 +1256,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://everythingmoe.com/",
-    "fetchedAt": "2026-12-10T15:40:50.115888+00:00",
-    "checkedAt": "2026-12-10T15:40:50.115888+00:00",
+    "fetchedAt": "2026-12-11T13:53:25.022Z",
+    "checkedAt": "2026-12-11T13:53:25.022Z",
     "issue": ""
   },
   "fmhy": {
@@ -1265,8 +1266,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://fmhy.net/",
-    "fetchedAt": "2026-12-10T15:43:25.135680+00:00",
-    "checkedAt": "2026-12-10T15:43:25.135680+00:00",
+    "fetchedAt": "2026-12-11T13:53:25.739Z",
+    "checkedAt": "2026-12-11T13:53:25.739Z",
     "issue": ""
   },
   "champagne-wiki": {
@@ -1275,8 +1276,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://champagne.pages.dev/",
-    "fetchedAt": "2026-12-10T15:43:25.501668+00:00",
-    "checkedAt": "2026-12-10T15:43:25.501668+00:00",
+    "fetchedAt": "2026-12-11T13:53:25.937Z",
+    "checkedAt": "2026-12-11T13:53:25.937Z",
     "issue": ""
   },
   "r-piracy": {
@@ -1286,8 +1287,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:48.822017+00:00",
-    "issue": "连接超时或访问失败"
+    "checkedAt": "2026-12-11T13:53:26.606Z",
+    "issue": "fetch failed"
   },
   "the-index": {
     "title": "The Index",
@@ -1295,8 +1296,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://theindex.moe/",
-    "fetchedAt": "2026-12-10T15:43:27.083319+00:00",
-    "checkedAt": "2026-12-10T15:43:27.083319+00:00",
+    "fetchedAt": "2026-12-11T13:53:26.772Z",
+    "checkedAt": "2026-12-11T13:53:26.772Z",
     "issue": ""
   },
   "wiki-index": {
@@ -1305,8 +1306,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://wiki-index.pages.dev/",
-    "fetchedAt": "2026-12-10T15:43:26.041468+00:00",
-    "checkedAt": "2026-12-10T15:43:26.041468+00:00",
+    "fetchedAt": "2026-12-11T13:53:27.340Z",
+    "checkedAt": "2026-12-11T13:53:27.340Z",
     "issue": ""
   },
   "wotaku": {
@@ -1315,8 +1316,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://wotaku.wiki/",
-    "fetchedAt": "2026-12-10T15:43:33.782159+00:00",
-    "checkedAt": "2026-12-10T15:43:33.782159+00:00",
+    "fetchedAt": "2026-12-11T13:53:27.621Z",
+    "checkedAt": "2026-12-11T13:53:27.621Z",
     "issue": ""
   },
   "moviepal": {
@@ -1325,19 +1326,19 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://moviepal.cc/",
-    "fetchedAt": "2026-12-10T15:38:33.865088+00:00",
-    "checkedAt": "2026-12-10T15:38:33.865088+00:00",
+    "fetchedAt": "2026-12-11T13:53:37.637Z",
+    "checkedAt": "2026-12-11T13:53:37.637Z",
     "issue": ""
   },
   "movi47": {
-    "title": "",
-    "description": "",
-    "titleSource": "",
-    "descriptionSource": "",
-    "sourceUrl": "",
-    "fetchedAt": "",
-    "checkedAt": "2026-12-10T15:49:59.366471+00:00",
-    "issue": "连接超时或访问失败"
+    "title": "Movi47 - Watch Movies, TV Shows & Anime Free in Full HD",
+    "description": "Stream 50,000+ movies, TV shows and anime free in Full HD on Movi47. No ads, no sign-up, instant play on any device. Start watching now.",
+    "titleSource": "title",
+    "descriptionSource": "description",
+    "sourceUrl": "https://movi47.site/home",
+    "fetchedAt": "2026-12-11T13:53:38.610Z",
+    "checkedAt": "2026-12-11T13:53:38.610Z",
+    "issue": ""
   },
   "catflix": {
     "title": "Catflix - Watch Movies and TV Shows Online Free in HD and 4K",
@@ -1345,8 +1346,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://catflix.mov/",
-    "fetchedAt": "2026-12-10T16:22:01.921947+00:00",
-    "checkedAt": "2026-12-10T16:22:01.921947+00:00",
+    "fetchedAt": "2026-12-11T13:53:28.389Z",
+    "checkedAt": "2026-12-11T13:53:28.389Z",
     "issue": ""
   },
   "shuttletv": {
@@ -1355,8 +1356,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://shuttletv.pk/",
-    "fetchedAt": "2026-12-10T16:21:59.874706+00:00",
-    "checkedAt": "2026-12-10T16:21:59.874706+00:00",
+    "fetchedAt": "2026-12-11T13:53:28.937Z",
+    "checkedAt": "2026-12-11T13:53:28.937Z",
     "issue": ""
   },
   "cinelite": {
@@ -1365,8 +1366,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cinelite.st/",
-    "fetchedAt": "2026-12-10T16:22:00.517701+00:00",
-    "checkedAt": "2026-12-10T16:22:00.517701+00:00",
+    "fetchedAt": "2026-12-11T13:53:30.667Z",
+    "checkedAt": "2026-12-11T13:53:30.667Z",
     "issue": ""
   },
   "fawesome": {
@@ -1375,8 +1376,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://fawesome.tv/",
-    "fetchedAt": "2026-12-10T16:22:05.236968+00:00",
-    "checkedAt": "2026-12-10T16:22:05.236968+00:00",
+    "fetchedAt": "2026-12-11T13:53:31.773Z",
+    "checkedAt": "2026-12-11T13:53:31.773Z",
     "issue": ""
   },
   "filmzie": {
@@ -1385,8 +1386,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://filmzie.com/home",
-    "fetchedAt": "2026-12-10T16:22:09.543530+00:00",
-    "checkedAt": "2026-12-10T16:22:09.543530+00:00",
+    "fetchedAt": "2026-12-11T13:53:33.719Z",
+    "checkedAt": "2026-12-11T13:53:33.719Z",
     "issue": ""
   },
   "arte": {
@@ -1396,8 +1397,8 @@
     "descriptionSource": "description",
     "sourceUrl": "https://www.arte.tv/en",
     "fetchedAt": "2026-12-10T16:30:42.269Z",
-    "checkedAt": "2026-12-10T16:30:42.269Z",
-    "issue": ""
+    "checkedAt": "2026-12-11T13:53:33.752Z",
+    "issue": "fetch failed"
   },
   "cinetimes": {
     "title": "Movies, documentaries and cartoons to discover - Cinetimes",
@@ -1405,8 +1406,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://cinetimes.org/en/",
-    "fetchedAt": "2026-12-10T16:22:05.307317+00:00",
-    "checkedAt": "2026-12-10T16:22:05.307317+00:00",
+    "fetchedAt": "2026-12-11T13:53:35.254Z",
+    "checkedAt": "2026-12-11T13:53:35.254Z",
     "issue": ""
   },
   "theclassicmovies": {
@@ -1415,8 +1416,8 @@
     "titleSource": "title",
     "descriptionSource": "description",
     "sourceUrl": "https://www.the-classic-movies.com/",
-    "fetchedAt": "2026-12-10T16:22:10.279175+00:00",
-    "checkedAt": "2026-12-10T16:22:10.279175+00:00",
+    "fetchedAt": "2026-12-11T13:53:36.756Z",
+    "checkedAt": "2026-12-11T13:53:36.756Z",
     "issue": ""
   }
 }

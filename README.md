@@ -34,14 +34,16 @@ Cloudflare Worker 的源码和路由在 `cloudflare/`。需要更新 Worker 时�
 
 `data/sites.json` 维护站点通用名称、入口网址、分类、本地 Logo、预览图、影视榜排名与历史状态。品牌名优先采用官网在对应语言页面明确使用的写法。将核实的名称和页面地址按站点 slug 和语言记入 `data/brand-names.json`，搜索支持通用名和已核实的别名。缺少本地品牌名时沿用通用名。例如 FLIXER 的法语和阿拉伯语页面使用同一拼写。[法语官网](https://flixer.gd/fr) · [阿拉伯语官网](https://flixer.gd/ar)
 
-界面文案位于 `data/locales/`。目录卡片和榜单预览的本地化摘要位于 `data/summaries/`，以 slug 与站点对应。英文文件保存翻译时使用的英文原文。来源描述发生变化时，页面先显示新原文。更新各语言摘要并同步英文文件后，页面即会显示新译文。未采集到描述的条目省略摘要。详情页保留 `data/metadata.json` 中的完整原始标题、描述、来源 URL 和采集时间。
+界面文案位于 `data/locales/`。目录卡片、榜单预览和详情页使用 `data/summaries/` 中对应语言的编辑摘要，英文摘要在 `en.json`。详情页的搜索描述、社交分享描述和结构化数据共用该语言的简介。缺少原站描述时，可依据已核对的首页、收录信息或保存的首页截图撰写摘要。详情页另行展示 `data/metadata.json` 中的原始标题、原文、来源链接和采集时间。
+
+`data/summary-sources.json` 保存撰写摘要时采用的原站描述，按站点 slug 对应。原站首次提供描述或原文有改动时，卡片先显示新原文，详情页的搜索描述暂用对应语言的收录信息。核对并更新各语言摘要后，将新原文同步到该文件。仅依据站点预览等资料撰写、尚无原站描述的条目可省略此字段。
 
 ```sh
 npm run refresh:metadata
 npm run build
 ```
 
-抓取器一次最多访问五个站点，优先读取 meta description，其次查找 Open Graph 与 Twitter 描述。超时、错误响应、验证页面或缺失字段会保留上次有效数据，并在终端输出原因。更新生产站点时，重新构建并重启服务。访问导航页面时无需等待第三方站点。
+抓取器一次最多访问五个站点，优先请求英文首页，依次读取 meta description、Open Graph 与 Twitter 描述。缺少这些字段时，抓取器可读取 `data/sites.json` 中 `descriptionSelector` 指定的站点介绍段落，或首页链接的同源 Web App Manifest 描述。已核对的迁移后首页可记入 `metadataUrl`。超时、错误响应、验证页面或字段减少时保留上次有效数据。更新生产站点时，重新构建并重启服务。访问导航页面时无需等待第三方站点。
 
 收藏保存在当前浏览器的 localStorage 中。媒体目录与可播放地区由各提供方维护。
 
