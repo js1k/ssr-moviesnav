@@ -15,7 +15,7 @@ npm run dev
 
 ## 发布
 
-默认正式地址为 `https://freemoviewebsites.club`。如需更换域名，请在构建前设置 `SITE_URL`，并在运行时使用相同的值。页面的 canonical、hreflang、社交分享、JSON-LD、robots.txt 和 sitemap.xml 共用这个地址。简体中文沿用现有 URL，也是 `x-default`。英文、法文、阿拉伯文、印地文、印尼文、俄文、西班牙文、葡萄牙文和菲律宾文分别使用 `/en`、`/fr`、`/ar`、`/hi`、`/id`、`/ru`、`/es`、`/pt`、`/fil` 前缀。页头切换语言时保留当前路径、查询参数和锚点。
+默认正式地址为 `https://freemoviewebsites.club`。如需更换域名，请在构建前设置 `SITE_URL`，并在运行时使用相同的值。页面的 canonical、hreflang、社交分享、JSON-LD、robots.txt 和 sitemap.xml 共用这个地址。英文为默认语言，首页在 `/`，内页直接使用 `/category/movies` 等路径，`x-default` 指向对应英文页。旧的 `/en` 及其内页永久重定向至对应英文页。简体中文、法文、阿拉伯文、印地文、印尼文、俄文、西班牙文、葡萄牙文和菲律宾文分别使用 `/zh`、`/fr`、`/ar`、`/hi`、`/id`、`/ru`、`/es`、`/pt`、`/fil` 前缀。页头切换语言时保留当前路径、查询参数和锚点。
 
 ```sh
 npm run build

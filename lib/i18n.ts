@@ -1,8 +1,8 @@
 import type en from "@/data/locales/en.json";
 
 export const languages = {
-  zh: { label: "简体中文", tag: "zh-CN", og: "zh_CN" },
   en: { label: "English", tag: "en", og: "en_US" },
+  zh: { label: "简体中文", tag: "zh-CN", og: "zh_CN" },
   fr: { label: "Français", tag: "fr", og: "fr_FR" },
   ar: { label: "العربية", tag: "ar", og: "ar_SA" },
   hi: { label: "हिन्दी", tag: "hi", og: "hi_IN" },
@@ -16,12 +16,11 @@ export type Locale = keyof typeof languages;
 export type Messages = typeof en;
 export type Language = { locale: Locale; t: Messages };
 export const locales = Object.keys(languages) as Locale[];
-export const defaultLocale: Locale = "zh";
+export const defaultLocale: Locale = "en";
 export function isLocale(value: string | undefined): value is Locale {
   return !!value && Object.hasOwn(languages, value);
 }
 
-// Chinese keeps its original public URLs, including existing directory bookmarks.
 export function localPath(locale: Locale, path = "/") {
   if (locale === defaultLocale) return path;
   if (path === "/") return "/" + locale;
