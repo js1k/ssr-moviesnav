@@ -83,7 +83,7 @@
   "next": "Site suivant",
   "preview": "Aperçu du site",
   "logoAlt": "Logo de {name}",
-  "original": "Texte original de la page d’accueil",
+  "original": "Texte original du site",
   "missingBoth": "Le titre et la description de la page d’accueil sont indisponibles.",
   "missingTitle": "Le titre de la page d’accueil est indisponible.",
   "missingDescription": "La description de la page d’accueil est indisponible.",

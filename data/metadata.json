@@ -31,12 +31,12 @@
   },
   "cyneva": {
     "title": "Cyneva — Cinema & Series",
-    "description": "",
+    "description": "Cyneva is a window, not a vault: no movies or series live on our servers. Every title streams from third-party providers.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "rendered footer",
     "sourceUrl": "https://cyneva.space/",
-    "fetchedAt": "2026-12-11T13:52:12.573Z",
-    "checkedAt": "2026-12-11T13:52:12.573Z",
+    "fetchedAt": "2026-12-14T15:50:31.136Z",
+    "checkedAt": "2026-12-14T15:50:31.136Z",
     "issue": ""
   },
   "cineshine": {
@@ -56,7 +56,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:13.698Z",
+    "checkedAt": "2026-12-14T15:49:28.981Z",
     "issue": "HTTP 403"
   },
   "sinya": {
@@ -65,8 +65,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://sinya.st/",
-    "fetchedAt": "2026-12-11T13:52:13.948Z",
-    "checkedAt": "2026-12-11T13:52:13.948Z",
+    "fetchedAt": "2026-12-14T15:49:28.982Z",
+    "checkedAt": "2026-12-14T15:49:28.982Z",
     "issue": ""
   },
   "cinebros": {
@@ -136,7 +136,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:17.509Z",
+    "checkedAt": "2026-12-14T15:49:28.983Z",
     "issue": "HTTP 403"
   },
   "atlantic": {
@@ -327,7 +327,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:28.485Z",
+    "checkedAt": "2026-12-14T15:49:28.985Z",
     "issue": "HTTP 403"
   },
   "flixbaba": {
@@ -337,7 +337,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:29.157Z",
+    "checkedAt": "2026-12-14T15:49:30.657Z",
     "issue": "HTTP 403"
   },
   "streamingunity": {
@@ -377,8 +377,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:30.760Z",
-    "issue": "The operation was aborted due to timeout"
+    "checkedAt": "2026-12-14T15:49:30.808Z",
+    "issue": "HTTP 403"
   },
   "theflixbay": {
     "title": "",
@@ -387,7 +387,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:31.091Z",
+    "checkedAt": "2026-12-14T15:49:30.832Z",
     "issue": "HTTP 403"
   },
   "nepu": {
@@ -397,7 +397,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:32.489Z",
+    "checkedAt": "2026-12-14T15:49:30.879Z",
     "issue": "HTTP 403"
   },
   "netprime": {
@@ -427,8 +427,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:33.628Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:51:48.838Z",
+    "issue": "连接超时"
   },
   "solarmovie": {
     "title": "Watch FREE Movies Online & TV shows - SolarMovies",
@@ -467,7 +467,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:35.782Z",
+    "checkedAt": "2026-12-14T15:49:32.560Z",
     "issue": "HTTP 403"
   },
   "flixer": {
@@ -527,7 +527,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:39.672Z",
+    "checkedAt": "2026-12-14T15:49:33.046Z",
     "issue": "站点返回了访问验证或域名停放页面"
   },
   "azmovies": {
@@ -537,7 +537,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:40.178Z",
+    "checkedAt": "2026-12-14T15:49:33.509Z",
     "issue": "站点返回了访问验证或域名停放页面"
   },
   "anichi": {
@@ -556,8 +556,8 @@
     "titleSource": "title",
     "descriptionSource": "",
     "sourceUrl": "https://anizone.to/",
-    "fetchedAt": "2026-12-11T13:52:42.445Z",
-    "checkedAt": "2026-12-11T13:52:42.445Z",
+    "fetchedAt": "2026-12-14T15:49:33.839Z",
+    "checkedAt": "2026-12-14T15:49:33.839Z",
     "issue": ""
   },
   "xanime": {
@@ -587,7 +587,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:44.223Z",
+    "checkedAt": "2026-12-14T15:49:34.355Z",
     "issue": "HTTP 403"
   },
   "shonen": {
@@ -847,7 +847,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:56.818Z",
+    "checkedAt": "2026-12-14T15:49:34.505Z",
     "issue": "HTTP 403"
   },
   "ppv": {
@@ -857,7 +857,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:52:58.081Z",
+    "checkedAt": "2026-12-14T15:51:48.864Z",
     "issue": "首页未提供可读取的标题和描述"
   },
   "daddylive": {
@@ -892,12 +892,12 @@
   },
   "timstreams": {
     "title": "TimStreams | Watch Live Sports Free",
-    "description": "",
+    "description": "Disclaimer: We only link to streams available on the internet. We do not host any content.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "rendered footer",
     "sourceUrl": "https://tim-streams.com/",
-    "fetchedAt": "2026-12-11T13:52:59.093Z",
-    "checkedAt": "2026-12-11T13:52:59.093Z",
+    "fetchedAt": "2026-12-14T15:50:29.778Z",
+    "checkedAt": "2026-12-14T15:50:29.778Z",
     "issue": ""
   },
   "ntv": {
@@ -923,12 +923,12 @@
   "pitsport": {
     "title": "PitSport",
     "description": "",
-    "titleSource": "title",
+    "titleSource": "rendered title",
     "descriptionSource": "",
     "sourceUrl": "https://pitsport.st/",
-    "fetchedAt": "2026-12-10T15:53:25.576Z",
-    "checkedAt": "2026-12-11T13:53:00.532Z",
-    "issue": "首页未提供可读取的标题和描述"
+    "fetchedAt": "2026-12-14T15:50:36.877Z",
+    "checkedAt": "2026-12-14T15:50:36.877Z",
+    "issue": ""
   },
   "thetvapp": {
     "title": "TheTVApp Official Link & Mirrors (Updated 2026) | Watch Live TV Free",
@@ -971,24 +971,25 @@
     "issue": ""
   },
   "bintv": {
-    "title": "BINTV — Live Sports Streaming",
-    "description": "",
+    "title": "BINTV — Live Sports Streams Free | Reddit NBA, NFL, Soccer, UFC & F1 Streams",
+    "description": "Watch live sports streams free in HD on BINTV. The #1 hub for Reddit-style NBA streams, soccer streams, NFL RedZone, UFC fight cards & F1 live streams—no sign up required.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "description",
     "sourceUrl": "https://www.bintv.app/",
-    "fetchedAt": "2026-12-11T13:53:03.387Z",
-    "checkedAt": "2026-12-11T13:53:03.387Z",
+    "fetchedAt": "2026-12-14T15:52:34.651Z",
+    "checkedAt": "2026-12-14T15:52:34.651Z",
     "issue": ""
   },
   "sportontv": {
     "title": "SportOnTV",
-    "description": "",
+    "description": "SportOnTV is a self-contained indexer, using links to external content and embedding video players from the public world wide web.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "section 1 (excerpt)",
     "sourceUrl": "https://sportontv.stream/",
-    "fetchedAt": "2026-12-11T13:53:03.495Z",
-    "checkedAt": "2026-12-11T13:53:03.495Z",
-    "issue": ""
+    "fetchedAt": "2026-12-14T15:53:09.303Z",
+    "checkedAt": "2026-12-14T15:53:09.303Z",
+    "issue": "",
+    "descriptionSourceUrl": "https://sportontv.stream/regulations/article1-dmca"
   },
   "sportsurge": {
     "title": "",
@@ -997,7 +998,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:03.914Z",
+    "checkedAt": "2026-12-14T15:49:38.448Z",
     "issue": "HTTP 403"
   },
   "streamfree": {
@@ -1047,7 +1048,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:06.637Z",
+    "checkedAt": "2026-12-14T15:49:38.536Z",
     "issue": "HTTP 403"
   },
   "roxiestreams": {
@@ -1107,8 +1108,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:10.292Z",
-    "issue": "HTTP 403"
+    "checkedAt": "2026-12-14T15:51:48.865Z",
+    "issue": "连接超时"
   },
   "the-pirate-bay": {
     "title": "",
@@ -1117,8 +1118,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:10.400Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:51:49.629Z",
+    "issue": "连接超时"
   },
   "ext": {
     "title": "",
@@ -1127,7 +1128,7 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:10.981Z",
+    "checkedAt": "2026-12-14T15:49:40.442Z",
     "issue": "HTTP 403"
   },
   "torrentclaw": {
@@ -1147,8 +1148,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:12.464Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:51:59.370Z",
+    "issue": "网络请求失败 (curl 7)"
   },
   "eztv": {
     "title": "EZTV - TV Torrents Online Series Download | Official",
@@ -1167,8 +1168,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:12.975Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:51:59.374Z",
+    "issue": "连接超时"
   },
   "fitgirl-repacks": {
     "title": "FitGirl Repacks - The ONLY official site for FitGirl Repacks. Every single FG repack installer has a link inside, which leads here. Do not fall for fake and scam sites, which are using my name.",
@@ -1187,18 +1188,19 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:15.530Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:51:59.377Z",
+    "issue": "连接超时"
   },
   "skidrow-reloaded": {
     "title": "Skidrow & Reloaded Games – Download PC Games, Repacks, DLCs, Cracks, Updates, Cracked Games",
-    "description": "",
+    "description": "Download PC Games, Repacks, DLCs, Cracks, Updates, Cracked Games",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "WordPress site description",
     "sourceUrl": "https://www.skidrowreloaded.com/",
-    "fetchedAt": "2026-12-11T13:53:20.737Z",
-    "checkedAt": "2026-12-11T13:53:20.737Z",
-    "issue": ""
+    "fetchedAt": "2026-12-14T15:56:21.399Z",
+    "checkedAt": "2026-12-14T15:56:21.399Z",
+    "issue": "",
+    "descriptionSourceUrl": "https://www.skidrowreloaded.com/wp-json/"
   },
   "torrentgalaxy": {
     "title": "TorrentGalaxy | Browse Movies, TV, Music & More",
@@ -1227,8 +1229,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:23.238Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:51:59.868Z",
+    "issue": "连接超时"
   },
   "uindex": {
     "title": "UIndex – The Index of Everything You Need!",
@@ -1242,13 +1244,14 @@
   },
   "awesome-piracy": {
     "title": "Awesome Piracy",
-    "description": "",
+    "description": "A curated list of awesome warez and piracy links.",
     "titleSource": "title",
-    "descriptionSource": "",
+    "descriptionSource": "repository About",
     "sourceUrl": "https://shakil-shahadat.github.io/awesome-piracy/",
-    "fetchedAt": "2026-12-10T15:53:36.607Z",
-    "checkedAt": "2026-12-11T13:53:24.739Z",
-    "issue": "fetch failed"
+    "fetchedAt": "2026-12-14T15:51:20.212Z",
+    "checkedAt": "2026-12-14T15:51:20.212Z",
+    "issue": "",
+    "descriptionSourceUrl": "https://github.com/Shakil-Shahadat/awesome-piracy"
   },
   "everythingmoe": {
     "title": "EverythingMoe - Index of the best Anime/Manga sites",
@@ -1287,8 +1290,8 @@
     "descriptionSource": "",
     "sourceUrl": "",
     "fetchedAt": "",
-    "checkedAt": "2026-12-11T13:53:26.606Z",
-    "issue": "fetch failed"
+    "checkedAt": "2026-12-14T15:52:00.397Z",
+    "issue": "网络请求失败 (curl 35)"
   },
   "the-index": {
     "title": "The Index",

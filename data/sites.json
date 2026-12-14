@@ -1333,6 +1333,7 @@
     "slug": "bintv",
     "name": "BINTV",
     "url": "https://bintv.app",
+    "metadataUrl": "https://www.bintv.app/",
     "logo": "/logos/bintv.png",
     "preview": "/previews/bintv.webp",
     "categories": [

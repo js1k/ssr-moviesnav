@@ -83,7 +83,7 @@
   "next": "Next site",
   "preview": "Site preview",
   "logoAlt": "{name} logo",
-  "original": "Original homepage text",
+  "original": "Original text from the site",
   "missingBoth": "The homepage title and description are unavailable.",
   "missingTitle": "The homepage title is unavailable.",
   "missingDescription": "The homepage description is unavailable.",

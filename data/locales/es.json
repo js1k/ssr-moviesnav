@@ -83,7 +83,7 @@
   "next": "Sitio siguiente",
   "preview": "Vista previa del sitio",
   "logoAlt": "Logotipo de {name}",
-  "original": "Texto original de la página principal",
+  "original": "Texto original del sitio",
   "missingBoth": "El título y la descripción de la página principal no están disponibles.",
   "missingTitle": "El título de la página principal no está disponible.",
   "missingDescription": "La descripción de la página principal no está disponible.",
