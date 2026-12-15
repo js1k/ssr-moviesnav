@@ -3,11 +3,11 @@
   "homeTitle": "Free Movies Website Directory",
   "homeDescription": "Find a free movies website for tonight’s film. Compare domains, homepage screenshots and pop-up notes, or browse directories for TV, anime and live sports.",
   "homeGuide": {
-    "overview": "Browse {count} listings, from free movie streaming sites to TV, anime and live sports. Open a listing to check the domain and see what the homepage looks like.",
+    "overview": "Browse {count} sites for films, TV, anime and live sports. Open a listing to check the domain, sources and available viewing options.",
     "rankingsChecked": "Rankings checked",
     "aboutListings": "Sources and pop-up notes",
     "sourcesTitle": "Where do the listings and rankings come from?",
-    "sourcesText": "A number marked with # is the site's position in the {source} movie and TV rankings. The FMHY video directory adds sources for classic films and documentaries. A site listed in several categories counts once toward the total.",
+    "sourcesText": "The # beside a site is its position in the {source} film and TV rankings. Other listings come from film directories, archives and public recommendations. A site in several categories counts once.",
     "adsTitle": "What do the pop-up notes mean?",
     "adsText": "For {count} sites, the directory includes pop-up observations from BestFreeStreaming. Tests found sites with no pop-ups, sites where most could be blocked, and sites with ads that could redirect the page. Listings without notes have no recorded result. Check each site for video quality, sign-in requirements and availability in your region.",
     "title": "How to choose a free movies website",
@@ -15,7 +15,7 @@
     "collectionTitle": "Classic films, documentaries and concerts",
     "collectionText": "If you’re in the mood for an old movie, try the film archive at The Classic Movies. For a different evening, ARTE pairs documentaries about European culture with concert recordings.",
     "bookmarkTitle": "Choosing a site to bookmark",
-    "bookmarkText": "Once you find a free movies website you want to revisit, select the bookmark on its card. Open My bookmarks in the same browser to find the listing again, along with its domain and homepage screenshot."
+    "bookmarkText": "Select the bookmark on a site’s card. Open My bookmarks in the same browser to find its domain and viewing details again."
   },
   "skip": "Skip to content",
   "home": "Home",
@@ -108,5 +108,17 @@
   "fmhy": "Sites from FMHY",
   "fmhyDescription": "The Classic Movies is a free movies website for vintage cinema. FMHY also lists ARTE for documentaries and concerts, and Fawesome for films and TV series.",
   "moviesTitle": "Find a free movies website",
-  "fmhyTitle": "Free movie websites from FMHY"
+  "fmhyTitle": "Free movie websites from FMHY",
+  "exampleTitle": "Example title",
+  "access": {
+    "navigation": "Find where to watch a title. Viewing options depend on the linked provider.",
+    "listed": "The cited directory or recommendation lists this site as free. Check viewing conditions with the provider.",
+    "provider": "The site describes free viewing on its own pages.",
+    "source": "The cited source identifies free titles. Check individual titles for access.",
+    "collection": "The institution lists a selection of films that can be viewed free.",
+    "freeTier": "The service offers an ad-supported catalogue or a free section.",
+    "library": "Access is provided through participating libraries or educational institutions.",
+    "registration": "A free account gives access to selected programmes.",
+    "ads": "Free viewing includes ads."
+  }
 }

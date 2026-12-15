@@ -5,6 +5,7 @@ import snapshots from "@/data/metadata.json";
 import summarySources from "@/data/summary-sources.json";
 import brandNames from "@/data/brand-names.json";
 import { categories, domain } from "./categories";
+import { dictionaries } from "./dictionaries";
 import { interpolate, languages, type Language, type Locale } from "./i18n";
 import zh from "@/data/summaries/zh.json";
 import en from "@/data/summaries/en.json";
@@ -27,16 +28,19 @@ const brands: Record<string, Partial<Record<Locale, BrandName>>> = brandNames;
 const summaries: Record<Locale, Record<string, string>> = { zh, en, fr, ar, hi, id, ru, es, pt, fil };
 const reviewedDescriptions: Record<string, string> = summarySources;
 
-export const getSites = cache((locale: Locale) => entries.map((entry) => {
+export const getSites = cache((locale: Locale) => entries.map(({ access, accessNotes, ...entry }) => {
   const official = brands[entry.slug]?.[locale];
   const original = metadataBySite[entry.slug]?.description?.trim() || "";
   // Entries without a source description can have a summary based on the homepage or its saved preview.
   const summary = original === (reviewedDescriptions[entry.slug] || "") ? summaries[locale][entry.slug] : "";
+  const labels = dictionaries[locale].access;
+  const notes: Partial<Record<Locale, string>> | undefined = accessNotes;
+  const accessNote = notes?.[locale] || (access ? labels[access as keyof typeof labels] : undefined);
   return {
     ...entry, name: official?.name || entry.name, canonicalName: entry.name, brandSourceUrl: official?.sourceUrl,
-    logo: assetUrl(entry.logo), preview: assetUrl(entry.preview),
+    logo: entry.logo ? assetUrl(entry.logo) : undefined, preview: entry.preview ? assetUrl(entry.preview) : undefined,
     categories: categories.filter((c) => entry.categories.includes(c.slug)).map((c) => c.slug),
-    description: summary || original, untranslated: Boolean(original && !summary),
+    description: summary || accessNote || original, accessNote, untranslated: Boolean(original && !summary && !accessNote),
   };
 }));
 export type Site = ReturnType<typeof getSites>[number];

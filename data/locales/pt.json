@@ -3,11 +3,11 @@
   "homeTitle": "Diretório de sites gratuitos de filmes e streaming",
   "homeDescription": "Explore os sites de filmes, séries, anime, esportes e recursos listados pelo BestFreeStreaming e FMHY. Pesquise por nome ou categoria e veja as prévias e descrições originais.",
   "homeGuide": {
-    "overview": "Explore {count} sites por categoria, de filmes e séries a animes e esportes ao vivo. Abra a ficha para conferir o domínio e reconhecer a página inicial pela captura de tela.",
+    "overview": "Explore {count} sites de filmes, séries, animes e esportes ao vivo. Abra uma ficha para conferir o domínio, as fontes e as opções de acesso.",
     "rankingsChecked": "Ranking conferido em",
     "aboutListings": "Fontes e notas sobre pop-ups",
     "sourcesTitle": "De onde vêm os sites e as posições no ranking?",
-    "sourcesText": "O número com # indica a posição do site no ranking de filmes e séries do {source}. O diretório de vídeos do FMHY acrescenta, entre outros, sites de filmes clássicos e documentários. Um site que aparece em várias categorias conta uma única vez no total.",
+    "sourcesText": "O símbolo # indica a posição do site no ranking de cinema e TV do {source}. As outras fichas vêm de diretórios de cinema, arquivos e recomendações públicas. Um site em várias categorias é contado uma única vez.",
     "adsTitle": "O que significam as notas sobre pop-ups?",
     "adsText": "As fichas de {count} sites trazem as observações do BestFreeStreaming sobre pop-ups. Alguns sites não exibiram pop-ups. Em outros, foi possível bloquear a maioria. Houve também anúncios que podiam redirecionar a página. Quando a ficha não traz uma nota, o comportamento dos pop-ups é desconhecido. Confira em cada site a qualidade do vídeo, a exigência de cadastro e a disponibilidade na sua região.",
     "title": "Onde assistir a filmes e séries de graça?",
@@ -15,7 +15,7 @@
     "collectionTitle": "Clássicos do cinema, documentários e shows",
     "collectionText": "Se estiver a fim de ver um filme antigo, explore o acervo do The Classic Movies. Para variar, o canal ARTE reúne documentários sobre cultura europeia e gravações de shows.",
     "bookmarkTitle": "Como escolher um site para os favoritos",
-    "bookmarkText": "Abra a ficha do site para conferir o domínio e reconhecer a página inicial pela captura de tela. Algumas fichas também descrevem os pop-ups que apareceram nos testes do BestFreeStreaming. Clique no ícone de favorito no cartão para encontrar o site depois, neste mesmo navegador."
+    "bookmarkText": "Selecione o ícone de favorito no cartão do site. Abra os favoritos no mesmo navegador para encontrar o domínio e as opções de acesso novamente."
   },
   "skip": "Ir para o conteúdo",
   "home": "Início",
@@ -108,5 +108,17 @@
   "fmhy": "Sites do FMHY",
   "fmhyDescription": "Sites gratuitos do diretório de vídeo FMHY para filmes, séries, anime, documentários e clássicos do cinema mudo.",
   "moviesTitle": "Sites para assistir a filmes grátis",
-  "fmhyTitle": "Sites de filmes grátis do diretório FMHY"
+  "fmhyTitle": "Sites de filmes grátis do diretório FMHY",
+  "exampleTitle": "Exemplo do catálogo",
+  "access": {
+    "navigation": "Descubra onde assistir a um título. As condições dependem do serviço indicado.",
+    "listed": "A fonte citada inclui este site entre as opções gratuitas. Confira as condições com o serviço.",
+    "provider": "O site informa que oferece conteúdo para assistir gratuitamente.",
+    "source": "A fonte indica títulos gratuitos. Confira o acesso na página de cada título.",
+    "collection": "A instituição oferece uma seleção de filmes para assistir gratuitamente.",
+    "freeTier": "O serviço oferece um catálogo gratuito com anúncios ou uma seção gratuita.",
+    "library": "O acesso é oferecido por bibliotecas ou instituições de ensino participantes.",
+    "registration": "Uma conta gratuita dá acesso a programas selecionados.",
+    "ads": "A exibição gratuita inclui anúncios."
+  }
 }

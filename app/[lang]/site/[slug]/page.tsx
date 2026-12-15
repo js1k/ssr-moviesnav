@@ -43,19 +43,20 @@ export default async function SiteDetail({ params }: Props) {
   const dateFormat = new Intl.DateTimeFormat(languages[locale].tag, { dateStyle: "long", timeZone: "Asia/Shanghai" });
   return <><Breadcrumb here={site.name} path={path} parent={{ name: t.names[parent], href: "/category/" + parent, title: categoryTitle(t, parent) }}/>
     <article className="detail">
-      <div className="detail-columns">
+      <div className={site.preview ? "detail-columns" : undefined}>
         <div>
           <div className="detail-top"><Logo site={site} size={64}/><div><span className="domain" dir="ltr">{domain(site.url)}</span><h1><bdi>{site.name}</bdi></h1></div></div>
           <div className="tags">{site.rank && <span className="rank-tag">{t.rank} <bdi>#{site.rank.toLocaleString(locale)}</bdi></span>}
             {site.archived && <span className="archive-tag">{t.archived}</span>}
             {site.categories.map((slug) => <Link key={slug} href={localPath(locale, "/category/" + slug)} title={categoryTitle(t, slug)}>{t.names[slug]}</Link>)}</div>
           {site.description && site.description !== meta?.description && <p className="intro-copy">{site.description}</p>}
+          {site.accessNote && site.accessNote !== site.description && <p>{site.accessNote}</p>}
           <div className="detail-actions"><a className="primary" href={site.url} target="_blank" rel="noopener noreferrer" title={interpolate(t.newWindow, { name: site.name })}>{t.visit}<Icon name="external" size={16}/></a><SaveButton label id={site.slug} name={site.name}/></div>
           {note && <p className="ad-note">{note}</p>}
         </div>
-        <figure className="detail-preview"><a href={site.preview} target="_blank" rel="noopener noreferrer" title={openPreview}>
+        {site.preview && <figure className="detail-preview"><a href={site.preview} target="_blank" rel="noopener noreferrer" title={openPreview}>
           <img src={site.preview} width={600} height={500} alt={preview} title={openPreview}/></a>
-          <figcaption>{t.preview} · <a href={site.previewSourceUrl || referenceUrl} target="_blank" rel="noopener noreferrer" title={t.source + " · " + previewSource}>{previewSource}</a></figcaption></figure>
+          <figcaption>{t.preview} · <a href={site.previewSourceUrl || referenceUrl} target="_blank" rel="noopener noreferrer" title={t.source + " · " + previewSource}>{previewSource}</a></figcaption></figure>}
       </div>
       <section className="original"><h2>{t.original}</h2>
         {meta?.title && <h3 lang="" dir="auto">{meta.title}</h3>}
@@ -65,6 +66,7 @@ export default async function SiteDetail({ params }: Props) {
         </p>}
         <div className="source">
           {site.listing && <a href={site.listing.url} target="_blank" rel="noopener noreferrer" title={interpolate(t.newWindow, { name: site.listing.name })}>{t.listedIn} · {site.listing.name}<Icon name="external" size={12}/></a>}
+          {site.example && <a href={site.example.url} target="_blank" rel="noopener noreferrer">{t.exampleTitle} · <bdi>{site.example.name}</bdi><Icon name="external" size={12}/></a>}
           <a href={meta?.descriptionSourceUrl || meta?.sourceUrl || site.url} target="_blank" rel="noopener noreferrer" title={t.source + " · " + site.name}><Icon name="link" size={14}/>{t.source}<Icon name="external" size={12}/></a>
           {site.brandSourceUrl && <a href={site.brandSourceUrl} target="_blank" rel="noopener noreferrer" title={t.brandSource + " · " + site.name}>{t.brandSource}<Icon name="external" size={12}/></a>}
           {stamp && <span>{meta?.fetchedAt ? t.captured : t.attempted} <time dateTime={stamp}>{dateFormat.format(new Date(stamp))}</time></span>}
@@ -81,7 +83,7 @@ export default async function SiteDetail({ params }: Props) {
     </section>}
     <JsonLd data={{
       ...pageSchema(locale, path, title, description), "@type": "WebPage", dateModified: meta?.fetchedAt || undefined,
-      mainEntity: { "@type": "WebSite", name: site.name, url: site.url, image: absolute(site.preview) },
+      mainEntity: { "@type": "WebSite", name: site.name, url: site.url, image: site.preview ? absolute(site.preview) : undefined },
     }}/>
   </>;
 }

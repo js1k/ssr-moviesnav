@@ -2,7 +2,7 @@
 
 使用 Next.js App Router 和 TypeScript 构建的多语言流媒体导航站。首页、分类页和站点详情页按请求进行服务端渲染。Logo、站点截图与字体随项目提供。
 
-2026 年 12 月 11 日核对 BestFreeStreaming 的影视榜和六个分类页，共 132 个独立站点。另从 FMHY 影视目录收录 8 个免费站点，合计 140 个当前条目。首页的「补充收录」入口可单独浏览这 8 站。跨分类站点共用详情页。历史区另保留 MoviePal 和 Movi47 两个条目。
+截至 2026 年 12 月 15 日，目录收录 779 个当前站点，历史区另保留 MoviePal 和 Movi47。原目录包含 BestFreeStreaming 的 132 个站点和 FMHY 精选的 8 个站点。本次根据公开网页、影视目录和社交平台的来源新增 639 个域名，其中 53 个为影视导航。跨分类条目共用详情页。
 
 ## 本地运行
 
@@ -52,5 +52,7 @@ npm run build
 主目录的站点、分类、影视榜排名、广告体验记录、favicon 和截图来自 [BestFreeStreaming](https://www.bestfreestreaming.org/)。
 
 补充站点来自 [FMHY 影视目录](https://fmhy.net/video)。每个补充条目的 `listing` 记录原收录栏目，`previewSourceUrl` 记录截图所在的官网页面。Logo 和首页截图取自各站官网。各站首页的原始标题、描述和采集时间保存在本地快照。
+
+12 月 15 日新增条目的 `listing` 保存发现来源，`access` 与可选的 `accessNotes` 记录免费依据和观看条件，`example` 链接到抽查过的具体片目。可取得的站点图标随项目提供，缺图标时卡片使用站名首字。原有的 8 个 FMHY 精选条目使用 `collection` 标记。
 
 DM Sans 使用 SIL Open Font License，许可证随 @fontsource-variable/dm-sans 包提供。

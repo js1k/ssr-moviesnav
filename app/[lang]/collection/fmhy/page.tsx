@@ -15,7 +15,7 @@ export async function generateMetadata() {
 }
 export default async function FmhyCollection() {
   const { locale, t } = await getLanguage();
-  const items = getSites(locale).filter((site) => !site.archived && site.listing?.name === "FMHY");
+  const items = getSites(locale).filter((site) => !site.archived && site.collection === "fmhy");
   return <>
     <Breadcrumb here={t.fmhy} path={path}/>
     <div className="page-intro"><h1>{t.fmhyTitle}</h1><p>{t.fmhyDescription}</p>

@@ -3,11 +3,11 @@
   "homeTitle": "Annuaire de sites de films et de streaming gratuits",
   "homeDescription": "Parcourez les sites de cinéma, séries, anime, sport et ressources recensés par BestFreeStreaming et FMHY. Recherchez par nom ou catégorie et consultez les aperçus et les descriptions d’origine.",
   "homeGuide": {
-    "overview": "Parcourez {count} sites classés par thème, du cinéma au sport en direct en passant par les séries et les anime. Ouvrez une fiche pour vérifier le nom de domaine et reconnaître la page d’accueil grâce à sa capture d’écran.",
+    "overview": "Parcourez {count} sites de cinéma, de séries, d’anime et de sport en direct. Ouvrez une fiche pour consulter le domaine, les sources et les conditions d’accès.",
     "rankingsChecked": "Classement vérifié le",
     "aboutListings": "Sources et publicités surgissantes",
     "sourcesTitle": "D’où viennent les sites et leur classement ?",
-    "sourcesText": "Le numéro précédé de # indique la place du site dans le classement films et séries de {source}. L’annuaire vidéo de FMHY apporte notamment des sites de cinéma classique et de documentaires. Un site présent dans plusieurs rubriques compte une seule fois dans le total.",
+    "sourcesText": "Le signe # indique la place du site au classement cinéma et télévision de {source}. Les autres fiches proviennent d’annuaires, d’archives et de recommandations publiques. Chaque site compte une fois, même s’il figure dans plusieurs catégories.",
     "adsTitle": "Comment lire les notes sur les fenêtres publicitaires ?",
     "adsText": "Les fiches de {count} sites reprennent les observations de BestFreeStreaming. Lors des tests, certains sites n’ont affiché aucune fenêtre publicitaire. Sur d’autres, la plupart pouvaient être bloquées. Certaines publicités pouvaient rediriger la page. En l’absence de note, ce comportement reste inconnu. Vérifiez sur le site la qualité vidéo, les conditions d’inscription et la disponibilité dans votre région.",
     "title": "Où regarder des films et des séries gratuitement ?",
@@ -15,7 +15,7 @@
     "collectionTitle": "Classiques du cinéma, documentaires et concerts",
     "collectionText": "Envie de revoir un vieux film ? Explorez les archives de The Classic Movies. Pour changer de registre, ARTE propose des documentaires sur la culture européenne et des captations de concerts.",
     "bookmarkTitle": "Choisir un site à garder en favori",
-    "bookmarkText": "Sur chaque fiche, le nom de domaine et la capture d’écran vous aident à reconnaître la page d’accueil. Certaines fiches signalent aussi les fenêtres publicitaires observées par BestFreeStreaming lors de ses essais. Cliquez sur l’icône de signet pour retrouver le site dans les favoris de ce navigateur."
+    "bookmarkText": "Sélectionnez le signet sur la fiche du site. Ouvrez vos favoris dans le même navigateur pour retrouver son domaine et ses conditions d’accès."
   },
   "skip": "Aller au contenu",
   "home": "Accueil",
@@ -108,5 +108,17 @@
   "fmhy": "Sites recensés par FMHY",
   "fmhyDescription": "Des sites gratuits issus de l’annuaire vidéo FMHY pour les films, les séries, les anime, les documentaires et les débuts du cinéma muet.",
   "moviesTitle": "Trouver un site de films gratuits",
-  "fmhyTitle": "Les sites de films gratuits du répertoire FMHY"
+  "fmhyTitle": "Les sites de films gratuits du répertoire FMHY",
+  "exampleTitle": "Exemple de titre",
+  "access": {
+    "navigation": "Trouvez où regarder un titre. Les conditions dépendent du service indiqué.",
+    "listed": "La source citée répertorie ce site comme gratuit. Vérifiez les conditions auprès du service.",
+    "provider": "Le site indique que des titres sont accessibles gratuitement.",
+    "source": "La source indique des titres gratuits. Consultez la fiche de chaque titre.",
+    "collection": "L’institution propose une sélection de films à voir gratuitement.",
+    "freeTier": "Le service propose un catalogue gratuit avec publicité ou une rubrique gratuite.",
+    "library": "L’accès passe par une bibliothèque ou un établissement d’enseignement partenaire.",
+    "registration": "Un compte gratuit donne accès à certains programmes.",
+    "ads": "Le visionnage gratuit comprend de la publicité."
+  }
 }

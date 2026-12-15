@@ -3,11 +3,11 @@
   "homeTitle": "Directorio de sitios gratuitos de cine y streaming",
   "homeDescription": "Explora los sitios de cine, series, anime, deportes y recursos que recoge BestFreeStreaming y FMHY. Busca por nombre o categoría y consulta capturas y descripciones originales.",
   "homeGuide": {
-    "overview": "Explora {count} sitios por categoría, desde cine y series hasta anime y deportes en directo. Abre una ficha para comprobar el dominio y reconocer la portada en la captura de pantalla.",
+    "overview": "Explora {count} sitios de cine, series, anime y deportes en directo. Abre una ficha para consultar el dominio, las fuentes y las opciones de acceso.",
     "rankingsChecked": "Fecha de revisión del ranking",
     "aboutListings": "Fuentes y anuncios emergentes",
     "sourcesTitle": "¿De dónde salen los sitios y sus posiciones?",
-    "sourcesText": "El número precedido de # indica el puesto del sitio en el ranking de cine y series de {source}. El directorio de vídeo de FMHY aporta, entre otros, sitios de cine clásico y documentales. Un sitio que aparece en varias categorías cuenta una sola vez en el total.",
+    "sourcesText": "El símbolo # indica la posición del sitio en la clasificación de cine y televisión de {source}. Otras fichas proceden de directorios de cine, archivos y recomendaciones públicas. Cada sitio se cuenta una vez, aunque figure en varias categorías.",
     "adsTitle": "¿Qué indican las notas sobre anuncios emergentes?",
     "adsText": "Las fichas de {count} sitios recogen lo que observó BestFreeStreaming en sus pruebas. En algunos sitios no aparecieron anuncios emergentes, en otros se podía bloquear la mayoría y en algunos podían redirigirte a otra página. Si la ficha carece de nota, se desconoce cómo se comportan los anuncios. Consulta en cada sitio la calidad de vídeo, los requisitos de registro y la disponibilidad en tu región.",
     "title": "¿Dónde ver películas y series gratis?",
@@ -15,7 +15,7 @@
     "collectionTitle": "Cine clásico, documentales y conciertos",
     "collectionText": "Si te apetece una película de otra época, explora el archivo de The Classic Movies. Si prefieres un concierto o un documental sobre cultura europea, echa un vistazo a la programación de ARTE.",
     "bookmarkTitle": "Cómo elegir un sitio para tus favoritos",
-    "bookmarkText": "Abre la ficha de un sitio para consultar el dominio y reconocer su portada en la captura de pantalla. Algunas fichas también indican si aparecieron ventanas emergentes durante las pruebas de BestFreeStreaming. Pulsa el icono de marcador en la tarjeta para volver al sitio desde este navegador."
+    "bookmarkText": "Pulsa el marcador de la tarjeta. Abre tus marcadores en el mismo navegador para volver a encontrar el dominio y las opciones de acceso."
   },
   "skip": "Saltar al contenido",
   "home": "Inicio",
@@ -108,5 +108,17 @@
   "fmhy": "Sitios de FMHY",
   "fmhyDescription": "Sitios gratuitos del directorio de vídeo FMHY para ver películas, series, anime, documentales y clásicos del cine mudo.",
   "moviesTitle": "Sitios para ver películas gratis",
-  "fmhyTitle": "Sitios de cine gratis del directorio FMHY"
+  "fmhyTitle": "Sitios de cine gratis del directorio FMHY",
+  "exampleTitle": "Ejemplo del catálogo",
+  "access": {
+    "navigation": "Busca dónde ver una película o serie. Las condiciones dependen del servicio enlazado.",
+    "listed": "La fuente citada incluye este sitio entre las opciones gratuitas. Consulta las condiciones en el servicio.",
+    "provider": "El sitio indica que ofrece contenido de acceso gratuito.",
+    "source": "La fuente identifica títulos gratuitos. Consulta las condiciones de cada título.",
+    "collection": "La institución ofrece una selección de películas para ver gratis.",
+    "freeTier": "El servicio ofrece un catálogo gratuito con anuncios o una sección gratuita.",
+    "library": "Se accede a través de bibliotecas o instituciones educativas participantes.",
+    "registration": "Una cuenta gratuita da acceso a determinados programas.",
+    "ads": "La reproducción gratuita incluye anuncios."
+  }
 }

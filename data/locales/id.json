@@ -3,11 +3,11 @@
   "homeTitle": "Direktori situs film dan streaming gratis",
   "homeDescription": "Jelajahi situs film, serial, anime, olahraga, dan sumber daya yang terdaftar di BestFreeStreaming dan FMHY. Cari menurut nama atau kategori, lalu lihat pratinjau dan deskripsi aslinya.",
   "homeGuide": {
-    "overview": "Telusuri {count} situs berdasarkan kategori, dari film dan serial hingga anime dan siaran olahraga langsung. Buka detail situs untuk memeriksa domain dan mengenali halaman depannya dari tangkapan layar.",
+    "overview": "Telusuri {count} situs untuk film, serial, anime, dan olahraga langsung. Buka detail situs untuk melihat domain, sumber, dan pilihan menonton.",
     "rankingsChecked": "Tanggal pemeriksaan peringkat",
     "aboutListings": "Sumber situs dan catatan pop-up",
     "sourcesTitle": "Dari mana daftar situs dan peringkatnya berasal?",
-    "sourcesText": "Angka bertanda # menunjukkan posisi situs dalam daftar film dan TV {source}. Direktori video FMHY melengkapi daftar ini dengan situs film klasik dan dokumenter. Situs yang masuk ke beberapa kategori hanya dihitung sekali dalam jumlah keseluruhan.",
+    "sourcesText": "Tanda # menunjukkan peringkat situs dalam daftar film dan TV {source}. Entri lain berasal dari direktori film, arsip, dan rekomendasi publik. Situs dalam beberapa kategori tetap dihitung satu kali.",
     "adsTitle": "Apa arti catatan tentang pop-up?",
     "adsText": "Ada {count} situs dengan catatan pop-up dari pengujian BestFreeStreaming. Di beberapa situs tidak muncul pop-up, di situs lain sebagian besar pop-up dapat diblokir, dan ada iklan yang dapat mengalihkan halaman. Jika tidak ada catatan, perilaku pop-up di situs itu belum diketahui. Periksa kualitas video, persyaratan akun, dan ketersediaan di wilayah Anda pada situs terkait.",
     "title": "Di mana bisa menonton film dan serial gratis?",
@@ -15,7 +15,7 @@
     "collectionTitle": "Film klasik, dokumenter, dan konser",
     "collectionText": "Kalau sedang ingin menonton film lawas, coba telusuri arsip The Classic Movies. Untuk suasana lain, ARTE menawarkan dokumenter tentang budaya Eropa dan rekaman konser.",
     "bookmarkTitle": "Memilih situs untuk disimpan",
-    "bookmarkText": "Buka detail situs untuk melihat nama domain dan mengenali halaman depannya dari tangkapan layar. Beberapa entri juga mencatat pop-up yang muncul saat BestFreeStreaming menguji situs tersebut. Pilih ikon markah pada kartu situs agar mudah menemukannya lagi di peramban yang sama."
+    "bookmarkText": "Pilih ikon markah pada kartu situs. Buka markah di peramban yang sama untuk menemukan kembali domain dan pilihan menontonnya."
   },
   "skip": "Langsung ke konten",
   "home": "Beranda",
@@ -108,5 +108,17 @@
   "fmhy": "Situs dari FMHY",
   "fmhyDescription": "Situs gratis dari direktori video FMHY untuk film, serial TV, anime, dokumenter, dan film bisu awal.",
   "moviesTitle": "Cari situs film gratis",
-  "fmhyTitle": "Situs film gratis dari direktori FMHY"
+  "fmhyTitle": "Situs film gratis dari direktori FMHY",
+  "exampleTitle": "Contoh judul",
+  "access": {
+    "navigation": "Temukan tempat menonton sebuah judul. Ketentuan menonton mengikuti layanan yang ditautkan.",
+    "listed": "Sumber yang dikutip mencantumkan situs ini sebagai layanan gratis. Periksa ketentuan menonton pada penyedia.",
+    "provider": "Menurut situsnya, konten dapat ditonton secara gratis.",
+    "source": "Sumber mencantumkan judul gratis. Periksa ketentuan pada halaman setiap judul.",
+    "collection": "Lembaga ini menyediakan pilihan film yang dapat ditonton secara gratis.",
+    "freeTier": "Layanan ini memiliki katalog gratis dengan iklan atau bagian khusus konten gratis.",
+    "library": "Akses tersedia melalui perpustakaan atau lembaga pendidikan yang berpartisipasi.",
+    "registration": "Akun gratis memberikan akses ke program tertentu.",
+    "ads": "Tayangan gratis disertai iklan."
+  }
 }

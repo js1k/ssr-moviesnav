@@ -3,11 +3,11 @@
   "homeTitle": "免费电影网站导航 · Free Movies Website Directory",
   "homeDescription": "在 FlickAtlas 观影地图查找免费电影网站，比较站点域名、首页截图和弹窗记录，挑选今晚看片的入口。还可以按分类浏览剧集、动漫、体育直播和影视资源索引。",
   "homeGuide": {
-    "overview": "目录共收录 {count} 个站点，涵盖免费电影网站、剧集、动漫和体育直播。点开站名，可以核对域名和首页截图。",
+    "overview": "目录收录了 {count} 个站点，涵盖电影、剧集、动漫和体育直播。点开站名，可以核对域名、收录来源和已知观看条件。",
     "rankingsChecked": "榜单核对日期",
     "aboutListings": "收录来源与弹窗说明",
     "sourcesTitle": "站点从哪里来？榜单如何排序？",
-    "sourcesText": "站名旁带 # 的数字是该站在 {source} 影视榜上的名次。FMHY 影视目录补充了经典电影、纪录片等站点。跨分类收录的网站在总数中只计一次。",
+    "sourcesText": "站名旁的 # 表示该站在 {source} 影视榜上的名次。其他条目来自影视导航、资料馆和公开推荐。跨分类的站点只计一次。",
     "adsTitle": "怎么看站点的弹窗记录？",
     "adsText": "当前有 {count} 个站点附有 BestFreeStreaming 的弹窗记录。记录分为三档，从测试时未见弹窗，到多数弹窗可拦截，再到弹窗可能使页面跳转。缺少记录的站点，弹窗情况未知。画质、注册要求和可播放地区请在各站确认。",
     "title": "如何挑选适合自己的免费电影网站？",
@@ -15,7 +15,7 @@
     "collectionTitle": "经典电影、纪录片和音乐会",
     "collectionText": "想补一部老片，可以从 The Classic Movies 的片库逛起。喜欢欧洲文化的话，ARTE 的节目里既有纪录片，也有音乐会实况。",
     "bookmarkTitle": "挑一个值得收藏的网站",
-    "bookmarkText": "点开站名，可以对照域名和首页截图认出熟悉的网站。部分站点还附有 BestFreeStreaming 测试时的弹窗记录。点一下卡片上的书签，下次用同一个浏览器就能在收藏夹里找到它。"
+    "bookmarkText": "点一下站点卡片上的书签，下次用同一个浏览器打开收藏夹，就能找到它的域名和观看入口。"
   },
   "skip": "跳至内容",
   "home": "首页",
@@ -108,5 +108,17 @@
   "fmhy": "FMHY 补充收录",
   "fmhyDescription": "从 FMHY 影视目录中挑选免费电影网站。想看老片可以逛 The Classic Movies，纪录片和音乐会可以去 ARTE，电影和剧集则可在 Fawesome 一起找。",
   "moviesTitle": "查找免费电影网站",
-  "fmhyTitle": "FMHY 收录的免费电影网站"
+  "fmhyTitle": "FMHY 收录的免费电影网站",
+  "exampleTitle": "片目示例",
+  "access": {
+    "navigation": "按片名或站点查找观看入口，具体观看条件以链接指向的平台为准。",
+    "listed": "收录来源将这个站点列为免费，具体观看条件待核实。",
+    "provider": "站点页面说明可免费观看影视内容。",
+    "source": "来源列有免费片目，具体观看条件可在片目页核对。",
+    "collection": "机构公开了可免费观看的影片选集。",
+    "freeTier": "平台设有含广告的免费片库或免费专区。",
+    "library": "可通过参与合作的图书馆或教育机构获得观看权限。",
+    "registration": "注册免费账号可看部分节目。",
+    "ads": "可免费观看，播放时含广告。"
+  }
 }
