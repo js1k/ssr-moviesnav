@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata() {
   const language = await getLanguage();
-  return pageMeta(language, language.t.savedTitle, language.t.savedDescription, "/saved", false);
+  return pageMeta(language, language.t.savedTitle, language.t.savedDescription, "/saved", { index: false });
 }
 export default async function Saved() {
   const { locale, t } = await getLanguage();

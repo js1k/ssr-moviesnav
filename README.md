@@ -2,7 +2,7 @@
 
 使用 Next.js App Router 和 TypeScript 构建的多语言流媒体导航站。首页、分类页和站点详情页按请求进行服务端渲染。Logo、站点截图与字体随项目提供。
 
-截至 2026 年 12 月 15 日，目录收录 779 个当前站点，历史区另保留 MoviePal 和 Movi47。原目录包含 BestFreeStreaming 的 132 个站点和 FMHY 精选的 8 个站点。本次根据公开网页、影视目录和社交平台的来源新增 639 个域名，其中 53 个为影视导航。跨分类条目共用详情页。
+2026 年 12 月 16 日复核了原目录的 781 条记录，保留 28 个提供免费电影、剧集或动画正片入口的站点。每条记录都提供核对过的作品链接和核验方式。跨分类条目共用详情页。
 
 ## 本地运行
 
@@ -30,29 +30,26 @@ Vercel 的 Production 和 Preview 使用 `npm run build:vercel`。在项目环�
 
 Cloudflare Worker 的源码和路由在 `cloudflare/`。需要更新 Worker 时，在已授权的 Cloudflare 环境执行 `npx wrangler deploy --config cloudflare/wrangler.jsonc`。本地开发和普通 `npm run build` 可直接使用本地资源。
 
-## 更新站点介绍
+## 站点收录与元信息
 
-`data/sites.json` 维护站点通用名称、入口网址、分类、本地 Logo、预览图、影视榜排名与历史状态。品牌名优先采用官网在对应语言页面明确使用的写法。将核实的名称和页面地址按站点 slug 和语言记入 `data/brand-names.json`，搜索支持通用名和已核实的别名。缺少本地品牌名时沿用通用名。例如 FLIXER 的法语和阿拉伯语页面使用同一拼写。[法语官网](https://flixer.gd/fr) · [阿拉伯语官网](https://flixer.gd/ar)
+在 `data/sites.json` 维护站名、公开入口和分类。收录前应核对一部具体电影或一集节目，将片名、观影页、核对时间和证据类型写入 `example`。四种类型对应实际观察到起播（`played`）、核对完整媒体文件或播放清单（`media`）、核对正片的嵌入播放器和发布者（`embed`）、发行方列明免费正片及观看入口（`provider`）。部分服务有广告、注册或地区条件，可写入 `accessNotes`。
 
-界面文案位于 `data/locales/`。目录卡片、榜单预览和详情页使用 `data/summaries/` 中对应语言的编辑摘要，英文摘要在 `en.json`。详情页的搜索描述、社交分享描述和结构化数据共用该语言的简介。缺少原站描述时，可依据已核对的首页、收录信息或保存的首页截图撰写摘要。详情页另行展示 `data/metadata.json` 中的原始标题、原文、来源链接和采集时间。
+`data/metadata.json` 保存入口网页的标题、真实 `<meta name="description">`、来源 URL 和采集时间。目录卡片、详情页、HTML、Open Graph、Twitter 与 WebPage JSON-LD 共用这段原文，所有语言均保留原文。来源标签为空或缺失时，页面省略对应描述。界面文案在 `data/locales/`，核实的品牌译名及其来源在 `data/brand-names.json`。
 
-`data/summary-sources.json` 保存撰写摘要时采用的原站描述，按站点 slug 对应。原站首次提供描述或原文有改动时，卡片先显示新原文，详情页的搜索描述暂用对应语言的收录信息。核对并更新各语言摘要后，将新原文同步到该文件。仅依据站点预览等资料撰写、尚无原站描述的条目可省略此字段。
+详情配图来自已核片目或站点入口的 Open Graph 或 Twitter 图片标签，连同页面、标签、图片地址和实际尺寸保存。本站在构建时发布已解码并转换为 WebP 的原站配图。缺少原站配图时可以显示有来源的站点截图。
 
 ```sh
 npm run refresh:metadata
+node --test scripts/metadata.test.mjs
 npm run build
 ```
 
-抓取器一次最多访问五个站点，优先请求英文首页，依次读取 meta description、Open Graph 与 Twitter 描述。缺少这些字段时，抓取器可读取 `data/sites.json` 中 `descriptionSelector` 指定的站点介绍段落，或首页链接的同源 Web App Manifest 描述。已核对的迁移后首页可记入 `metadataUrl`。超时、错误响应、验证页面或字段减少时保留上次有效数据。更新生产站点时，重新构建并重启服务。访问导航页面时无需等待第三方站点。
+更新命令并发访问最多五个站点。原站成功返回有效 HTML 后，同步页面现有的描述标签；遇到超时、验证页或未经核对的跨站跳转时，记录错误，保留同一入口已取得的快照。提交更新后的数据和图片并部署，页面请求直接读取本地快照。
 
-收藏保存在当前浏览器的 localStorage 中。媒体目录与可播放地区由各提供方维护。
+收藏保存在当前浏览器的 localStorage 中。片库与地区可用性由各服务维护。
 
-## 数据与素材来源
+## 发现来源与素材
 
-主目录的站点、分类、影视榜排名、广告体验记录、favicon 和截图来自 [BestFreeStreaming](https://www.bestfreestreaming.org/)。
-
-补充站点来自 [FMHY 影视目录](https://fmhy.net/video)。每个补充条目的 `listing` 记录原收录栏目，`previewSourceUrl` 记录截图所在的官网页面。Logo 和首页截图取自各站官网。各站首页的原始标题、描述和采集时间保存在本地快照。
-
-12 月 15 日新增条目的 `listing` 保存发现来源，`access` 与可选的 `accessNotes` 记录免费依据和观看条件，`example` 链接到抽查过的具体片目。可取得的站点图标随项目提供，缺图标时卡片使用站名首字。原有的 8 个 FMHY 精选条目使用 `collection` 标记。
+各条目的 `listing` 记录发现来源，包括 BestFreeStreaming、FMHY 及其他公开目录。示例作品链接与发现来源分别记录。历史目录提供的标志与站点截图保留来源归属，原站元信息配图可通过图注追溯至发布网页。
 
 DM Sans 使用 SIL Open Font License，许可证随 @fontsource-variable/dm-sans 包提供。

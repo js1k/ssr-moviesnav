@@ -1,19 +1,19 @@
 {
   "brand": "FlickAtlas",
   "homeTitle": "Directorio de sitios gratuitos de cine y streaming",
-  "homeDescription": "Explora los sitios de cine, series, anime, deportes y recursos que recoge BestFreeStreaming y FMHY. Busca por nombre o categoría y consulta capturas y descripciones originales.",
+  "homeDescription": "Encuentra películas y episodios para ver gratis en línea. Consulta la descripción original, el enlace a un título y sus condiciones de acceso.",
   "homeGuide": {
-    "overview": "Explora {count} sitios de cine, series, anime y deportes en directo. Abre una ficha para consultar el dominio, las fuentes y las opciones de acceso.",
+    "overview": "Explora {count} sitios para ver cine, series y animación gratis. Cada ficha enlaza a una película o un episodio.",
     "rankingsChecked": "Fecha de revisión del ranking",
-    "aboutListings": "Fuentes y anuncios emergentes",
-    "sourcesTitle": "¿De dónde salen los sitios y sus posiciones?",
-    "sourcesText": "El símbolo # indica la posición del sitio en la clasificación de cine y televisión de {source}. Otras fichas proceden de directorios de cine, archivos y recomendaciones públicas. Cada sitio se cuenta una vez, aunque figure en varias categorías.",
+    "aboutListings": "Criterios de selección",
+    "sourcesTitle": "¿Cómo se comprueba el acceso gratuito?",
+    "sourcesText": "Cada ficha enlaza a una película o un episodio e indica si se observó la reproducción, se comprobó el archivo o el reproductor integrado, o si el proveedor ofrece acceso gratuito.",
     "adsTitle": "¿Qué indican las notas sobre anuncios emergentes?",
     "adsText": "Las fichas de {count} sitios recogen lo que observó BestFreeStreaming en sus pruebas. En algunos sitios no aparecieron anuncios emergentes, en otros se podía bloquear la mayoría y en algunos podían redirigirte a otra página. Si la ficha carece de nota, se desconoce cómo se comportan los anuncios. Consulta en cada sitio la calidad de vídeo, los requisitos de registro y la disponibilidad en tu región.",
     "title": "¿Dónde ver películas y series gratis?",
-    "intro": "FlickAtlas agrupa los sitios según lo que te apetezca ver, desde películas y series hasta anime y deportes en directo. Para volver al sitio donde viste el último capítulo, busca su nombre o la parte del dominio que recuerdes.",
-    "collectionTitle": "Cine clásico, documentales y conciertos",
-    "collectionText": "Si te apetece una película de otra época, explora el archivo de The Classic Movies. Si prefieres un concierto o un documental sobre cultura europea, echa un vistazo a la programación de ARTE.",
+    "intro": "FlickAtlas agrupa los sitios según lo que te apetezca ver, desde películas y series hasta anime. Para volver al sitio donde viste el último capítulo, busca su nombre o la parte del dominio que recuerdes.",
+    "collectionTitle": "Cine gratis en la selección de FMHY",
+    "collectionText": "Abre una ficha de la selección y sigue el enlace a una película o un episodio.",
     "bookmarkTitle": "Cómo elegir un sitio para tus favoritos",
     "bookmarkText": "Pulsa el marcador de la tarjeta. Abre tus marcadores en el mismo navegador para volver a encontrar el dominio y las opciones de acceso."
   },
@@ -55,18 +55,12 @@
   "names": {
     "movies": "Películas",
     "series": "Series",
-    "anime": "Anime",
-    "sports": "Deportes",
-    "torrent": "Torrents",
-    "indexes": "Índices de recursos"
+    "anime": "Anime"
   },
   "descriptions": {
     "movies": "Compara sitios para ver películas gratis, desde archivos de cine clásico hasta plataformas que también ofrecen series. En cada ficha puedes consultar el dominio y una captura de la portada.",
     "series": "Encuentra sitios para ver programas y series de televisión.",
-    "anime": "Encuentra sitios de anime con series subtituladas y dobladas.",
-    "sports": "Explora sitios de retransmisiones en directo y programas deportivos.",
-    "torrent": "Explora buscadores y sitios de publicación de torrents.",
-    "indexes": "Encuentra directorios temáticos, índices de sitios y guías de recursos."
+    "anime": "Encuentra sitios de anime con series subtituladas y dobladas."
   },
   "categorySites": "Sitios de esta categoría",
   "siteIntro": "{listing} incluye {name} en las categorías de {categories}. Su dominio es {domain}.",
@@ -106,19 +100,15 @@
   "categoryHeading": "Directorio de sitios · {category}",
   "listedIn": "Directorio de origen",
   "fmhy": "Sitios de FMHY",
-  "fmhyDescription": "Sitios gratuitos del directorio de vídeo FMHY para ver películas, series, anime, documentales y clásicos del cine mudo.",
+  "fmhyDescription": "Abre una ficha de la selección y sigue el enlace a una película o un episodio.",
   "moviesTitle": "Sitios para ver películas gratis",
   "fmhyTitle": "Sitios de cine gratis del directorio FMHY",
   "exampleTitle": "Ejemplo del catálogo",
-  "access": {
-    "navigation": "Busca dónde ver una película o serie. Las condiciones dependen del servicio enlazado.",
-    "listed": "La fuente citada incluye este sitio entre las opciones gratuitas. Consulta las condiciones en el servicio.",
-    "provider": "El sitio indica que ofrece contenido de acceso gratuito.",
-    "source": "La fuente identifica títulos gratuitos. Consulta las condiciones de cada título.",
-    "collection": "La institución ofrece una selección de películas para ver gratis.",
-    "freeTier": "El servicio ofrece un catálogo gratuito con anuncios o una sección gratuita.",
-    "library": "Se accede a través de bibliotecas o instituciones educativas participantes.",
-    "registration": "Una cuenta gratuita da acceso a determinados programas.",
-    "ads": "La reproducción gratuita incluye anuncios."
+  "siteImage": "Imagen del sitio",
+  "playbackChecks": {
+    "played": "Reproducción comprobada",
+    "media": "Respuesta del medio verificada",
+    "provider": "Acceso gratuito indicado por el servicio",
+    "embed": "Obra verificada en el reproductor integrado"
   }
 }

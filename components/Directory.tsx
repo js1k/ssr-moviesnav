@@ -23,7 +23,7 @@ export function SiteCard({ site }: { site: Site }) {
     <div className="card-top"><Link href={localPath(locale, "/site/" + site.slug)} className="card-id" title={details}>
       <Logo site={site} title={details}/><div><h3><bdi>{site.name}</bdi></h3><span className="domain" dir="ltr">{domain(site.url)}</span></div>
     </Link><SaveButton id={site.slug} name={site.name}/></div>
-    {site.description && <p className="card-copy" lang={site.untranslated ? "" : undefined} dir={site.untranslated ? "auto" : undefined}>{site.description}</p>}
+    {site.description && <p className="card-copy" lang="" dir="auto">{site.description}</p>}
     <div className="card-foot"><div className="tags">
       {site.rank && <span className="rank-tag" title={t.rank}><bdi>#{site.rank.toLocaleString(locale)}</bdi></span>}
       {site.archived && <span className="archive-tag">{t.archived}</span>}

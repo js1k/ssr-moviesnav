@@ -2,8 +2,7 @@ import { interpolate, type Messages } from "./i18n";
 
 export const categories = [
   { slug: "movies", icon: "film" }, { slug: "series", icon: "tv" },
-  { slug: "anime", icon: "spark" }, { slug: "sports", icon: "ball" },
-  { slug: "torrent", icon: "layers" }, { slug: "indexes", icon: "compass" },
+  { slug: "anime", icon: "spark" },
 ] as const;
 export type Category = (typeof categories)[number]["slug"];
 export function categoryTitle(t: Messages, slug: Category) {

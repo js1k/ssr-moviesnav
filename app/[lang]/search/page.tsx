@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 export const dynamic = "force-dynamic";
 export async function generateMetadata() {
   const language = await getLanguage();
-  return pageMeta(language, language.t.searchTitle, language.t.searchDescription, "/search", false);
+  return pageMeta(language, language.t.searchTitle, language.t.searchDescription, "/search", { index: false });
 }
 export default async function Search({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   const language = await getLanguage();

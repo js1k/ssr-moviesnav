@@ -1,19 +1,19 @@
 {
   "brand": "FlickAtlas",
   "homeTitle": "Free Movies Website Directory",
-  "homeDescription": "Find a free movies website for tonight’s film. Compare domains, homepage screenshots and pop-up notes, or browse directories for TV, anime and live sports.",
+  "homeDescription": "Find free films and TV episodes to watch online. Open a site listing for its original description, a viewing link and available access details.",
   "homeGuide": {
-    "overview": "Browse {count} sites for films, TV, anime and live sports. Open a listing to check the domain, sources and available viewing options.",
+    "overview": "Browse {count} websites for free films, TV series and animation. Each listing links to a film or episode.",
     "rankingsChecked": "Rankings checked",
-    "aboutListings": "Sources and pop-up notes",
-    "sourcesTitle": "Where do the listings and rankings come from?",
-    "sourcesText": "The # beside a site is its position in the {source} film and TV rankings. Other listings come from film directories, archives and public recommendations. A site in several categories counts once.",
+    "aboutListings": "Listing criteria",
+    "sourcesTitle": "How is free viewing checked?",
+    "sourcesText": "Each listing links to a film or episode. Its detail page records a playback check, a verified media file or embedded player, or a free viewing option offered by the provider.",
     "adsTitle": "What do the pop-up notes mean?",
     "adsText": "For {count} sites, the directory includes pop-up observations from BestFreeStreaming. Tests found sites with no pop-ups, sites where most could be blocked, and sites with ads that could redirect the page. Listings without notes have no recorded result. Check each site for video quality, sign-in requirements and availability in your region.",
     "title": "How to choose a free movies website",
     "intro": "For a movie night, start with the Movies listings. If you also follow a weekly show, look for the TV series tag on the same card. To find a familiar site, search for its name or the part of its domain you remember.",
-    "collectionTitle": "Classic films, documentaries and concerts",
-    "collectionText": "If you’re in the mood for an old movie, try the film archive at The Classic Movies. For a different evening, ARTE pairs documentaries about European culture with concert recordings.",
+    "collectionTitle": "Free films in the FMHY collection",
+    "collectionText": "Open a viewing site from the FMHY selection and follow its example film or episode.",
     "bookmarkTitle": "Choosing a site to bookmark",
     "bookmarkText": "Select the bookmark on a site’s card. Open My bookmarks in the same browser to find its domain and viewing details again."
   },
@@ -55,18 +55,12 @@
   "names": {
     "movies": "Movies",
     "series": "TV series",
-    "anime": "Anime",
-    "sports": "Sports",
-    "torrent": "Torrents",
-    "indexes": "Resource indexes"
+    "anime": "Anime"
   },
   "descriptions": {
     "movies": "Compare movie streaming sites for full-length films. Browse classic film archives or sites that also carry TV series, and check each domain and homepage preview.",
     "series": "Find sites for watching TV shows and series.",
-    "anime": "Find anime sites with subtitled and dubbed series.",
-    "sports": "Browse live sports and sports programming sites.",
-    "torrent": "Browse torrent search engines and release sites.",
-    "indexes": "Find curated directories, site indexes and resource guides."
+    "anime": "Find anime sites with subtitled and dubbed series."
   },
   "categorySites": "Sites in this category",
   "siteIntro": "{listing} lists {name} under {categories}. Its domain is {domain}.",
@@ -106,19 +100,15 @@
   "categoryHeading": "Site directory · {category}",
   "listedIn": "Directory source",
   "fmhy": "Sites from FMHY",
-  "fmhyDescription": "The Classic Movies is a free movies website for vintage cinema. FMHY also lists ARTE for documentaries and concerts, and Fawesome for films and TV series.",
+  "fmhyDescription": "Open a viewing site from the FMHY selection and follow its example film or episode.",
   "moviesTitle": "Find a free movies website",
   "fmhyTitle": "Free movie websites from FMHY",
   "exampleTitle": "Example title",
-  "access": {
-    "navigation": "Find where to watch a title. Viewing options depend on the linked provider.",
-    "listed": "The cited directory or recommendation lists this site as free. Check viewing conditions with the provider.",
-    "provider": "The site describes free viewing on its own pages.",
-    "source": "The cited source identifies free titles. Check individual titles for access.",
-    "collection": "The institution lists a selection of films that can be viewed free.",
-    "freeTier": "The service offers an ad-supported catalogue or a free section.",
-    "library": "Access is provided through participating libraries or educational institutions.",
-    "registration": "A free account gives access to selected programmes.",
-    "ads": "Free viewing includes ads."
+  "siteImage": "Source image",
+  "playbackChecks": {
+    "played": "Playback observed",
+    "media": "Media response checked",
+    "provider": "Free viewing listed by the provider",
+    "embed": "Full title matched to the embedded player"
   }
 }

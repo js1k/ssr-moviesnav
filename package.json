@@ -26,6 +26,7 @@
     "aws4fetch": "^1.0.20",
     "cheerio": "^1.0.0",
     "mime-types": "^3.0.2",
+    "sharp": "0.35.6",
     "typescript": "^5.9.0"
   }
 }
