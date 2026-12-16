@@ -1,21 +1,21 @@
 {
   "brand": "FlickAtlas",
   "homeTitle": "Annuaire de sites de films et de streaming gratuits",
-  "homeDescription": "Trouvez des films et des épisodes à regarder gratuitement en ligne. Chaque fiche présente le site, un titre et ses conditions d’accès.",
+  "homeDescription": "Parcourez les sites de cinéma, séries, anime, sport et ressources recensés par BestFreeStreaming et FMHY. Recherchez par nom ou catégorie et consultez les aperçus et les descriptions d’origine.",
   "homeGuide": {
-    "overview": "Parcourez {count} sites de films, séries et animation gratuits en ligne. Chaque fiche contient un lien vers un film ou un épisode.",
+    "overview": "Parcourez {count} sites classés par thème, du cinéma au sport en direct en passant par les séries et les anime. Ouvrez une fiche pour vérifier le nom de domaine et reconnaître la page d’accueil grâce à sa capture d’écran.",
     "rankingsChecked": "Classement vérifié le",
-    "aboutListings": "Critères de sélection",
-    "sourcesTitle": "Comment vérifions-nous l’accès gratuit ?",
-    "sourcesText": "Chaque fiche renvoie à un film ou un épisode et précise si la lecture a été observée, si le média ou le lecteur intégré a été vérifié ou si le diffuseur propose un accès gratuit.",
+    "aboutListings": "Sources et publicités surgissantes",
+    "sourcesTitle": "D’où viennent les sites et leur classement ?",
+    "sourcesText": "Le numéro précédé de # indique la place du site dans le classement films et séries de {source}. L’annuaire vidéo de FMHY apporte notamment des sites de cinéma classique et de documentaires. Un site présent dans plusieurs rubriques compte une seule fois dans le total.",
     "adsTitle": "Comment lire les notes sur les fenêtres publicitaires ?",
     "adsText": "Les fiches de {count} sites reprennent les observations de BestFreeStreaming. Lors des tests, certains sites n’ont affiché aucune fenêtre publicitaire. Sur d’autres, la plupart pouvaient être bloquées. Certaines publicités pouvaient rediriger la page. En l’absence de note, ce comportement reste inconnu. Vérifiez sur le site la qualité vidéo, les conditions d’inscription et la disponibilité dans votre région.",
     "title": "Où regarder des films et des séries gratuitement ?",
-    "intro": "Sur FlickAtlas, vous pouvez parcourir les sites de films, de séries ou d’anime. Pour retrouver un site déjà visité, saisissez son nom ou une partie de son adresse dans la recherche en haut de page.",
-    "collectionTitle": "Films gratuits de la sélection FMHY",
-    "collectionText": "Ouvrez une fiche de la sélection pour accéder à un film ou à un épisode.",
+    "intro": "Sur FlickAtlas, vous pouvez parcourir les sites de films, de séries, d’anime ou de sport en direct. Pour retrouver un site déjà visité, saisissez son nom ou une partie de son adresse dans la recherche en haut de page.",
+    "collectionTitle": "Classiques du cinéma, documentaires et concerts",
+    "collectionText": "Envie de revoir un vieux film ? Explorez les archives de The Classic Movies. Pour changer de registre, ARTE propose des documentaires sur la culture européenne et des captations de concerts.",
     "bookmarkTitle": "Choisir un site à garder en favori",
-    "bookmarkText": "Sélectionnez le signet sur la fiche du site. Ouvrez vos favoris dans le même navigateur pour retrouver son domaine et ses conditions d’accès."
+    "bookmarkText": "Sur chaque fiche, le nom de domaine et la capture d’écran vous aident à reconnaître la page d’accueil. Certaines fiches signalent aussi les fenêtres publicitaires observées par BestFreeStreaming lors de ses essais. Cliquez sur l’icône de signet pour retrouver le site dans les favoris de ce navigateur."
   },
   "skip": "Aller au contenu",
   "home": "Accueil",
@@ -55,12 +55,18 @@
   "names": {
     "movies": "Films",
     "series": "Séries",
-    "anime": "Anime"
+    "anime": "Anime",
+    "sports": "Sport",
+    "torrent": "Torrents",
+    "indexes": "Index de ressources"
   },
   "descriptions": {
     "movies": "Comparez les sites de films gratuits, des archives de cinéma classique aux plateformes qui proposent aussi des séries. Chaque fiche indique le domaine et présente une capture de la page d’accueil.",
     "series": "Trouvez où regarder des émissions et des séries télévisées.",
-    "anime": "Trouvez des sites d’anime en version sous-titrée ou doublée."
+    "anime": "Trouvez des sites d’anime en version sous-titrée ou doublée.",
+    "sports": "Retrouvez les sites de retransmissions en direct et d’émissions sportives.",
+    "torrent": "Parcourez les moteurs de recherche et les sites de publication de torrents.",
+    "indexes": "Découvrez des annuaires thématiques, des index de sites et des guides pratiques."
   },
   "categorySites": "Sites de cette catégorie",
   "siteIntro": "{listing} classe {name} dans les rubriques {categories}. Son domaine est {domain}.",
@@ -77,7 +83,7 @@
   "next": "Site suivant",
   "preview": "Aperçu du site",
   "logoAlt": "Logo de {name}",
-  "original": "Texte original du site",
+  "original": "Texte original de la page d’accueil",
   "missingBoth": "Le titre et la description de la page d’accueil sont indisponibles.",
   "missingTitle": "Le titre de la page d’accueil est indisponible.",
   "missingDescription": "La description de la page d’accueil est indisponible.",
@@ -100,15 +106,7 @@
   "categoryHeading": "Annuaire · {category}",
   "listedIn": "Annuaire source",
   "fmhy": "Sites recensés par FMHY",
-  "fmhyDescription": "Ouvrez une fiche de la sélection pour accéder à un film ou à un épisode.",
+  "fmhyDescription": "Des sites gratuits issus de l’annuaire vidéo FMHY pour les films, les séries, les anime, les documentaires et les débuts du cinéma muet.",
   "moviesTitle": "Trouver un site de films gratuits",
-  "fmhyTitle": "Les sites de films gratuits du répertoire FMHY",
-  "exampleTitle": "Exemple de titre",
-  "siteImage": "Image du site",
-  "playbackChecks": {
-    "played": "Lecture constatée",
-    "media": "Réponse du média vérifiée",
-    "provider": "Visionnage gratuit indiqué par le service",
-    "embed": "Œuvre vérifiée dans le lecteur intégré"
-  }
+  "fmhyTitle": "Les sites de films gratuits du répertoire FMHY"
 }

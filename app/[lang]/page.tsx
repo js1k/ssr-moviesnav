@@ -19,6 +19,7 @@ export default async function Home() {
   const archive = sites.filter((s) => s.archived);
   const [before, after] = t.archiveNote.split("{source}");
   const guide = t.homeGuide;
+  const [beforeSource, afterSource] = guide.sourcesText.split("{source}");
   const tag = languages[locale].tag;
   const withAdNotes = current.filter((site) => site.adScore && Object.hasOwn(t.ad, site.adScore)).length;
   const checkedDate = new Intl.DateTimeFormat(tag, { dateStyle: "long", timeZone: "UTC" }).format(new Date(rankingsCheckedOn));
@@ -27,7 +28,7 @@ export default async function Home() {
       <h1>{t.homeTitle}</h1>
       <p>{interpolate(guide.overview, { count: current.length.toLocaleString(tag) })}</p>
       <div className="guide-meta">
-        {current.some((site) => site.rank !== null) && <span>{guide.rankingsChecked} <time dateTime={rankingsCheckedOn}>{checkedDate}</time></span>}
+        <span>{guide.rankingsChecked} <time dateTime={rankingsCheckedOn}>{checkedDate}</time></span>
         <Link href={localPath(locale, "/category/movies")} title={t.descriptions.movies}>{t.moviesTitle}</Link>
         <a href="#listing-guide">{guide.aboutListings}</a>
       </div>
@@ -44,12 +45,12 @@ export default async function Home() {
       <div className="guide-columns">
         <div>
           <h3 id="listing-guide">{guide.sourcesTitle}</h3>
-          <p>{guide.sourcesText}</p>
+          <p>{beforeSource}<a href={referenceUrl} target="_blank" rel="noopener noreferrer" title={interpolate(t.newWindow, { name: "BestFreeStreaming" })}>BestFreeStreaming</a>{afterSource}</p>
         </div>
-        {withAdNotes > 0 && <div>
+        <div>
           <h3>{guide.adsTitle}</h3>
           <p>{interpolate(guide.adsText, { count: withAdNotes.toLocaleString(tag) })}</p>
-        </div>}
+        </div>
         <div>
           <h3>{guide.collectionTitle}</h3>
           <p>{guide.collectionText}</p>

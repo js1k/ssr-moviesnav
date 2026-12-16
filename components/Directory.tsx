@@ -8,11 +8,10 @@ import { useLanguage } from "./Language";
 import { SaveButton, useLibrary } from "./Library";
 import { Icon } from "./Icon";
 
-export function Logo({ site, size, title = domain(site.url) }: { site: Site; size?: number; title?: string }) {
+export function Logo({ site, size = 48, title = domain(site.url) }: { site: Site; size?: number; title?: string }) {
   const { t } = useLanguage();
   return <span className={"site-logo logo-" + site.slug} style={{ width: size, height: size }}>
-    {site.logo ? <img src={site.logo} width={size || 48} height={size || 48} alt={interpolate(t.logoAlt, { name: site.name })} title={title} aria-hidden="true" loading="lazy"/>
-      : <b aria-hidden="true">{Array.from(site.name)[0]}</b>}
+    <img src={site.logo} width={size} height={size} alt={interpolate(t.logoAlt, { name: site.name })} title={title} aria-hidden="true" loading="lazy"/>
   </span>;
 }
 export function SiteCard({ site }: { site: Site }) {
@@ -23,12 +22,12 @@ export function SiteCard({ site }: { site: Site }) {
     <div className="card-top"><Link href={localPath(locale, "/site/" + site.slug)} className="card-id" title={details}>
       <Logo site={site} title={details}/><div><h3><bdi>{site.name}</bdi></h3><span className="domain" dir="ltr">{domain(site.url)}</span></div>
     </Link><SaveButton id={site.slug} name={site.name}/></div>
-    {site.description && <p className="card-copy" lang="" dir="auto">{site.description}</p>}
+    {site.description && <p className="card-copy" lang={site.untranslated ? "" : undefined} dir={site.untranslated ? "auto" : undefined}>{site.description}</p>}
     <div className="card-foot"><div className="tags">
       {site.rank && <span className="rank-tag" title={t.rank}><bdi>#{site.rank.toLocaleString(locale)}</bdi></span>}
       {site.archived && <span className="archive-tag">{t.archived}</span>}
       {site.categories.slice(0, 2).map((slug) => <Link key={slug} href={localPath(locale, "/category/" + slug)} title={categoryTitle(t, slug)}>{t.names[slug]}</Link>)}
-      {site.collection === "fmhy" && <Link href={localPath(locale, "/collection/fmhy")} aria-label={t.fmhy} title={t.fmhy}>FMHY</Link>}
+      {site.listing?.name === "FMHY" && <Link href={localPath(locale, "/collection/fmhy")} aria-label={t.fmhy} title={t.fmhy}>FMHY</Link>}
     </div><a href={site.url} className="visit" target="_blank" rel="noopener noreferrer" aria-label={visit} title={visit}><Icon name="external" size={16}/></a></div>
   </article>;
 }

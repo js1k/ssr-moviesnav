@@ -12,7 +12,7 @@ import es from "@/data/locales/es.json";
 import pt from "@/data/locales/pt.json";
 import fil from "@/data/locales/fil.json";
 
-export const dictionaries: Record<Locale, Messages> = { zh, en, fr, ar, hi, id, ru, es, pt, fil };
+const dictionaries: Record<Locale, Messages> = { zh, en, fr, ar, hi, id, ru, es, pt, fil };
 
 export async function getLanguage(fallback = false): Promise<Language> {
   const requested = await lang();

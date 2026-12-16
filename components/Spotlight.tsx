@@ -22,7 +22,7 @@ export function Spotlight({ items }: { items: Site[] }) {
       <div className="rank-caption"><Icon name="film" size={15}/>{t.rank}
         <span dir="ltr">#{site.rank?.toLocaleString(locale, { minimumIntegerDigits: 2 })}</span></div>
       <h2><img src={site.logo} width={38} height={38} alt={interpolate(t.logoAlt, { name: site.name })} title={siteDomain} aria-hidden="true"/><bdi>{site.name}</bdi></h2>
-      {site.description && <p lang="" dir="auto">{site.description}</p>}
+      {site.description && <p lang={site.untranslated ? "" : undefined} dir={site.untranslated ? "auto" : undefined}>{site.description}</p>}
       <div className="rank-actions"><a className="primary" href={site.url} target="_blank" rel="noopener noreferrer" title={visit}>{t.visit}<Icon name="external" size={15}/></a>
         <Link className="more" href={href} title={details}>{t.details}<Icon name="right" size={13}/></Link></div>
     </div>

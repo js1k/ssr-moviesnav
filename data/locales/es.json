@@ -1,21 +1,21 @@
 {
   "brand": "FlickAtlas",
   "homeTitle": "Directorio de sitios gratuitos de cine y streaming",
-  "homeDescription": "Encuentra películas y episodios para ver gratis en línea. Consulta la descripción original, el enlace a un título y sus condiciones de acceso.",
+  "homeDescription": "Explora los sitios de cine, series, anime, deportes y recursos que recoge BestFreeStreaming y FMHY. Busca por nombre o categoría y consulta capturas y descripciones originales.",
   "homeGuide": {
-    "overview": "Explora {count} sitios para ver cine, series y animación gratis. Cada ficha enlaza a una película o un episodio.",
+    "overview": "Explora {count} sitios por categoría, desde cine y series hasta anime y deportes en directo. Abre una ficha para comprobar el dominio y reconocer la portada en la captura de pantalla.",
     "rankingsChecked": "Fecha de revisión del ranking",
-    "aboutListings": "Criterios de selección",
-    "sourcesTitle": "¿Cómo se comprueba el acceso gratuito?",
-    "sourcesText": "Cada ficha enlaza a una película o un episodio e indica si se observó la reproducción, se comprobó el archivo o el reproductor integrado, o si el proveedor ofrece acceso gratuito.",
+    "aboutListings": "Fuentes y anuncios emergentes",
+    "sourcesTitle": "¿De dónde salen los sitios y sus posiciones?",
+    "sourcesText": "El número precedido de # indica el puesto del sitio en el ranking de cine y series de {source}. El directorio de vídeo de FMHY aporta, entre otros, sitios de cine clásico y documentales. Un sitio que aparece en varias categorías cuenta una sola vez en el total.",
     "adsTitle": "¿Qué indican las notas sobre anuncios emergentes?",
     "adsText": "Las fichas de {count} sitios recogen lo que observó BestFreeStreaming en sus pruebas. En algunos sitios no aparecieron anuncios emergentes, en otros se podía bloquear la mayoría y en algunos podían redirigirte a otra página. Si la ficha carece de nota, se desconoce cómo se comportan los anuncios. Consulta en cada sitio la calidad de vídeo, los requisitos de registro y la disponibilidad en tu región.",
     "title": "¿Dónde ver películas y series gratis?",
-    "intro": "FlickAtlas agrupa los sitios según lo que te apetezca ver, desde películas y series hasta anime. Para volver al sitio donde viste el último capítulo, busca su nombre o la parte del dominio que recuerdes.",
-    "collectionTitle": "Cine gratis en la selección de FMHY",
-    "collectionText": "Abre una ficha de la selección y sigue el enlace a una película o un episodio.",
+    "intro": "FlickAtlas agrupa los sitios según lo que te apetezca ver, desde películas y series hasta anime y deportes en directo. Para volver al sitio donde viste el último capítulo, busca su nombre o la parte del dominio que recuerdes.",
+    "collectionTitle": "Cine clásico, documentales y conciertos",
+    "collectionText": "Si te apetece una película de otra época, explora el archivo de The Classic Movies. Si prefieres un concierto o un documental sobre cultura europea, echa un vistazo a la programación de ARTE.",
     "bookmarkTitle": "Cómo elegir un sitio para tus favoritos",
-    "bookmarkText": "Pulsa el marcador de la tarjeta. Abre tus marcadores en el mismo navegador para volver a encontrar el dominio y las opciones de acceso."
+    "bookmarkText": "Abre la ficha de un sitio para consultar el dominio y reconocer su portada en la captura de pantalla. Algunas fichas también indican si aparecieron ventanas emergentes durante las pruebas de BestFreeStreaming. Pulsa el icono de marcador en la tarjeta para volver al sitio desde este navegador."
   },
   "skip": "Saltar al contenido",
   "home": "Inicio",
@@ -55,12 +55,18 @@
   "names": {
     "movies": "Películas",
     "series": "Series",
-    "anime": "Anime"
+    "anime": "Anime",
+    "sports": "Deportes",
+    "torrent": "Torrents",
+    "indexes": "Índices de recursos"
   },
   "descriptions": {
     "movies": "Compara sitios para ver películas gratis, desde archivos de cine clásico hasta plataformas que también ofrecen series. En cada ficha puedes consultar el dominio y una captura de la portada.",
     "series": "Encuentra sitios para ver programas y series de televisión.",
-    "anime": "Encuentra sitios de anime con series subtituladas y dobladas."
+    "anime": "Encuentra sitios de anime con series subtituladas y dobladas.",
+    "sports": "Explora sitios de retransmisiones en directo y programas deportivos.",
+    "torrent": "Explora buscadores y sitios de publicación de torrents.",
+    "indexes": "Encuentra directorios temáticos, índices de sitios y guías de recursos."
   },
   "categorySites": "Sitios de esta categoría",
   "siteIntro": "{listing} incluye {name} en las categorías de {categories}. Su dominio es {domain}.",
@@ -77,7 +83,7 @@
   "next": "Sitio siguiente",
   "preview": "Vista previa del sitio",
   "logoAlt": "Logotipo de {name}",
-  "original": "Texto original del sitio",
+  "original": "Texto original de la página principal",
   "missingBoth": "El título y la descripción de la página principal no están disponibles.",
   "missingTitle": "El título de la página principal no está disponible.",
   "missingDescription": "La descripción de la página principal no está disponible.",
@@ -100,15 +106,7 @@
   "categoryHeading": "Directorio de sitios · {category}",
   "listedIn": "Directorio de origen",
   "fmhy": "Sitios de FMHY",
-  "fmhyDescription": "Abre una ficha de la selección y sigue el enlace a una película o un episodio.",
+  "fmhyDescription": "Sitios gratuitos del directorio de vídeo FMHY para ver películas, series, anime, documentales y clásicos del cine mudo.",
   "moviesTitle": "Sitios para ver películas gratis",
-  "fmhyTitle": "Sitios de cine gratis del directorio FMHY",
-  "exampleTitle": "Ejemplo del catálogo",
-  "siteImage": "Imagen del sitio",
-  "playbackChecks": {
-    "played": "Reproducción comprobada",
-    "media": "Respuesta del medio verificada",
-    "provider": "Acceso gratuito indicado por el servicio",
-    "embed": "Obra verificada en el reproductor integrado"
-  }
+  "fmhyTitle": "Sitios de cine gratis del directorio FMHY"
 }

@@ -1,21 +1,21 @@
 {
   "brand": "FlickAtlas",
   "homeTitle": "Direktori situs film dan streaming gratis",
-  "homeDescription": "Temukan film dan episode yang dapat ditonton gratis secara daring. Lihat deskripsi asli situs, tautan judul, dan ketentuan menonton.",
+  "homeDescription": "Jelajahi situs film, serial, anime, olahraga, dan sumber daya yang terdaftar di BestFreeStreaming dan FMHY. Cari menurut nama atau kategori, lalu lihat pratinjau dan deskripsi aslinya.",
   "homeGuide": {
-    "overview": "Jelajahi {count} situs untuk film, serial, dan animasi gratis. Setiap entri memuat tautan ke film atau episode.",
+    "overview": "Telusuri {count} situs berdasarkan kategori, dari film dan serial hingga anime dan siaran olahraga langsung. Buka detail situs untuk memeriksa domain dan mengenali halaman depannya dari tangkapan layar.",
     "rankingsChecked": "Tanggal pemeriksaan peringkat",
-    "aboutListings": "Kriteria pencantuman",
-    "sourcesTitle": "Bagaimana akses gratis diperiksa?",
-    "sourcesText": "Setiap situs menyertakan tautan film atau episode. Halaman detail menunjukkan apakah video teramati mulai diputar, berkas media atau pemutar tersemat telah diperiksa, atau penyedia menawarkan akses gratis.",
+    "aboutListings": "Sumber situs dan catatan pop-up",
+    "sourcesTitle": "Dari mana daftar situs dan peringkatnya berasal?",
+    "sourcesText": "Angka bertanda # menunjukkan posisi situs dalam daftar film dan TV {source}. Direktori video FMHY melengkapi daftar ini dengan situs film klasik dan dokumenter. Situs yang masuk ke beberapa kategori hanya dihitung sekali dalam jumlah keseluruhan.",
     "adsTitle": "Apa arti catatan tentang pop-up?",
     "adsText": "Ada {count} situs dengan catatan pop-up dari pengujian BestFreeStreaming. Di beberapa situs tidak muncul pop-up, di situs lain sebagian besar pop-up dapat diblokir, dan ada iklan yang dapat mengalihkan halaman. Jika tidak ada catatan, perilaku pop-up di situs itu belum diketahui. Periksa kualitas video, persyaratan akun, dan ketersediaan di wilayah Anda pada situs terkait.",
     "title": "Di mana bisa menonton film dan serial gratis?",
-    "intro": "FlickAtlas mengelompokkan situs berdasarkan tontonan, dari film dan serial hingga anime. Untuk menemukan kembali situs yang pernah Anda pakai, ketik namanya atau bagian domain yang Anda ingat di kolom pencarian di atas.",
-    "collectionTitle": "Film gratis dalam pilihan FMHY",
-    "collectionText": "Buka situs pilihan untuk menemukan tautan ke film atau episode.",
+    "intro": "FlickAtlas mengelompokkan situs berdasarkan tontonan, dari film dan serial hingga anime dan siaran langsung olahraga. Untuk menemukan kembali situs yang pernah Anda pakai, ketik namanya atau bagian domain yang Anda ingat di kolom pencarian di atas.",
+    "collectionTitle": "Film klasik, dokumenter, dan konser",
+    "collectionText": "Kalau sedang ingin menonton film lawas, coba telusuri arsip The Classic Movies. Untuk suasana lain, ARTE menawarkan dokumenter tentang budaya Eropa dan rekaman konser.",
     "bookmarkTitle": "Memilih situs untuk disimpan",
-    "bookmarkText": "Pilih ikon markah pada kartu situs. Buka markah di peramban yang sama untuk menemukan kembali domain dan pilihan menontonnya."
+    "bookmarkText": "Buka detail situs untuk melihat nama domain dan mengenali halaman depannya dari tangkapan layar. Beberapa entri juga mencatat pop-up yang muncul saat BestFreeStreaming menguji situs tersebut. Pilih ikon markah pada kartu situs agar mudah menemukannya lagi di peramban yang sama."
   },
   "skip": "Langsung ke konten",
   "home": "Beranda",
@@ -55,12 +55,18 @@
   "names": {
     "movies": "Film",
     "series": "Serial TV",
-    "anime": "Anime"
+    "anime": "Anime",
+    "sports": "Olahraga",
+    "torrent": "Torrent",
+    "indexes": "Indeks sumber daya"
   },
   "descriptions": {
     "movies": "Bandingkan situs film gratis, dari arsip film klasik hingga layanan yang juga menayangkan serial TV. Buka detail tiap situs untuk melihat domain dan cuplikan halaman depannya.",
     "series": "Temukan situs untuk menonton acara dan serial TV.",
-    "anime": "Temukan situs anime dengan serial bertakarir atau sulih suara."
+    "anime": "Temukan situs anime dengan serial bertakarir atau sulih suara.",
+    "sports": "Jelajahi situs siaran langsung pertandingan dan acara olahraga.",
+    "torrent": "Jelajahi mesin pencari dan situs rilis torrent.",
+    "indexes": "Temukan direktori tematik, indeks situs, dan panduan sumber daya."
   },
   "categorySites": "Situs dalam kategori ini",
   "siteIntro": "{name} tercantum di {listing} dalam kategori {categories}. Domainnya adalah {domain}.",
@@ -77,7 +83,7 @@
   "next": "Situs berikutnya",
   "preview": "Pratinjau situs",
   "logoAlt": "Logo {name}",
-  "original": "Teks asli dari situs",
+  "original": "Teks asli beranda",
   "missingBoth": "Judul dan deskripsi beranda belum tersedia.",
   "missingTitle": "Judul beranda belum tersedia.",
   "missingDescription": "Deskripsi beranda belum tersedia.",
@@ -100,15 +106,7 @@
   "categoryHeading": "Direktori situs · {category}",
   "listedIn": "Sumber direktori",
   "fmhy": "Situs dari FMHY",
-  "fmhyDescription": "Buka situs pilihan untuk menemukan tautan ke film atau episode.",
+  "fmhyDescription": "Situs gratis dari direktori video FMHY untuk film, serial TV, anime, dokumenter, dan film bisu awal.",
   "moviesTitle": "Cari situs film gratis",
-  "fmhyTitle": "Situs film gratis dari direktori FMHY",
-  "exampleTitle": "Contoh judul",
-  "siteImage": "Gambar dari situs",
-  "playbackChecks": {
-    "played": "Pemutaran telah diamati",
-    "media": "Respons media diperiksa",
-    "provider": "Penyedia mencantumkan akses gratis",
-    "embed": "Judul telah dicocokkan dengan pemutar tersemat"
-  }
+  "fmhyTitle": "Situs film gratis dari direktori FMHY"
 }
