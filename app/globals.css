@@ -41,6 +41,19 @@ a,button,input,select { -webkit-tap-highlight-color: transparent; }
 .nav-item.current { color: var(--lime); }
 .nav-telegram { display: grid; place-items: center; min-width: 28px; min-height: 36px; color: #229ed9; border-radius: 5px; }
 .nav-telegram:hover { color: #38afe8; }
+.telegram-float {
+  position: fixed;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #229ed9;
+  background: white;
+  box-shadow: 0 3px 12px #0006;
+}
+.telegram-float:hover { color: #188bc1; }
 .nav-item:hover, .more:hover, .footer-row a:hover, .crumb a:hover { color: var(--lime); }
 .nav-count { border-radius: 4px; background: #2c3529; color: var(--lime); font: 10px/1.6 monospace; padding: 0 4px; }
 .nav-menu { position: relative; }
@@ -100,7 +113,7 @@ kbd { font: 10px/16px var(--font); background: #232728; border: 1px solid #3c424
 .visit { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid #3a403e; border-radius: 7px; color: #c6cec7; }
 .visit:hover { background: var(--lime); color: #182215; border-color: var(--lime); }
 .footer { border-top: 1px solid var(--line); }
-.footer-row { gap: 17px; min-height: 90px; color: var(--muted); font-size: 12px; }
+.footer-row { gap: 17px; min-height: 90px; padding-right: calc(64px + env(safe-area-inset-right, 0px)); color: var(--muted); font-size: 12px; }
 .footer .brand { font-size: 19px; color: #c8cec8; gap: 7px; }
 .footer .brand-mark { width: 22px; height: 22px; }
 .footer-row nav { margin-inline-start: auto; gap: 20px; }
@@ -163,6 +176,7 @@ kbd { font: 10px/16px var(--font); background: #232728; border: 1px solid #3c424
   .filters { flex-wrap: nowrap; overflow-x: auto; margin: 14px 0 15px; padding-bottom: 3px; gap: 7px; scrollbar-width: thin; scrollbar-color: #45503f transparent; }
   .filter { padding: 6px 10px; gap: 5px; font-size: 12px; }
   .main { padding-bottom: 40px; }.footer-row { flex-wrap: wrap; gap: 10px; padding: 20px 0; }.footer-row nav { width: 100%; margin-inline-start: 0; }
+  .footer { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
   .page-intro { padding: 21px; }.crumb { margin: 18px 0; }.page-intro p { font-size: 13px; }
   .original h3 { font-size: 19px; }.original p { font-size: 14px; }
 }

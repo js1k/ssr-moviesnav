@@ -34,6 +34,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <a href={telegramGroupUrl} target="_blank" rel="noopener noreferrer" title={interpolate(t.newWindow, { name: "Telegram" })}>{t.telegramContact} <Icon name="external" size={12}/></a>
         </nav>
       </div></footer>
+      <a className="telegram-float" href={telegramGroupUrl} target="_blank" rel="noopener noreferrer" aria-label={t.telegramGroup} title={t.telegramGroup}>
+        <Icon name="telegram" size={48}/>
+      </a>
     </LanguageProvider>
   </body></html>;
 }
